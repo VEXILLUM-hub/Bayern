@@ -1,0 +1,37 @@
+﻿season,season_start,match_results,match_shots_cards,match_xg,player_xg_xa_shots,player_full_passing,bayern_matches,players,coverage_note,player_archive
+1990/91,1990,True,False,False,False,False,34,24,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+1991/92,1991,True,False,False,False,False,38,28,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+1992/93,1992,True,False,False,False,False,34,20,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+1993/94,1993,True,False,False,False,False,34,24,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+1994/95,1994,True,False,False,False,False,34,25,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+1995/96,1995,True,False,False,False,False,34,22,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+1996/97,1996,True,False,False,False,False,34,21,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+1997/98,1997,True,False,False,False,False,34,20,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+1998/99,1998,True,False,False,False,False,34,25,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+1999/00,1999,True,False,False,False,False,34,28,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+2000/01,2000,True,True,False,False,False,34,30,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2001/02,2001,True,True,False,False,False,34,26,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2002/03,2002,True,False,False,False,False,34,27,선수 명단·출전 + 선수 명단·출전 + 경기 결과·득점,True
+2003/04,2003,True,True,False,False,False,34,27,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2004/05,2004,True,True,False,False,False,34,27,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2005/06,2005,True,True,False,False,False,34,24,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2006/07,2006,True,True,False,False,False,34,28,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2007/08,2007,True,True,False,False,False,34,24,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2008/09,2008,True,True,False,False,False,34,23,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2009/10,2009,True,True,False,False,False,34,27,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2010/11,2010,True,True,False,False,False,34,25,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2011/12,2011,True,True,False,False,False,34,21,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2012/13,2012,True,True,False,False,False,34,25,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2013/14,2013,True,True,False,False,False,34,26,선수 명단·출전 + 선수 명단·출전 + 경기 슈팅·카드·코너,True
+2014/15,2014,True,True,True,True,False,34,28,선수 명단·출전 + 선수 명단·출전 + 선수 xG·xA·슈팅·키패스,True
+2015/16,2015,True,True,True,True,False,34,28,선수 명단·출전 + 선수 명단·출전 + 선수 xG·xA·슈팅·키패스,True
+2016/17,2016,True,True,True,True,False,34,24,선수 명단·출전 + 선수 명단·출전 + 선수 xG·xA·슈팅·키패스,True
+2017/18,2017,True,True,True,True,False,34,29,선수 명단·출전 + 선수 명단·출전 + 선수 xG·xA·슈팅·키패스,True
+2018/19,2018,True,True,True,True,False,34,24,선수 명단·출전 + 선수 명단·출전 + 선수 xG·xA·슈팅·키패스,True
+2019/20,2019,True,True,True,True,False,34,29,선수 명단·출전 + 선수 명단·출전 + 선수 xG·xA·슈팅·키패스,True
+2020/21,2020,True,True,True,True,False,34,35,선수 명단·출전 + 선수 명단·출전 + 선수 xG·xA·슈팅·키패스,True
+2021/22,2021,True,True,True,True,False,34,31,선수 명단·출전 + 선수 명단·출전 + 선수 xG·xA·슈팅·키패스,True
+2022/23,2022,True,True,False,True,False,34,28,선수 명단·출전 + 선수 명단·출전 + 선수 xG·xA·슈팅·키패스,True
+2023/24,2023,True,True,False,True,True,34,32,선수 명단·출전 + 선수 명단·출전 + 전체 패스 + 선수 고급 공격 지표,True
+2024/25,2024,True,True,False,True,True,34,32,선수 명단·출전 + 선수 명단·출전 + 전체 패스 + 선수 고급 공격 지표,True
+2025/26,2025,True,True,False,True,False,34,33,선수 명단·출전 + 선수 명단·출전 + 선수 xG·xA·슈팅·키패스,True

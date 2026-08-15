@@ -1,0 +1,951 @@
+season,season_start,player_id,player,position,position_group,age,nationality,squad_selections,appearances,goals,assists,yellow_cards,second_yellow_cards,red_cards,substitutions_on,substitutions_off,points_per_game,minutes,data_source
+1990/91,1990,1005,Manfred Bender,Midfield,MF,24,Germany,43,43,9,11,2,0,2,13,13,1.86,2862,Transfermarkt public season performance page
+1990/91,1990,84555,Roland Wohlfarth,Attack,FW,27,Germany,43,43,24,10,3,0,0,7,8,1.86,3324,Transfermarkt public season performance page
+1990/91,1990,39667,Brian Laudrup,Attack,FW,21,Denmark,43,42,9,15,1,0,0,1,14,1.88,3399,Transfermarkt public season performance page
+1990/91,1990,197,Stefan Effenberg,Midfield,MF,21,Germany,42,42,9,6,7,0,0,3,7,1.88,3483,Transfermarkt public season performance page
+1990/91,1990,84550,Raimond Aumann,Goalkeeper,GK,26,Germany,41,41,0,1,0,0,0,0,0,1.85,3690,Transfermarkt public season performance page
+1990/91,1990,130,Stefan Reuter,Midfield,MF,23,Germany,40,40,8,5,2,0,1,0,0,1.98,3583,Transfermarkt public season performance page
+1990/91,1990,81644,Hans Pflügler,Defender,DF,30,Germany,38,38,1,5,4,0,0,0,1,1.92,3398,Transfermarkt public season performance page
+1990/91,1990,119,Jürgen Kohler,Defender,DF,24,Germany,38,38,5,1,5,0,0,0,1,1.89,3419,Transfermarkt public season performance page
+1990/91,1990,85968,Klaus Augenthaler,Defender,DF,32,Germany,36,36,5,2,5,0,1,0,3,1.81,3097,Transfermarkt public season performance page
+1990/91,1990,221,Thomas Strunz,Midfield,MF,22,Germany,34,34,9,5,8,0,1,5,3,1.91,2570,Transfermarkt public season performance page
+1990/91,1990,282,Olaf Thon,Midfield,MF,24,Germany,31,31,6,6,2,0,0,3,9,1.9,2291,Transfermarkt public season performance page
+1990/91,1990,24953,Roland Grahammer,Defender,DF,26,Germany,30,29,1,2,7,0,0,0,5,1.86,2410,Transfermarkt public season performance page
+1990/91,1990,6571,Manfred Schwabl,Midfield,MF,24,Germany,30,27,1,1,5,0,0,7,3,1.78,1902,Transfermarkt public season performance page
+1990/91,1990,17945,Hans Dorfner,Midfield,MF,24,Germany,18,18,1,3,1,0,0,1,3,2.06,1446,Transfermarkt public season performance page
+1990/91,1990,916,Christian Ziege,Midfield,MF,18,Germany,17,16,2,3,3,0,0,12,3,1.56,528,Transfermarkt public season performance page
+1990/91,1990,84658,Radmilo Mihajlovic,Attack,FW,25,"Bosnia-Herzegovina, Serbia",13,13,3,2,1,0,1,6,1,1.85,648,Transfermarkt public season performance page
+1990/91,1990,28780,Alan McInally,Attack,FW,27,Scotland,15,11,2,0,1,0,0,9,2,2.09,334,Transfermarkt public season performance page
+1990/91,1990,155,Michael Sternkopf,Midfield,MF,20,Germany,17,11,1,1,0,0,0,7,3,2.18,439,Transfermarkt public season performance page
+1990/91,1990,1119,Markus Münch,Defender,DF,17,Germany,5,3,0,0,1,0,0,2,0,1.67,110,Transfermarkt public season performance page
+1990/91,1990,216,Sven Scheuer,Goalkeeper,GK,19,Germany,9,3,0,0,0,0,0,0,0,2.33,270,Transfermarkt public season performance page
+1990/91,1990,31829,Allan Nielsen,Midfield,MF,19,Denmark,3,1,0,0,0,0,0,1,0,3.0,6,Transfermarkt public season performance page
+1990/91,1990,474,Ludwig Kögl,Midfield,MF,24,Germany,1,1,0,0,0,0,0,1,0,0.0,33,Transfermarkt public season performance page
+1990/91,1990,84618,Rainer Aigner,Defender,DF,22,Germany,1,1,0,0,0,0,0,0,0,3.0,90,Transfermarkt public season performance page
+1990/91,1990,40495,Ulf Kliche,Defender,DF,20,Germany,3,1,0,0,0,0,0,1,0,3.0,1,Transfermarkt public season performance page
+1991/92,1991,1053,Oliver Kreuzer,Defender,DF,25,Germany,41,41,1,0,10,0,2,2,1,1.27,3394,Transfermarkt public season performance page
+1991/92,1991,197,Stefan Effenberg,Midfield,MF,22,Germany,38,38,11,11,12,1,0,0,0,1.34,3441,Transfermarkt public season performance page
+1991/92,1991,149,Bruno Labbadia,Attack,FW,25,Germany,35,35,11,7,6,0,0,9,3,1.29,2507,Transfermarkt public season performance page
+1991/92,1991,57,Thomas Berthold,Defender,DF,26,Germany,35,35,1,1,4,1,0,0,4,1.34,3000,Transfermarkt public season performance page
+1991/92,1991,49131,Mazinho,Attack,FW,25,Brazil,33,33,12,1,1,0,0,8,9,1.45,2241,Transfermarkt public season performance page
+1991/92,1991,84555,Roland Wohlfarth,Attack,FW,28,Germany,33,33,17,4,3,0,0,9,5,1.39,2290,Transfermarkt public season performance page
+1991/92,1991,6571,Manfred Schwabl,Midfield,MF,25,Germany,34,32,0,1,4,0,0,4,2,1.53,2520,Transfermarkt public season performance page
+1991/92,1991,916,Christian Ziege,Midfield,MF,19,Germany,29,29,3,4,3,0,0,1,5,1.24,2416,Transfermarkt public season performance page
+1991/92,1991,1005,Manfred Bender,Midfield,MF,25,Germany,29,29,2,5,1,0,0,4,8,1.07,2159,Transfermarkt public season performance page
+1991/92,1991,155,Michael Sternkopf,Midfield,MF,21,Germany,33,29,1,3,4,0,0,5,10,1.41,2021,Transfermarkt public season performance page
+1991/92,1991,282,Olaf Thon,Midfield,MF,25,Germany,26,26,2,6,6,0,0,1,3,1.15,2237,Transfermarkt public season performance page
+1991/92,1991,24953,Roland Grahammer,Defender,DF,27,Germany,24,24,0,2,6,0,1,4,2,1.13,1918,Transfermarkt public season performance page
+1991/92,1991,91297,Gerald Hillringhaus,Goalkeeper,GK,29,Germany,22,22,0,0,0,0,0,1,0,1.23,1942,Transfermarkt public season performance page
+1991/92,1991,39667,Brian Laudrup,Attack,FW,22,Denmark,21,21,2,3,1,0,0,5,9,1.33,1445,Transfermarkt public season performance page
+1991/92,1991,81644,Hans Pflügler,Defender,DF,31,Germany,18,17,0,0,3,0,0,4,1,1.18,1237,Transfermarkt public season performance page
+1991/92,1991,39671,Jan Wouters,Midfield,MF,30,Netherlands,17,17,1,1,4,0,0,0,0,1.35,1530,Transfermarkt public season performance page
+1991/92,1991,1119,Markus Münch,Defender,DF,18,Germany,16,16,1,2,2,0,0,2,3,1.19,1284,Transfermarkt public season performance page
+1991/92,1991,221,Thomas Strunz,Midfield,MF,23,Germany,15,15,0,1,4,0,0,1,3,1.2,1228,Transfermarkt public season performance page
+1991/92,1991,192,Markus Babbel,Defender,DF,18,Germany,16,14,0,0,1,0,0,4,1,1.64,980,Transfermarkt public season performance page
+1991/92,1991,84550,Raimond Aumann,Goalkeeper,GK,27,Germany,14,13,0,0,1,0,1,0,0,1.38,1148,Transfermarkt public season performance page
+1991/92,1991,39670,Toni Schumacher,Goalkeeper,GK,37,Germany,9,8,0,0,0,0,0,0,0,1.5,720,Transfermarkt public season performance page
+1991/92,1991,39669,Alois Reinhardt,Defender,DF,29,Germany,5,5,1,0,1,0,0,0,0,1.4,450,Transfermarkt public season performance page
+1991/92,1991,84632,Bernardo,Midfield,MF,26,Brazil,7,5,0,0,1,0,0,2,1,1.0,262,Transfermarkt public season performance page
+1991/92,1991,28780,Alan McInally,Attack,FW,28,Scotland,2,2,0,0,0,0,0,2,0,0.0,50,Transfermarkt public season performance page
+1991/92,1991,116431,Kurt Kremm,Defender,DF,27,Germany,2,2,0,0,0,0,0,2,0,2.0,35,Transfermarkt public season performance page
+1991/92,1991,785,Max Eberl,Defender,DF,17,Germany,1,1,0,0,0,0,0,0,1,0.0,45,Transfermarkt public season performance page
+1991/92,1991,127917,Thorsten Ott,Attack,FW,18,Germany,1,1,0,0,0,0,0,1,0,0.0,15,Transfermarkt public season performance page
+1991/92,1991,6,Uwe Gospodarek,Goalkeeper,GK,17,Germany,1,1,0,0,0,0,0,0,0,0.0,90,Transfermarkt public season performance page
+1992/93,1992,12405,Thomas Helmer,Defender,DF,27,Germany,36,36,7,5,3,0,0,0,1,1.89,3252,Transfermarkt public season performance page
+1992/93,1992,39671,Jan Wouters,Midfield,MF,31,Netherlands,35,35,4,3,7,0,0,0,2,1.94,3155,Transfermarkt public season performance page
+1992/93,1992,149,Bruno Labbadia,Attack,FW,26,Germany,35,34,14,7,2,0,0,0,9,1.82,2857,Transfermarkt public season performance page
+1992/93,1992,17166,Jorginho,Defender,DF,27,Brazil,34,34,3,10,3,0,0,0,1,1.88,3082,Transfermarkt public season performance page
+1992/93,1992,17932,Markus Schupp,Midfield,MF,26,Germany,34,34,6,5,7,0,0,1,7,1.88,2813,Transfermarkt public season performance page
+1992/93,1992,282,Olaf Thon,Midfield,MF,26,Germany,34,34,6,2,7,1,0,0,4,1.88,2911,Transfermarkt public season performance page
+1992/93,1992,84550,Raimond Aumann,Goalkeeper,GK,28,Germany,34,34,0,0,0,0,0,0,0,1.91,3090,Transfermarkt public season performance page
+1992/93,1992,217,Mehmet Scholl,Midfield,MF,21,"Germany, Türkiye",33,33,7,8,6,1,0,10,7,1.91,2222,Transfermarkt public season performance page
+1992/93,1992,1053,Oliver Kreuzer,Defender,DF,26,Germany,32,32,5,1,11,1,0,0,2,1.91,2827,Transfermarkt public season performance page
+1992/93,1992,916,Christian Ziege,Midfield,MF,20,Germany,30,30,11,8,1,0,0,1,11,1.87,2299,Transfermarkt public season performance page
+1992/93,1992,1527,Lothar Matthäus,Midfield,MF,31,Germany,29,28,8,8,8,0,0,0,3,1.68,2413,Transfermarkt public season performance page
+1992/93,1992,84555,Roland Wohlfarth,Attack,FW,29,Germany,22,22,4,3,0,1,0,9,4,1.73,1422,Transfermarkt public season performance page
+1992/93,1992,49131,Mazinho,Attack,FW,26,Brazil,22,19,4,1,5,0,0,5,4,2.0,1236,Transfermarkt public season performance page
+1992/93,1992,548,Harald Cerny,Midfield,MF,18,Austria,15,13,1,2,0,0,0,7,1,1.92,661,Transfermarkt public season performance page
+1992/93,1992,155,Michael Sternkopf,Midfield,MF,22,Germany,19,12,0,1,0,0,0,11,2,1.58,318,Transfermarkt public season performance page
+1992/93,1992,1119,Markus Münch,Defender,DF,19,Germany,18,11,0,0,0,0,0,6,0,2.36,696,Transfermarkt public season performance page
+1992/93,1992,39669,Alois Reinhardt,Defender,DF,30,Germany,8,5,0,0,0,0,0,3,1,2.6,215,Transfermarkt public season performance page
+1992/93,1992,6571,Manfred Schwabl,Midfield,MF,26,Germany,5,5,0,0,0,0,0,5,0,2.0,118,Transfermarkt public season performance page
+1992/93,1992,24953,Roland Grahammer,Defender,DF,28,Germany,3,3,0,0,1,0,0,2,1,3.0,121,Transfermarkt public season performance page
+1992/93,1992,6,Uwe Gospodarek,Goalkeeper,GK,18,Germany,14,2,0,0,1,0,0,0,0,1.5,180,Transfermarkt public season performance page
+1993/94,1993,125,Christian Nerlinger,Midfield,MF,20,Germany,41,40,12,4,6,0,0,9,5,1.9,3027,Transfermarkt public season performance page
+1993/94,1993,1527,Lothar Matthäus,Midfield,MF,32,Germany,40,40,10,7,9,0,0,0,3,1.83,3533,Transfermarkt public season performance page
+1993/94,1993,84550,Raimond Aumann,Goalkeeper,GK,29,Germany,40,40,0,0,0,0,0,0,0,1.83,3630,Transfermarkt public season performance page
+1993/94,1993,17932,Markus Schupp,Midfield,MF,27,Germany,40,39,4,4,10,0,0,1,7,1.82,3244,Transfermarkt public season performance page
+1993/94,1993,1053,Oliver Kreuzer,Defender,DF,27,Germany,39,39,2,0,12,0,0,0,2,1.87,3479,Transfermarkt public season performance page
+1993/94,1993,916,Christian Ziege,Midfield,MF,21,Germany,37,37,7,11,4,0,0,1,8,1.78,3073,Transfermarkt public season performance page
+1993/94,1993,807,Marcel Witeczek,Attack,FW,24,"Germany, Poland",41,34,3,12,1,0,0,5,9,1.85,2474,Transfermarkt public season performance page
+1993/94,1993,217,Mehmet Scholl,Midfield,MF,22,"Germany, Türkiye",36,33,13,7,5,0,0,2,9,1.79,2677,Transfermarkt public season performance page
+1993/94,1993,12405,Thomas Helmer,Defender,DF,28,Germany,34,33,2,2,3,1,0,0,4,1.82,2807,Transfermarkt public season performance page
+1993/94,1993,84610,Adolfo Valencia,Attack,FW,25,Colombia,35,31,13,3,3,0,0,6,8,2.03,2221,Transfermarkt public season performance page
+1993/94,1993,17166,Jorginho,Defender,DF,28,Brazil,29,29,2,4,7,1,0,1,5,1.69,2483,Transfermarkt public season performance page
+1993/94,1993,155,Michael Sternkopf,Midfield,MF,23,Germany,34,29,2,3,1,1,0,13,2,1.62,1791,Transfermarkt public season performance page
+1993/94,1993,39671,Jan Wouters,Midfield,MF,32,Netherlands,24,24,2,1,4,1,0,0,3,1.67,2112,Transfermarkt public season performance page
+1993/94,1993,149,Bruno Labbadia,Attack,FW,27,Germany,28,23,10,1,2,0,0,8,5,1.65,1491,Transfermarkt public season performance page
+1993/94,1993,282,Olaf Thon,Midfield,MF,27,Germany,21,17,1,2,4,0,0,4,3,1.71,1125,Transfermarkt public season performance page
+1993/94,1993,527,Dieter Frey,Defender,DF,20,Germany,13,12,1,1,5,0,0,1,2,2.17,901,Transfermarkt public season performance page
+1993/94,1993,1119,Markus Münch,Defender,DF,20,Germany,31,12,0,0,1,0,0,6,0,2.08,760,Transfermarkt public season performance page
+1993/94,1993,227,Alexander Zickler,Attack,FW,19,Germany,22,11,1,2,0,0,0,6,0,2.36,587,Transfermarkt public season performance page
+1993/94,1993,919,Dietmar Hamann,Midfield,MF,19,Germany,13,5,1,0,0,0,0,5,0,1.8,103,Transfermarkt public season performance page
+1993/94,1993,548,Harald Cerny,Midfield,MF,19,Austria,10,4,0,0,0,0,0,4,0,2.0,70,Transfermarkt public season performance page
+1993/94,1993,6,Uwe Gospodarek,Goalkeeper,GK,19,Germany,39,2,0,0,0,0,0,0,0,2.0,180,Transfermarkt public season performance page
+1993/94,1993,39669,Alois Reinhardt,Defender,DF,31,Germany,4,1,0,0,0,0,0,1,0,3.0,45,Transfermarkt public season performance page
+1993/94,1993,49131,Mazinho,Attack,FW,27,Brazil,1,1,0,0,0,0,0,1,0,3.0,31,Transfermarkt public season performance page
+1993/94,1993,201130,Oliver Stegmayer,Attack,FW,19,Germany,1,1,0,0,0,0,0,1,0,3.0,16,Transfermarkt public season performance page
+1994/95,1994,125,Christian Nerlinger,Midfield,MF,21,Germany,43,43,9,1,8,1,0,0,2,1.49,3766,Transfermarkt public season performance page
+1994/95,1994,217,Mehmet Scholl,Midfield,MF,23,"Germany, Türkiye",44,43,12,11,4,0,0,2,11,1.44,3501,Transfermarkt public season performance page
+1994/95,1994,916,Christian Ziege,Midfield,MF,22,Germany,38,38,12,6,11,0,0,1,1,1.66,3361,Transfermarkt public season performance page
+1994/95,1994,919,Dietmar Hamann,Midfield,MF,20,Germany,42,38,0,6,4,0,0,29,2,1.63,1509,Transfermarkt public season performance page
+1994/95,1994,17932,Markus Schupp,Midfield,MF,28,Germany,38,37,3,1,7,1,0,6,12,1.43,2766,Transfermarkt public season performance page
+1994/95,1994,227,Alexander Zickler,Attack,FW,20,Germany,37,36,10,4,2,0,0,9,6,1.47,2525,Transfermarkt public season performance page
+1994/95,1994,527,Dieter Frey,Defender,DF,21,Germany,42,35,2,2,11,0,0,6,2,1.46,2755,Transfermarkt public season performance page
+1994/95,1994,192,Markus Babbel,Defender,DF,21,Germany,41,35,3,0,3,0,0,0,0,1.51,3150,Transfermarkt public season performance page
+1994/95,1994,12405,Thomas Helmer,Defender,DF,29,Germany,34,34,4,0,3,0,0,0,4,1.53,2927,Transfermarkt public season performance page
+1994/95,1994,1053,Oliver Kreuzer,Defender,DF,28,Germany,37,33,1,0,8,0,1,2,0,1.48,2788,Transfermarkt public season performance page
+1994/95,1994,17169,Alain Sutter,Midfield,MF,26,Switzerland,40,30,1,7,2,0,0,4,14,1.5,1948,Transfermarkt public season performance page
+1994/95,1994,155,Michael Sternkopf,Midfield,MF,24,Germany,42,30,0,1,5,0,0,11,5,1.37,1906,Transfermarkt public season performance page
+1994/95,1994,206,Oliver Kahn,Goalkeeper,GK,25,Germany,30,30,0,0,1,0,0,0,1,1.6,2673,Transfermarkt public season performance page
+1994/95,1994,807,Marcel Witeczek,Attack,FW,25,"Germany, Poland",38,29,4,4,0,0,0,8,12,1.59,1814,Transfermarkt public season performance page
+1994/95,1994,1527,Lothar Matthäus,Midfield,MF,33,Germany,25,24,5,3,5,0,0,0,3,1.42,2146,Transfermarkt public season performance page
+1994/95,1994,17166,Jorginho,Defender,DF,29,Brazil,19,17,1,3,2,0,0,0,4,1.59,1414,Transfermarkt public season performance page
+1994/95,1994,216,Sven Scheuer,Goalkeeper,GK,23,Germany,37,14,0,0,1,0,1,1,0,1.36,1157,Transfermarkt public season performance page
+1994/95,1994,208,Samuel Kuffour,Defender,DF,17,"Ghana, Germany",25,13,1,0,2,1,0,1,0,1.46,1087,Transfermarkt public season performance page
+1994/95,1994,17168,Jean-Pierre Papin,Attack,FW,30,France,12,12,3,2,4,1,0,2,2,1.67,914,Transfermarkt public season performance page
+1994/95,1994,17167,Emil Kostadinov,Attack,FW,26,Bulgaria,11,11,2,0,2,0,0,1,6,1.64,713,Transfermarkt public season performance page
+1994/95,1994,6,Uwe Gospodarek,Goalkeeper,GK,20,Germany,20,4,0,0,0,0,0,1,0,1.5,339,Transfermarkt public season performance page
+1994/95,1994,84610,Adolfo Valencia,Attack,FW,26,Colombia,3,3,0,0,0,0,0,2,1,1.0,168,Transfermarkt public season performance page
+1994/95,1994,49131,Mazinho,Attack,FW,28,Brazil,7,3,0,0,0,0,0,1,1,2.33,147,Transfermarkt public season performance page
+1994/95,1994,1299,Marco Grimm,Defender,DF,22,Germany,6,2,0,0,0,0,0,2,0,0.5,67,Transfermarkt public season performance page
+1994/95,1994,81644,Hans Pflügler,Defender,DF,34,Germany,4,1,0,0,1,0,0,0,0,1.0,90,Transfermarkt public season performance page
+1995/96,1995,206,Oliver Kahn,Goalkeeper,GK,26,Germany,46,46,0,0,3,0,1,0,1,2.02,4047,Transfermarkt public season performance page
+1995/96,1995,12405,Thomas Helmer,Defender,DF,30,Germany,46,46,6,5,9,0,1,0,3,1.96,4112,Transfermarkt public season performance page
+1995/96,1995,16980,Jürgen Klinsmann,Attack,FW,30,"Germany, United States",45,45,31,2,1,0,0,0,8,1.93,3890,Transfermarkt public season performance page
+1995/96,1995,916,Christian Ziege,Midfield,MF,23,Germany,44,44,4,8,13,0,0,0,5,1.98,3860,Transfermarkt public season performance page
+1995/96,1995,219,Ciriaco Sforza,Midfield,MF,25,"Switzerland, Italy",44,44,2,8,6,0,0,1,3,2.02,3853,Transfermarkt public season performance page
+1995/96,1995,217,Mehmet Scholl,Midfield,MF,24,"Germany, Türkiye",43,43,15,16,6,1,0,8,7,2.02,3290,Transfermarkt public season performance page
+1995/96,1995,192,Markus Babbel,Defender,DF,22,Germany,41,41,5,3,5,0,0,0,3,1.95,3614,Transfermarkt public season performance page
+1995/96,1995,125,Christian Nerlinger,Midfield,MF,22,Germany,46,39,4,6,7,0,0,10,3,1.97,2782,Transfermarkt public season performance page
+1995/96,1995,530,Andreas Herzog,Midfield,MF,26,Austria,45,37,4,5,2,0,0,8,18,2.0,2286,Transfermarkt public season performance page
+1995/96,1995,227,Alexander Zickler,Attack,FW,21,Germany,35,35,8,5,4,0,0,8,10,1.97,2404,Transfermarkt public season performance page
+1995/96,1995,221,Thomas Strunz,Midfield,MF,27,Germany,35,35,6,3,10,0,0,1,4,1.97,2949,Transfermarkt public season performance page
+1995/96,1995,919,Dietmar Hamann,Midfield,MF,21,Germany,31,29,2,3,5,0,1,5,8,2.03,2030,Transfermarkt public season performance page
+1995/96,1995,807,Marcel Witeczek,Attack,FW,26,"Germany, Poland",38,29,2,1,2,0,0,23,5,1.66,975,Transfermarkt public season performance page
+1995/96,1995,17168,Jean-Pierre Papin,Attack,FW,31,France,33,28,3,1,3,0,0,12,11,2.07,1441,Transfermarkt public season performance page
+1995/96,1995,1053,Oliver Kreuzer,Defender,DF,29,Germany,37,27,1,0,8,0,0,6,4,2.3,1903,Transfermarkt public season performance page
+1995/96,1995,1527,Lothar Matthäus,Midfield,MF,34,Germany,27,26,1,5,7,0,0,0,9,2.0,2095,Transfermarkt public season performance page
+1995/96,1995,17167,Emil Kostadinov,Attack,FW,27,Bulgaria,37,24,6,6,2,0,0,16,5,1.75,975,Transfermarkt public season performance page
+1995/96,1995,527,Dieter Frey,Defender,DF,22,Germany,29,14,0,2,2,0,0,8,3,2.21,581,Transfermarkt public season performance page
+1995/96,1995,109372,Michael Probst,Goalkeeper,GK,32,Germany,29,2,0,0,0,0,0,1,0,2.0,135,Transfermarkt public season performance page
+1995/96,1995,216,Sven Scheuer,Goalkeeper,GK,24,Germany,15,2,0,0,0,0,0,1,0,1.5,138,Transfermarkt public season performance page
+1995/96,1995,17169,Alain Sutter,Midfield,MF,27,Switzerland,2,1,0,0,0,0,0,1,0,0.0,45,Transfermarkt public season performance page
+1995/96,1995,118130,Roman Grill,Defender,DF,29,Germany,1,1,0,0,0,0,0,1,0,3.0,3,Transfermarkt public season performance page
+1996/97,1996,16980,Jürgen Klinsmann,Attack,FW,31,"Germany, United States",39,39,17,10,5,0,0,0,12,2.05,3253,Transfermarkt public season performance page
+1996/97,1996,227,Alexander Zickler,Attack,FW,22,Germany,38,38,9,5,1,0,1,11,5,2.08,2665,Transfermarkt public season performance page
+1996/97,1996,125,Christian Nerlinger,Midfield,MF,23,Germany,38,38,6,2,12,1,0,2,1,2.13,3267,Transfermarkt public season performance page
+1996/97,1996,206,Oliver Kahn,Goalkeeper,GK,27,Germany,38,38,0,0,2,0,0,0,0,2.03,3420,Transfermarkt public season performance page
+1996/97,1996,192,Markus Babbel,Defender,DF,23,Germany,39,36,2,2,4,0,0,2,4,2.14,3023,Transfermarkt public season performance page
+1996/97,1996,916,Christian Ziege,Midfield,MF,24,Germany,34,33,7,1,7,1,0,0,2,2.15,2909,Transfermarkt public season performance page
+1996/97,1996,1527,Lothar Matthäus,Midfield,MF,35,Germany,34,33,1,4,8,1,0,0,5,2.09,2741,Transfermarkt public season performance page
+1996/97,1996,807,Marcel Witeczek,Attack,FW,27,"Germany, Poland",39,31,3,3,1,0,0,15,6,2.16,1758,Transfermarkt public season performance page
+1996/97,1996,2,Mario Basler,Midfield,MF,27,Germany,32,31,8,10,4,0,0,1,19,2.1,2272,Transfermarkt public season performance page
+1996/97,1996,16965,Ruggiero Rizzitelli,Attack,FW,28,Italy,35,30,7,7,2,0,0,1,18,2.1,2262,Transfermarkt public season performance page
+1996/97,1996,919,Dietmar Hamann,Midfield,MF,22,Germany,35,28,1,0,0,0,0,10,3,2.04,1812,Transfermarkt public season performance page
+1996/97,1996,217,Mehmet Scholl,Midfield,MF,25,"Germany, Türkiye",28,28,6,0,2,0,0,8,10,1.93,1824,Transfermarkt public season performance page
+1996/97,1996,12405,Thomas Helmer,Defender,DF,31,Germany,26,26,4,0,1,0,0,0,1,2.23,2320,Transfermarkt public season performance page
+1996/97,1996,208,Samuel Kuffour,Defender,DF,19,"Ghana, Germany",32,25,0,0,5,0,0,5,1,2.08,1879,Transfermarkt public season performance page
+1996/97,1996,221,Thomas Strunz,Midfield,MF,28,Germany,26,25,3,0,6,0,0,1,6,1.96,2017,Transfermarkt public season performance page
+1996/97,1996,202,Carsten Jancker,Attack,FW,21,Germany,32,24,1,1,2,0,0,23,0,1.83,477,Transfermarkt public season performance page
+1996/97,1996,1119,Markus Münch,Defender,DF,23,Germany,39,14,0,0,1,0,0,7,0,1.86,735,Transfermarkt public season performance page
+1996/97,1996,1053,Oliver Kreuzer,Defender,DF,30,Germany,34,12,0,0,3,0,0,5,2,2.08,707,Transfermarkt public season performance page
+1996/97,1996,431,Frank Gerster,Midfield,MF,20,Germany,17,3,0,0,0,0,0,3,0,2.0,29,Transfermarkt public season performance page
+1996/97,1996,216,Sven Scheuer,Goalkeeper,GK,25,Germany,16,2,0,0,0,0,0,0,0,3.0,180,Transfermarkt public season performance page
+1996/97,1996,2220,Carsten Lakies,Attack,FW,25,Germany,3,1,0,0,0,0,0,1,0,1.0,10,Transfermarkt public season performance page
+1997/98,1997,206,Oliver Kahn,Goalkeeper,GK,28,Germany,50,50,0,0,2,0,0,0,0,2.06,4560,Transfermarkt public season performance page
+1997/98,1997,199,Thorsten Fink,Midfield,MF,29,Germany,50,49,2,3,4,0,0,18,5,2.1,3322,Transfermarkt public season performance page
+1997/98,1997,217,Mehmet Scholl,Midfield,MF,26,"Germany, Türkiye",48,48,11,12,7,0,0,8,19,2.02,3545,Transfermarkt public season performance page
+1997/98,1997,125,Christian Nerlinger,Midfield,MF,24,Germany,47,47,6,4,11,0,0,5,1,2.06,4010,Transfermarkt public season performance page
+1997/98,1997,192,Markus Babbel,Defender,DF,24,Germany,47,46,4,1,7,0,1,4,1,2.09,3814,Transfermarkt public season performance page
+1997/98,1997,222,Michael Tarnat,Defender,DF,27,Germany,48,46,7,10,9,0,0,4,3,2.04,3899,Transfermarkt public season performance page
+1997/98,1997,202,Carsten Jancker,Attack,FW,22,Germany,47,44,23,7,9,0,0,7,11,1.98,3351,Transfermarkt public season performance page
+1997/98,1997,198,Giovane Élber,Attack,FW,24,Brazil,44,44,21,13,3,0,0,2,22,2.09,3408,Transfermarkt public season performance page
+1997/98,1997,919,Dietmar Hamann,Midfield,MF,23,Germany,43,43,6,3,9,0,1,3,9,2.0,3552,Transfermarkt public season performance page
+1997/98,1997,12405,Thomas Helmer,Defender,DF,32,Germany,44,42,5,3,6,0,0,0,4,2.0,3614,Transfermarkt public season performance page
+1997/98,1997,227,Alexander Zickler,Attack,FW,23,Germany,41,37,5,3,2,0,0,24,9,1.92,1546,Transfermarkt public season performance page
+1997/98,1997,1527,Lothar Matthäus,Midfield,MF,36,Germany,35,35,3,3,3,0,0,0,7,2.06,2965,Transfermarkt public season performance page
+1997/98,1997,2,Mario Basler,Midfield,MF,28,Germany,34,33,9,9,7,0,0,5,16,2.12,2250,Transfermarkt public season performance page
+1997/98,1997,16965,Ruggiero Rizzitelli,Attack,FW,29,Italy,37,28,5,3,2,0,0,12,11,2.11,1357,Transfermarkt public season performance page
+1997/98,1997,210,Bixente Lizarazu,Defender,DF,27,France,32,26,0,2,3,0,0,12,5,2.04,1244,Transfermarkt public season performance page
+1997/98,1997,221,Thomas Strunz,Midfield,MF,29,Germany,29,26,4,2,2,0,0,13,4,2.04,1369,Transfermarkt public season performance page
+1997/98,1997,208,Samuel Kuffour,Defender,DF,20,"Ghana, Germany",39,25,2,0,2,0,1,2,0,2.16,2141,Transfermarkt public season performance page
+1997/98,1997,431,Frank Gerster,Midfield,MF,21,Germany,29,6,0,0,0,0,0,6,0,1.67,59,Transfermarkt public season performance page
+1997/98,1997,362,Alexander Bugera,Defender,DF,18,Germany,6,1,0,0,0,0,0,1,0,3.0,2,Transfermarkt public season performance page
+1997/98,1997,468,Dennis Grassow,Defender,DF,25,Germany,15,1,0,0,0,0,0,1,0,3.0,45,Transfermarkt public season performance page
+1998/99,1998,206,Oliver Kahn,Goalkeeper,GK,29,Germany,51,51,0,0,3,1,0,0,2,2.25,4505,Transfermarkt public season performance page
+1998/99,1998,197,Stefan Effenberg,Midfield,MF,29,Germany,51,51,16,10,14,0,0,0,9,2.35,4451,Transfermarkt public season performance page
+1998/99,1998,214,Hasan Salihamidzic,Midfield,MF,21,"Bosnia-Herzegovina, Germany",54,49,6,4,4,0,0,24,10,2.16,2656,Transfermarkt public season performance page
+1998/99,1998,204,Jens Jeremies,Midfield,MF,24,Germany,50,49,2,3,8,0,0,9,13,2.31,3530,Transfermarkt public season performance page
+1998/99,1998,192,Markus Babbel,Defender,DF,25,Germany,49,46,2,3,12,0,0,0,4,2.24,4078,Transfermarkt public season performance page
+1998/99,1998,202,Carsten Jancker,Attack,FW,23,Germany,51,45,21,14,5,1,0,13,17,2.16,2812,Transfermarkt public season performance page
+1998/99,1998,227,Alexander Zickler,Attack,FW,24,Germany,48,44,10,4,3,0,0,25,14,2.27,1971,Transfermarkt public season performance page
+1998/99,1998,1527,Lothar Matthäus,Midfield,MF,37,Germany,47,44,2,3,10,0,0,2,17,2.23,3509,Transfermarkt public season performance page
+1998/99,1998,199,Thorsten Fink,Midfield,MF,30,Germany,51,44,2,3,5,0,0,17,4,2.27,2733,Transfermarkt public season performance page
+1998/99,1998,2,Mario Basler,Midfield,MF,29,Germany,43,43,11,9,9,1,0,3,22,2.35,3247,Transfermarkt public season performance page
+1998/99,1998,209,Thomas Linke,Defender,DF,28,Germany,51,42,2,2,4,0,0,9,3,2.21,3210,Transfermarkt public season performance page
+1998/99,1998,221,Thomas Strunz,Midfield,MF,30,Germany,42,39,4,9,11,0,0,3,9,2.36,3076,Transfermarkt public season performance page
+1998/99,1998,198,Giovane Élber,Attack,FW,25,Brazil,37,37,21,10,9,0,0,1,13,2.57,3063,Transfermarkt public season performance page
+1998/99,1998,222,Michael Tarnat,Defender,DF,28,Germany,49,34,2,6,6,0,0,7,6,2.24,2428,Transfermarkt public season performance page
+1998/99,1998,210,Bixente Lizarazu,Defender,DF,28,France,36,33,3,3,7,0,0,2,1,2.48,2868,Transfermarkt public season performance page
+1998/99,1998,335,Ali Daei,Attack,FW,29,Iran,46,32,6,1,1,0,0,19,5,2.03,1589,Transfermarkt public season performance page
+1998/99,1998,12405,Thomas Helmer,Defender,DF,33,Germany,44,27,3,1,3,0,0,6,4,2.19,1857,Transfermarkt public season performance page
+1998/99,1998,208,Samuel Kuffour,Defender,DF,21,"Ghana, Germany",39,26,0,0,4,0,1,4,4,2.27,1841,Transfermarkt public season performance page
+1998/99,1998,217,Mehmet Scholl,Midfield,MF,27,"Germany, Türkiye",21,18,4,2,1,0,0,9,6,1.89,950,Transfermarkt public season performance page
+1998/99,1998,196,Bernd Dreher,Goalkeeper,GK,31,Germany,33,4,0,0,0,0,0,2,0,2.25,289,Transfermarkt public season performance page
+1998/99,1998,216,Sven Scheuer,Goalkeeper,GK,27,Germany,25,3,0,0,0,0,0,1,0,1.33,216,Transfermarkt public season performance page
+1998/99,1998,362,Alexander Bugera,Defender,DF,19,Germany,4,2,0,0,0,0,0,2,0,3.0,14,Transfermarkt public season performance page
+1998/99,1998,200,Berkant Göktan,Attack,FW,17,"Türkiye, Germany",8,2,0,0,0,0,0,2,0,1.0,39,Transfermarkt public season performance page
+1998/99,1998,205,Nils-Eric Johansson,Defender,DF,18,Sweden,6,2,0,0,0,0,0,2,0,1.5,16,Transfermarkt public season performance page
+1998/99,1998,773,David Jarolím,Midfield,MF,19,Czech Republic,5,1,0,0,0,0,0,1,0,0.0,10,Transfermarkt public season performance page
+1999/00,1999,214,Hasan Salihamidzic,Midfield,MF,22,"Bosnia-Herzegovina, Germany",55,53,5,4,12,0,0,11,9,2.19,3853,Transfermarkt public season performance page
+1999/00,1999,218,Paulo Sérgio,Attack,FW,30,Brazil,48,48,22,11,1,0,0,5,20,2.29,3730,Transfermarkt public season performance page
+1999/00,1999,215,Roque Santa Cruz,Attack,FW,17,"Paraguay, Spain",53,48,9,2,0,0,0,26,16,2.04,2084,Transfermarkt public season performance page
+1999/00,1999,206,Oliver Kahn,Goalkeeper,GK,30,Germany,45,45,0,2,2,0,0,0,1,2.29,4016,Transfermarkt public season performance page
+1999/00,1999,204,Jens Jeremies,Midfield,MF,25,Germany,45,44,4,2,14,0,1,3,6,2.02,3730,Transfermarkt public season performance page
+1999/00,1999,197,Stefan Effenberg,Midfield,MF,30,Germany,44,44,4,16,13,0,0,1,10,2.25,3659,Transfermarkt public season performance page
+1999/00,1999,192,Markus Babbel,Defender,DF,26,Germany,45,43,1,4,5,1,0,3,5,2.26,3511,Transfermarkt public season performance page
+1999/00,1999,199,Thorsten Fink,Midfield,MF,31,Germany,54,43,1,2,5,0,0,11,4,2.4,3066,Transfermarkt public season performance page
+1999/00,1999,217,Mehmet Scholl,Midfield,MF,28,"Germany, Türkiye",44,42,10,7,9,0,0,9,18,2.1,2912,Transfermarkt public season performance page
+1999/00,1999,198,Giovane Élber,Attack,FW,26,Brazil,42,41,19,5,8,0,1,12,16,2.07,2526,Transfermarkt public season performance page
+1999/00,1999,222,Michael Tarnat,Defender,DF,29,Germany,54,41,3,6,7,0,0,10,2,2.05,2862,Transfermarkt public season performance page
+1999/00,1999,209,Thomas Linke,Defender,DF,29,Germany,55,41,2,1,2,0,0,2,6,2.12,3466,Transfermarkt public season performance page
+1999/00,1999,202,Carsten Jancker,Attack,FW,24,Germany,48,40,14,8,5,0,0,12,13,2.03,2615,Transfermarkt public season performance page
+1999/00,1999,208,Samuel Kuffour,Defender,DF,22,"Ghana, Germany",43,34,3,1,6,1,1,3,0,2.15,2804,Transfermarkt public season performance page
+1999/00,1999,210,Bixente Lizarazu,Defender,DF,29,France,40,33,1,1,6,0,0,2,2,2.03,2712,Transfermarkt public season performance page
+1999/00,1999,191,Patrik Andersson,Defender,DF,27,Sweden,54,32,0,0,1,0,0,7,2,2.28,2251,Transfermarkt public season performance page
+1999/00,1999,227,Alexander Zickler,Attack,FW,25,Germany,40,28,12,3,5,0,0,13,11,2.11,1260,Transfermarkt public season performance page
+1999/00,1999,1527,Lothar Matthäus,Midfield,MF,38,Germany,28,28,1,2,8,0,0,0,12,2.25,2256,Transfermarkt public season performance page
+1999/00,1999,225,Michael Wiesinger,Midfield,MF,26,Germany,47,20,1,3,0,0,0,14,3,2.5,637,Transfermarkt public season performance page
+1999/00,1999,221,Thomas Strunz,Midfield,MF,31,Germany,16,12,1,1,3,0,0,3,2,2.33,863,Transfermarkt public season performance page
+1999/00,1999,196,Bernd Dreher,Goalkeeper,GK,32,Germany,27,8,0,0,0,0,0,1,1,2.0,638,Transfermarkt public season performance page
+1999/00,1999,226,Slawomir Wojciechowski,Midfield,MF,25,Poland,11,5,1,0,0,0,0,3,1,2.4,167,Transfermarkt public season performance page
+1999/00,1999,223,Stefan Wessels,Goalkeeper,GK,20,Germany,31,5,0,0,0,0,0,0,0,1.4,450,Transfermarkt public season performance page
+1999/00,1999,2,Mario Basler,Midfield,MF,30,Germany,3,3,0,1,0,0,0,3,0,2.33,54,Transfermarkt public season performance page
+1999/00,1999,684,Andrew Sinkala,Midfield,MF,20,Zambia,8,2,0,0,0,0,0,2,0,3.0,17,Transfermarkt public season performance page
+1999/00,1999,773,David Jarolím,Midfield,MF,20,Czech Republic,3,2,0,0,0,0,0,2,0,1.5,24,Transfermarkt public season performance page
+1999/00,1999,195,Antonio Di Salvo,Attack,FW,20,"Germany, Italy",2,1,0,0,0,0,0,1,0,0.0,55,Transfermarkt public season performance page
+1999/00,1999,205,Nils-Eric Johansson,Defender,DF,19,Sweden,3,1,0,0,0,0,0,1,0,0.0,14,Transfermarkt public season performance page
+2000/01,2000,206,Oliver Kahn,Goalkeeper,GK,31,Germany,53,53,0,1,5,1,0,0,1,2.02,4836,Transfermarkt public season performance page
+2000/01,2000,214,Hasan Salihamidzic,Midfield,MF,23,"Bosnia-Herzegovina, Germany",51,50,7,13,15,0,0,8,8,1.96,4007,Transfermarkt public season performance page
+2000/01,2000,217,Mehmet Scholl,Midfield,MF,29,"Germany, Türkiye",49,48,16,9,9,0,0,8,23,2.04,3520,Transfermarkt public season performance page
+2000/01,2000,202,Carsten Jancker,Attack,FW,25,Germany,51,45,17,7,9,0,0,17,11,1.96,2709,Transfermarkt public season performance page
+2000/01,2000,198,Giovane Élber,Attack,FW,27,Brazil,46,45,21,7,6,0,0,9,21,1.93,3262,Transfermarkt public season performance page
+2000/01,2000,209,Thomas Linke,Defender,DF,30,Germany,50,44,1,2,8,0,0,2,3,2.14,3700,Transfermarkt public season performance page
+2000/01,2000,213,Willy Sagnol,Defender,DF,23,France,48,44,0,4,6,0,0,6,6,1.93,3483,Transfermarkt public season performance page
+2000/01,2000,218,Paulo Sérgio,Attack,FW,31,Brazil,40,39,8,0,4,0,0,18,8,1.9,2084,Transfermarkt public season performance page
+2000/01,2000,208,Samuel Kuffour,Defender,DF,23,"Ghana, Germany",46,39,2,1,6,0,1,0,7,2.15,3291,Transfermarkt public season performance page
+2000/01,2000,199,Thorsten Fink,Midfield,MF,32,Germany,45,39,2,1,6,0,0,4,6,2.0,3160,Transfermarkt public season performance page
+2000/01,2000,222,Michael Tarnat,Defender,DF,30,Germany,53,38,2,5,7,0,0,7,5,1.84,2826,Transfermarkt public season performance page
+2000/01,2000,191,Patrik Andersson,Defender,DF,28,Sweden,52,37,1,3,1,0,0,3,3,2.19,3164,Transfermarkt public season performance page
+2000/01,2000,227,Alexander Zickler,Attack,FW,26,Germany,39,35,7,3,1,0,0,21,10,2.03,1357,Transfermarkt public season performance page
+2000/01,2000,204,Jens Jeremies,Midfield,MF,26,Germany,36,35,4,1,14,0,0,4,8,1.83,2749,Transfermarkt public season performance page
+2000/01,2000,219,Ciriaco Sforza,Midfield,MF,30,"Switzerland, Italy",42,34,0,2,4,0,0,4,4,2.12,2763,Transfermarkt public season performance page
+2000/01,2000,197,Stefan Effenberg,Midfield,MF,31,Germany,30,30,5,7,13,0,1,0,3,2.03,2641,Transfermarkt public season performance page
+2000/01,2000,215,Roque Santa Cruz,Attack,FW,18,"Paraguay, Spain",43,28,6,5,1,0,0,13,13,2.25,1439,Transfermarkt public season performance page
+2000/01,2000,210,Bixente Lizarazu,Defender,DF,30,France,33,27,0,4,7,1,0,3,3,2.37,2128,Transfermarkt public season performance page
+2000/01,2000,201,Owen Hargreaves,Midfield,MF,19,"England, Canada",41,21,0,1,3,0,0,11,4,2.33,994,Transfermarkt public season performance page
+2000/01,2000,225,Michael Wiesinger,Midfield,MF,27,Germany,41,15,1,2,1,0,0,4,5,1.87,883,Transfermarkt public season performance page
+2000/01,2000,221,Thomas Strunz,Midfield,MF,32,Germany,15,9,0,0,0,0,0,4,2,1.67,483,Transfermarkt public season performance page
+2000/01,2000,195,Antonio Di Salvo,Attack,FW,21,"Germany, Italy",15,6,0,0,0,0,0,6,0,1.5,101,Transfermarkt public season performance page
+2000/01,2000,223,Stefan Wessels,Goalkeeper,GK,21,Germany,17,3,0,0,0,0,0,1,0,2.33,204,Transfermarkt public season performance page
+2000/01,2000,226,Slawomir Wojciechowski,Midfield,MF,26,Poland,5,2,0,0,0,0,0,1,0,3.0,95,Transfermarkt public season performance page
+2000/01,2000,200,Berkant Göktan,Attack,FW,19,"Türkiye, Germany",2,1,0,0,0,0,0,1,0,3.0,8,Transfermarkt public season performance page
+2000/01,2000,196,Bernd Dreher,Goalkeeper,GK,33,Germany,43,1,0,0,0,0,0,0,0,3.0,90,Transfermarkt public season performance page
+2000/01,2000,532,Claudio Pizarro,Attack,FW,21,"Peru, Italy",1,1,0,0,0,0,0,0,1,3.0,118,Transfermarkt public season performance page
+2000/01,2000,315,Niko Kovac,Midfield,MF,28,Croatia,1,1,0,0,0,0,0,0,1,3.0,76,Transfermarkt public season performance page
+2000/01,2000,612,Pablo Thiam,Midfield,MF,26,"Guinea, Germany",1,1,0,0,0,0,0,1,0,3.0,2,Transfermarkt public season performance page
+2000/01,2000,75,Robert Kovac,Defender,DF,26,Croatia,1,1,0,0,0,0,0,0,0,3.0,120,Transfermarkt public season performance page
+2001/02,2001,206,Oliver Kahn,Goalkeeper,GK,32,Germany,50,50,0,0,2,0,0,0,0,1.98,4560,Transfermarkt public season performance page
+2001/02,2001,532,Claudio Pizarro,Attack,FW,22,"Peru, Italy",50,49,19,3,4,0,0,21,8,1.98,2882,Transfermarkt public season performance page
+2001/02,2001,201,Owen Hargreaves,Midfield,MF,20,"England, Canada",50,48,0,8,8,0,0,11,6,1.98,3510,Transfermarkt public season performance page
+2001/02,2001,198,Giovane Élber,Attack,FW,28,Brazil,50,46,24,8,8,0,0,6,21,1.78,3406,Transfermarkt public season performance page
+2001/02,2001,75,Robert Kovac,Defender,DF,27,Croatia,51,46,0,0,8,1,0,1,1,1.91,4100,Transfermarkt public season performance page
+2001/02,2001,199,Thorsten Fink,Midfield,MF,33,Germany,52,44,2,2,9,0,0,8,11,2.16,3171,Transfermarkt public season performance page
+2001/02,2001,213,Willy Sagnol,Defender,DF,24,France,42,40,1,7,3,0,0,1,5,2.13,3423,Transfermarkt public season performance page
+2001/02,2001,210,Bixente Lizarazu,Defender,DF,31,France,41,39,1,2,7,0,0,1,2,1.97,3417,Transfermarkt public season performance page
+2001/02,2001,208,Samuel Kuffour,Defender,DF,24,"Ghana, Germany",44,39,0,0,4,0,1,0,2,2.18,3512,Transfermarkt public season performance page
+2001/02,2001,218,Paulo Sérgio,Attack,FW,32,Brazil,44,38,5,4,4,0,0,15,12,2.05,2091,Transfermarkt public season performance page
+2001/02,2001,215,Roque Santa Cruz,Attack,FW,19,"Paraguay, Spain",45,38,9,5,0,0,0,12,15,2.11,2454,Transfermarkt public season performance page
+2001/02,2001,209,Thomas Linke,Defender,DF,31,Germany,48,32,0,1,6,0,0,2,1,1.72,2759,Transfermarkt public season performance page
+2001/02,2001,214,Hasan Salihamidzic,Midfield,MF,24,"Bosnia-Herzegovina, Germany",31,31,7,10,3,0,1,5,8,2.13,2349,Transfermarkt public season performance page
+2001/02,2001,197,Stefan Effenberg,Midfield,MF,32,Germany,29,29,3,4,10,0,0,0,6,1.55,2487,Transfermarkt public season performance page
+2001/02,2001,202,Carsten Jancker,Attack,FW,26,Germany,33,27,3,4,5,0,0,13,9,1.93,1304,Transfermarkt public season performance page
+2001/02,2001,227,Alexander Zickler,Attack,FW,27,Germany,30,25,4,0,2,0,0,15,5,1.88,1049,Transfermarkt public season performance page
+2001/02,2001,315,Niko Kovac,Midfield,MF,29,Croatia,29,25,3,1,8,0,0,8,9,1.84,1598,Transfermarkt public season performance page
+2001/02,2001,219,Ciriaco Sforza,Midfield,MF,31,"Switzerland, Italy",37,23,1,7,2,0,0,12,7,2.04,964,Transfermarkt public season performance page
+2001/02,2001,217,Mehmet Scholl,Midfield,MF,30,"Germany, Türkiye",24,23,7,9,0,0,0,7,15,1.83,1408,Transfermarkt public season performance page
+2001/02,2001,612,Pablo Thiam,Midfield,MF,27,"Guinea, Germany",33,21,0,2,2,0,0,3,3,2.05,1619,Transfermarkt public season performance page
+2001/02,2001,204,Jens Jeremies,Midfield,MF,27,Germany,27,20,1,1,5,0,0,7,8,2.25,1180,Transfermarkt public season performance page
+2001/02,2001,222,Michael Tarnat,Defender,DF,31,Germany,37,17,1,2,2,0,1,3,3,2.12,1184,Transfermarkt public season performance page
+2001/02,2001,1986,Markus Feulner,Midfield,MF,19,Germany,12,5,0,0,0,0,0,4,0,2.6,139,Transfermarkt public season performance page
+2001/02,2001,223,Stefan Wessels,Goalkeeper,GK,22,Germany,27,5,0,0,0,0,0,0,0,2.0,450,Transfermarkt public season performance page
+2001/02,2001,195,Antonio Di Salvo,Attack,FW,22,"Germany, Italy",1,1,0,0,0,0,0,1,0,0.0,2,Transfermarkt public season performance page
+2001/02,2001,2925,Steffen Hofmann,Midfield,MF,20,Germany,1,1,0,0,0,0,0,1,0,3.0,1,Transfermarkt public season performance page
+2002/03,2002,198,Giovane Élber,Attack,FW,29,Brazil,48,48,31,11,5,0,0,4,10,2.1,4020,Transfermarkt public season performance page
+2002/03,2002,532,Claudio Pizarro,Attack,FW,23,"Peru, Italy",46,45,19,8,3,0,0,6,11,2.09,3455,Transfermarkt public season performance page
+2002/03,2002,206,Oliver Kahn,Goalkeeper,GK,33,Germany,45,45,0,0,3,0,0,0,1,2.2,4041,Transfermarkt public season performance page
+2002/03,2002,209,Thomas Linke,Defender,DF,32,Germany,48,44,1,0,5,0,0,2,0,2.2,3820,Transfermarkt public season performance page
+2002/03,2002,89,Zé Roberto,Midfield,MF,27,"Brazil, Germany",42,42,2,15,1,0,0,6,15,2.07,3254,Transfermarkt public season performance page
+2002/03,2002,204,Jens Jeremies,Midfield,MF,28,Germany,41,40,1,3,8,0,0,1,20,2.15,3248,Transfermarkt public season performance page
+2002/03,2002,63,Michael Ballack,Midfield,MF,25,Germany,38,38,15,13,10,0,0,0,7,2.32,3295,Transfermarkt public season performance page
+2002/03,2002,201,Owen Hargreaves,Midfield,MF,21,"England, Canada",35,35,2,8,1,0,0,8,8,2.14,2500,Transfermarkt public season performance page
+2002/03,2002,75,Robert Kovac,Defender,DF,28,Croatia,45,35,0,1,7,0,0,1,0,2.0,3147,Transfermarkt public season performance page
+2002/03,2002,210,Bixente Lizarazu,Defender,DF,32,France,35,34,2,6,3,0,0,2,6,2.21,2873,Transfermarkt public season performance page
+2002/03,2002,213,Willy Sagnol,Defender,DF,25,France,38,33,3,6,4,0,0,4,5,2.09,2536,Transfermarkt public season performance page
+2002/03,2002,208,Samuel Kuffour,Defender,DF,25,"Ghana, Germany",45,30,1,0,1,0,0,2,3,2.07,2489,Transfermarkt public season performance page
+2002/03,2002,217,Mehmet Scholl,Midfield,MF,31,"Germany, Türkiye",27,27,4,12,3,0,0,9,13,2.15,1569,Transfermarkt public season performance page
+2002/03,2002,315,Niko Kovac,Midfield,MF,30,Croatia,36,25,2,1,6,0,0,12,4,1.96,1414,Transfermarkt public season performance page
+2002/03,2002,214,Hasan Salihamidzic,Midfield,MF,25,"Bosnia-Herzegovina, Germany",22,22,5,5,5,0,0,0,7,1.68,1831,Transfermarkt public season performance page
+2002/03,2002,222,Michael Tarnat,Defender,DF,32,Germany,40,22,2,3,1,0,0,7,5,1.64,1429,Transfermarkt public season performance page
+2002/03,2002,215,Roque Santa Cruz,Attack,FW,20,"Paraguay, Spain",19,19,7,1,1,0,0,9,3,2.32,1047,Transfermarkt public season performance page
+2002/03,2002,227,Alexander Zickler,Attack,FW,28,Germany,34,18,4,0,0,0,0,14,1,1.78,522,Transfermarkt public season performance page
+2002/03,2002,2514,Bastian Schweinsteiger,Midfield,MF,17,Germany,22,16,2,2,2,0,0,6,9,2.31,770,Transfermarkt public season performance page
+2002/03,2002,199,Thorsten Fink,Midfield,MF,34,Germany,36,16,0,0,2,0,0,12,1,2.31,494,Transfermarkt public season performance page
+2002/03,2002,1986,Markus Feulner,Midfield,MF,20,Germany,29,14,1,2,0,0,0,12,2,1.79,368,Transfermarkt public season performance page
+2002/03,2002,337,Sebastian Deisler,Midfield,MF,22,Germany,10,10,0,4,0,0,0,7,3,2.5,283,Transfermarkt public season performance page
+2002/03,2002,612,Pablo Thiam,Midfield,MF,28,"Guinea, Germany",16,6,0,0,0,0,0,5,1,1.67,251,Transfermarkt public season performance page
+2002/03,2002,223,Stefan Wessels,Goalkeeper,GK,23,Germany,27,5,0,0,0,0,0,1,0,0.4,429,Transfermarkt public season performance page
+2002/03,2002,2623,Piotr Trochowski,Midfield,MF,18,Germany,3,3,0,0,0,0,0,3,0,0.33,77,Transfermarkt public season performance page
+2002/03,2002,2219,Philipp Lahm,Defender,DF,18,Germany,1,1,0,0,0,0,0,1,0,1.0,1,Transfermarkt public season performance page
+2002/03,2002,2309,Zvjezdan Misimovic,Midfield,MF,20,"Bosnia-Herzegovina, Germany",6,1,0,0,0,0,0,1,0,0.0,13,Transfermarkt public season performance page
+2003/04,2003,214,Hasan Salihamidzic,Midfield,MF,26,"Bosnia-Herzegovina, Germany",46,46,5,4,6,0,1,10,6,1.83,3406,Transfermarkt public season performance page
+2003/04,2003,206,Oliver Kahn,Goalkeeper,GK,34,Germany,46,46,0,1,3,0,0,0,1,1.83,4171,Transfermarkt public season performance page
+2003/04,2003,3994,Roy Makaay,Attack,FW,28,Netherlands,44,44,31,4,2,0,0,1,8,1.89,3882,Transfermarkt public season performance page
+2003/04,2003,532,Claudio Pizarro,Attack,FW,24,"Peru, Italy",43,43,12,7,2,1,0,16,11,1.91,2490,Transfermarkt public season performance page
+2003/04,2003,215,Roque Santa Cruz,Attack,FW,21,"Paraguay, Spain",41,41,9,3,2,0,0,14,18,1.8,2465,Transfermarkt public season performance page
+2003/04,2003,63,Michael Ballack,Midfield,MF,26,Germany,40,40,11,14,11,2,0,0,2,1.8,3610,Transfermarkt public season performance page
+2003/04,2003,89,Zé Roberto,Midfield,MF,28,"Brazil, Germany",41,40,2,14,4,0,1,3,17,1.83,3226,Transfermarkt public season performance page
+2003/04,2003,210,Bixente Lizarazu,Defender,DF,33,France,36,35,1,2,8,0,0,0,8,1.83,2998,Transfermarkt public season performance page
+2003/04,2003,201,Owen Hargreaves,Midfield,MF,22,"England, Canada",36,35,2,2,6,0,0,0,5,1.8,3082,Transfermarkt public season performance page
+2003/04,2003,2514,Bastian Schweinsteiger,Midfield,MF,18,Germany,39,33,4,5,5,0,0,13,14,1.94,1826,Transfermarkt public season performance page
+2003/04,2003,208,Samuel Kuffour,Defender,DF,26,"Ghana, Germany",40,33,1,1,7,0,0,1,1,1.73,2924,Transfermarkt public season performance page
+2003/04,2003,204,Jens Jeremies,Midfield,MF,29,Germany,37,30,1,1,7,0,0,11,4,1.9,1897,Transfermarkt public season performance page
+2003/04,2003,213,Willy Sagnol,Defender,DF,26,France,32,30,1,5,7,0,0,6,6,2.03,2089,Transfermarkt public season performance page
+2003/04,2003,75,Robert Kovac,Defender,DF,29,Croatia,31,28,0,0,6,0,0,0,3,1.86,2482,Transfermarkt public season performance page
+2003/04,2003,209,Thomas Linke,Defender,DF,33,Germany,40,28,0,0,3,0,1,3,0,1.93,2309,Transfermarkt public season performance page
+2003/04,2003,2963,Martín Demichelis,Defender,DF,22,"Argentina, Italy",35,21,2,2,7,0,0,4,7,1.48,1421,Transfermarkt public season performance page
+2003/04,2003,337,Sebastian Deisler,Midfield,MF,23,Germany,16,15,4,4,0,0,0,5,5,2.0,870,Transfermarkt public season performance page
+2003/04,2003,2623,Piotr Trochowski,Midfield,MF,19,Germany,35,11,1,0,0,0,0,11,0,2.27,146,Transfermarkt public season performance page
+2003/04,2003,1261,Tobias Rau,Defender,DF,21,Germany,21,11,0,1,2,0,0,4,3,2.0,587,Transfermarkt public season performance page
+2003/04,2003,217,Mehmet Scholl,Midfield,MF,32,"Germany, Türkiye",11,9,1,2,0,0,0,5,2,1.22,391,Transfermarkt public season performance page
+2003/04,2003,2233,Christian Lell,Defender,DF,18,"Germany, Austria",14,5,0,0,0,0,0,4,0,2.6,197,Transfermarkt public season performance page
+2003/04,2003,198,Giovane Élber,Attack,FW,30,Brazil,5,5,2,2,1,0,0,2,0,2.0,327,Transfermarkt public season performance page
+2003/04,2003,2309,Zvjezdan Misimovic,Midfield,MF,21,"Bosnia-Herzegovina, Germany",10,3,0,0,0,0,0,3,0,3.0,11,Transfermarkt public season performance page
+2003/04,2003,1986,Markus Feulner,Midfield,MF,21,Germany,8,2,0,0,1,0,0,2,0,0.5,30,Transfermarkt public season performance page
+2003/04,2003,2421,Michael Rensing,Goalkeeper,GK,19,"Germany, Serbia",43,2,0,0,0,0,0,1,0,3.0,119,Transfermarkt public season performance page
+2003/04,2003,2989,Paolo Guerrero,Attack,FW,19,Peru,4,1,0,0,0,0,0,1,0,3.0,14,Transfermarkt public season performance page
+2003/04,2003,199,Thorsten Fink,Midfield,MF,35,Germany,6,1,0,0,0,0,0,1,0,0.0,18,Transfermarkt public season performance page
+2004/05,2004,206,Oliver Kahn,Goalkeeper,GK,35,Germany,49,49,0,0,0,0,0,0,3,2.2,4275,Transfermarkt public season performance page
+2004/05,2004,77,Lúcio,Defender,DF,26,Brazil,48,48,3,0,5,0,1,1,3,2.23,4144,Transfermarkt public season performance page
+2004/05,2004,3994,Roy Makaay,Attack,FW,29,Netherlands,48,48,34,17,2,0,0,0,8,2.38,4093,Transfermarkt public season performance page
+2004/05,2004,214,Hasan Salihamidzic,Midfield,MF,27,"Bosnia-Herzegovina, Germany",47,45,5,2,4,0,1,7,13,2.29,3361,Transfermarkt public season performance page
+2004/05,2004,528,Torsten Frings,Midfield,MF,27,Germany,49,45,5,6,7,0,0,6,11,2.27,3445,Transfermarkt public season performance page
+2004/05,2004,63,Michael Ballack,Midfield,MF,27,Germany,43,42,20,8,11,0,0,0,2,2.12,3746,Transfermarkt public season performance page
+2004/05,2004,2514,Bastian Schweinsteiger,Midfield,MF,19,Germany,43,38,4,9,6,0,0,13,16,2.26,2476,Transfermarkt public season performance page
+2004/05,2004,201,Owen Hargreaves,Midfield,MF,23,"England, Canada",44,38,3,4,5,0,0,10,13,2.05,2315,Transfermarkt public season performance page
+2004/05,2004,89,Zé Roberto,Midfield,MF,29,"Brazil, Germany",42,36,3,11,4,0,0,7,17,2.25,2356,Transfermarkt public season performance page
+2004/05,2004,532,Claudio Pizarro,Attack,FW,25,"Peru, Italy",37,35,21,10,2,0,0,2,11,2.29,2670,Transfermarkt public season performance page
+2004/05,2004,2963,Martín Demichelis,Defender,DF,23,"Argentina, Italy",50,35,0,1,9,0,0,10,3,2.46,2302,Transfermarkt public season performance page
+2004/05,2004,75,Robert Kovac,Defender,DF,30,Croatia,41,34,0,1,7,0,0,2,2,2.29,2792,Transfermarkt public season performance page
+2004/05,2004,337,Sebastian Deisler,Midfield,MF,24,Germany,40,34,6,8,3,0,0,16,12,2.44,1628,Transfermarkt public season performance page
+2004/05,2004,213,Willy Sagnol,Defender,DF,27,France,32,32,1,7,3,0,0,2,5,2.19,2610,Transfermarkt public season performance page
+2004/05,2004,217,Mehmet Scholl,Midfield,MF,33,"Germany, Türkiye",29,27,5,9,1,0,0,20,5,2.52,1206,Transfermarkt public season performance page
+2004/05,2004,2989,Paolo Guerrero,Attack,FW,20,Peru,31,20,7,4,1,0,0,14,1,1.85,976,Transfermarkt public season performance page
+2004/05,2004,210,Bixente Lizarazu,Defender,DF,34,France,19,19,0,0,4,0,0,0,6,2.37,1489,Transfermarkt public season performance page
+2004/05,2004,209,Thomas Linke,Defender,DF,34,Germany,27,18,0,0,5,0,0,3,0,1.78,1389,Transfermarkt public season performance page
+2004/05,2004,305,Vahid Hashemian,Attack,FW,27,Iran,33,15,1,0,0,0,0,11,3,2.33,470,Transfermarkt public season performance page
+2004/05,2004,208,Samuel Kuffour,Defender,DF,27,"Ghana, Germany",22,13,0,1,2,0,1,2,3,2.08,965,Transfermarkt public season performance page
+2004/05,2004,1742,Andreas Görlitz,Defender,DF,22,Germany,17,12,0,0,1,1,0,4,2,1.92,782,Transfermarkt public season performance page
+2004/05,2004,204,Jens Jeremies,Midfield,MF,30,Germany,33,12,0,0,2,0,0,9,3,2.67,353,Transfermarkt public season performance page
+2004/05,2004,1261,Tobias Rau,Defender,DF,22,Germany,15,8,0,0,2,0,0,0,2,1.88,686,Transfermarkt public season performance page
+2004/05,2004,215,Roque Santa Cruz,Attack,FW,22,"Paraguay, Spain",9,7,4,3,0,0,0,2,2,2.29,459,Transfermarkt public season performance page
+2004/05,2004,2421,Michael Rensing,Goalkeeper,GK,20,"Germany, Serbia",49,6,0,0,0,0,0,3,0,3.0,405,Transfermarkt public season performance page
+2004/05,2004,227,Alexander Zickler,Attack,FW,30,Germany,1,1,0,0,0,0,0,1,0,3.0,8,Transfermarkt public season performance page
+2004/05,2004,2623,Piotr Trochowski,Midfield,MF,20,Germany,1,1,0,0,0,0,0,1,0,3.0,12,Transfermarkt public season performance page
+2005/06,2005,3994,Roy Makaay,Attack,FW,30,Netherlands,47,45,20,7,2,0,0,2,12,2.16,3757,Transfermarkt public season performance page
+2005/06,2005,3574,Valérien Ismaël,Defender,DF,29,"France, Guadeloupe",45,45,2,0,8,1,0,0,0,2.2,4064,Transfermarkt public season performance page
+2005/06,2005,206,Oliver Kahn,Goalkeeper,GK,36,Germany,44,44,0,0,2,0,0,0,4,2.2,3813,Transfermarkt public season performance page
+2005/06,2005,213,Willy Sagnol,Defender,DF,28,France,44,44,1,11,10,0,0,0,2,2.23,3980,Transfermarkt public season performance page
+2005/06,2005,77,Lúcio,Defender,DF,27,Brazil,43,43,2,4,4,0,0,0,0,2.28,3930,Transfermarkt public season performance page
+2005/06,2005,2514,Bastian Schweinsteiger,Midfield,MF,20,Germany,46,42,3,7,6,0,0,14,15,2.1,2772,Transfermarkt public season performance page
+2005/06,2005,2963,Martín Demichelis,Defender,DF,24,"Argentina, Italy",43,40,3,4,6,0,1,3,5,2.1,3367,Transfermarkt public season performance page
+2005/06,2005,89,Zé Roberto,Midfield,MF,30,"Brazil, Germany",45,39,1,6,4,0,0,8,15,2.28,2771,Transfermarkt public season performance page
+2005/06,2005,532,Claudio Pizarro,Attack,FW,26,"Peru, Italy",44,38,17,4,6,0,0,4,6,2.13,3113,Transfermarkt public season performance page
+2005/06,2005,63,Michael Ballack,Midfield,MF,28,Germany,37,37,16,5,14,0,0,0,3,2.0,3314,Transfermarkt public season performance page
+2005/06,2005,210,Bixente Lizarazu,Defender,DF,35,France,36,27,0,1,1,0,0,2,16,2.37,1704,Transfermarkt public season performance page
+2005/06,2005,217,Mehmet Scholl,Midfield,MF,34,"Germany, Türkiye",34,27,5,2,1,0,0,24,2,2.04,778,Transfermarkt public season performance page
+2005/06,2005,2219,Philipp Lahm,Defender,DF,21,Germany,30,27,0,1,2,0,0,10,1,2.11,1899,Transfermarkt public season performance page
+2005/06,2005,15412,Ali Karimi,Midfield,MF,26,Iran,33,26,3,3,1,0,0,11,15,2.19,1246,Transfermarkt public season performance page
+2005/06,2005,337,Sebastian Deisler,Midfield,MF,25,Germany,34,26,3,5,3,0,1,5,11,2.23,1662,Transfermarkt public season performance page
+2005/06,2005,214,Hasan Salihamidzic,Midfield,MF,28,"Bosnia-Herzegovina, Germany",33,25,2,3,3,0,0,8,13,1.96,1236,Transfermarkt public season performance page
+2005/06,2005,201,Owen Hargreaves,Midfield,MF,24,"England, Canada",29,24,3,2,7,0,0,3,7,2.42,1748,Transfermarkt public season performance page
+2005/06,2005,2989,Paolo Guerrero,Attack,FW,21,Peru,44,24,6,6,4,0,0,17,2,2.08,1012,Transfermarkt public season performance page
+2005/06,2005,215,Roque Santa Cruz,Attack,FW,23,"Paraguay, Spain",20,19,4,2,1,0,0,6,10,2.26,1065,Transfermarkt public season performance page
+2005/06,2005,204,Jens Jeremies,Midfield,MF,31,Germany,44,18,0,1,1,0,0,14,2,2.67,587,Transfermarkt public season performance page
+2005/06,2005,14856,Andreas Ottl,Midfield,MF,20,Germany,27,10,2,0,1,0,0,6,0,2.4,515,Transfermarkt public season performance page
+2005/06,2005,2421,Michael Rensing,Goalkeeper,GK,21,"Germany, Serbia",35,8,0,0,0,0,0,4,0,1.63,567,Transfermarkt public season performance page
+2005/06,2005,196,Bernd Dreher,Goalkeeper,GK,38,Germany,19,1,0,0,0,0,0,0,0,3.0,90,Transfermarkt public season performance page
+2005/06,2005,28944,Julio dos Santos,Midfield,MF,22,"Paraguay, Spain",6,1,0,1,0,0,0,0,0,1.0,90,Transfermarkt public season performance page
+2006/07,2006,2219,Philipp Lahm,Defender,DF,22,Germany,48,48,1,6,4,0,0,0,3,1.75,4299,Transfermarkt public season performance page
+2006/07,2006,4740,Daniel Van Buyten,Defender,DF,28,Belgium,47,46,5,0,3,0,0,0,2,1.72,4138,Transfermarkt public season performance page
+2006/07,2006,3994,Roy Makaay,Attack,FW,31,Netherlands,49,46,18,7,2,0,0,2,23,1.72,3687,Transfermarkt public season performance page
+2006/07,2006,532,Claudio Pizarro,Attack,FW,27,"Peru, Italy",46,45,12,7,2,0,0,14,11,1.69,2929,Transfermarkt public season performance page
+2006/07,2006,214,Hasan Salihamidzic,Midfield,MF,29,"Bosnia-Herzegovina, Germany",46,44,5,9,7,0,0,9,16,1.64,3088,Transfermarkt public season performance page
+2006/07,2006,206,Oliver Kahn,Goalkeeper,GK,37,Germany,44,43,0,0,4,0,0,0,0,1.72,3870,Transfermarkt public season performance page
+2006/07,2006,2514,Bastian Schweinsteiger,Midfield,MF,21,Germany,40,40,6,8,8,1,0,2,13,1.78,3340,Transfermarkt public season performance page
+2006/07,2006,3515,Mark van Bommel,Midfield,MF,29,Netherlands,40,40,8,5,13,1,0,0,10,1.73,3452,Transfermarkt public season performance page
+2006/07,2006,215,Roque Santa Cruz,Attack,FW,24,"Paraguay, Spain",48,38,3,1,1,0,0,21,11,1.74,1739,Transfermarkt public season performance page
+2006/07,2006,77,Lúcio,Defender,DF,28,Brazil,37,37,2,3,3,0,1,1,2,1.57,3265,Transfermarkt public season performance page
+2006/07,2006,213,Willy Sagnol,Defender,DF,29,France,37,37,1,8,10,0,0,0,4,1.76,3327,Transfermarkt public season performance page
+2006/07,2006,14856,Andreas Ottl,Midfield,MF,21,Germany,46,35,2,4,4,0,0,2,9,1.94,2704,Transfermarkt public season performance page
+2006/07,2006,2963,Martín Demichelis,Defender,DF,25,"Argentina, Italy",43,35,3,3,10,0,0,11,6,1.89,2205,Transfermarkt public season performance page
+2006/07,2006,15185,Lukas Podolski,Attack,FW,21,"Germany, Poland",35,34,7,4,2,0,0,14,13,1.71,1920,Transfermarkt public season performance page
+2006/07,2006,217,Mehmet Scholl,Midfield,MF,35,"Germany, Türkiye",33,20,1,0,1,0,0,19,1,1.65,448,Transfermarkt public season performance page
+2006/07,2006,201,Owen Hargreaves,Midfield,MF,25,"England, Canada",20,17,0,1,2,0,0,0,2,1.53,1500,Transfermarkt public season performance page
+2006/07,2006,15412,Ali Karimi,Midfield,MF,27,Iran,37,16,1,1,0,0,0,8,5,1.31,769,Transfermarkt public season performance page
+2006/07,2006,2233,Christian Lell,Defender,DF,21,"Germany, Austria",32,16,0,1,2,0,0,5,2,1.94,992,Transfermarkt public season performance page
+2006/07,2006,1742,Andreas Görlitz,Defender,DF,24,Germany,18,13,0,0,1,0,0,9,4,1.92,399,Transfermarkt public season performance page
+2006/07,2006,28944,Julio dos Santos,Midfield,MF,23,"Paraguay, Spain",24,8,0,0,1,0,0,8,0,2.38,152,Transfermarkt public season performance page
+2006/07,2006,2421,Michael Rensing,Goalkeeper,GK,22,"Germany, Serbia",44,5,0,0,0,0,0,0,0,1.6,510,Transfermarkt public season performance page
+2006/07,2006,337,Sebastian Deisler,Midfield,MF,26,Germany,6,5,0,2,0,0,0,5,0,2.2,147,Transfermarkt public season performance page
+2006/07,2006,39728,Mats Hummels,Defender,DF,17,Germany,10,2,0,0,0,0,0,2,0,3.0,113,Transfermarkt public season performance page
+2006/07,2006,32660,Stefan Maierhofer,Attack,FW,23,Austria,5,2,0,0,0,0,0,2,0,1.5,11,Transfermarkt public season performance page
+2006/07,2006,196,Bernd Dreher,Goalkeeper,GK,39,Germany,9,1,0,0,0,0,0,0,0,3.0,90,Transfermarkt public season performance page
+2006/07,2006,32065,Louis Ngwat-Mahop,Attack,FW,18,Cameroon,2,1,0,0,0,0,0,1,0,3.0,2,Transfermarkt public season performance page
+2006/07,2006,35493,Stephan Fürstner,Midfield,MF,18,Germany,8,1,0,0,0,0,0,1,0,1.0,3,Transfermarkt public season performance page
+2006/07,2006,3574,Valérien Ismaël,Defender,DF,30,"France, Guadeloupe",4,1,0,0,0,0,0,1,0,3.0,1,Transfermarkt public season performance page
+2007/08,2007,89,Zé Roberto,Midfield,MF,32,"Brazil, Germany",51,49,5,4,7,0,0,3,14,2.24,4068,Transfermarkt public season performance page
+2007/08,2007,2514,Bastian Schweinsteiger,Midfield,MF,22,Germany,49,48,2,11,8,0,0,11,18,2.19,3209,Transfermarkt public season performance page
+2007/08,2007,2233,Christian Lell,Defender,DF,22,"Germany, Austria",56,48,2,4,8,0,0,11,8,2.19,3388,Transfermarkt public season performance page
+2007/08,2007,3515,Mark van Bommel,Midfield,MF,30,Netherlands,49,48,3,5,12,2,0,2,13,2.29,3998,Transfermarkt public season performance page
+2007/08,2007,10,Miroslav Klose,Attack,FW,29,Germany,47,47,21,12,2,0,0,8,22,2.11,3452,Transfermarkt public season performance page
+2007/08,2007,22068,Franck Ribéry,Attack,FW,24,France,46,46,19,20,3,0,0,5,22,2.22,3727,Transfermarkt public season performance page
+2007/08,2007,5980,Luca Toni,Attack,FW,30,Italy,46,46,39,11,9,1,0,1,12,2.24,3864,Transfermarkt public season performance page
+2007/08,2007,77,Lúcio,Defender,DF,29,Brazil,48,46,3,2,4,0,1,0,1,2.17,4223,Transfermarkt public season performance page
+2007/08,2007,2963,Martín Demichelis,Defender,DF,26,"Argentina, Italy",49,44,1,0,4,0,0,0,1,2.27,4045,Transfermarkt public season performance page
+2007/08,2007,206,Oliver Kahn,Goalkeeper,GK,38,Germany,43,42,0,0,4,0,0,0,3,2.21,3830,Transfermarkt public season performance page
+2007/08,2007,15185,Lukas Podolski,Attack,FW,22,"Germany, Poland",44,41,10,8,5,0,0,22,5,1.98,2129,Transfermarkt public season performance page
+2007/08,2007,1792,Hamit Altıntop,Midfield,MF,24,"Türkiye, Germany",40,40,8,5,3,0,0,10,9,2.33,2760,Transfermarkt public season performance page
+2007/08,2007,2219,Philipp Lahm,Defender,DF,23,Germany,46,40,1,6,3,0,0,2,3,2.1,3530,Transfermarkt public season performance page
+2007/08,2007,14856,Andreas Ottl,Midfield,MF,22,Germany,54,33,3,1,0,0,0,18,2,2.55,1530,Transfermarkt public season performance page
+2007/08,2007,16624,Marcell Jansen,Defender,DF,21,Germany,38,33,0,3,1,0,0,2,5,2.27,2796,Transfermarkt public season performance page
+2007/08,2007,4740,Daniel Van Buyten,Defender,DF,29,Belgium,47,27,3,1,1,0,0,3,1,2.33,2215,Transfermarkt public season performance page
+2007/08,2007,20137,José Sosa,Midfield,MF,22,Argentina,46,25,0,3,1,0,0,15,3,2.0,1182,Transfermarkt public season performance page
+2007/08,2007,31909,Toni Kroos,Midfield,MF,17,Germany,41,20,1,4,2,0,0,14,6,2.3,609,Transfermarkt public season performance page
+2007/08,2007,2421,Michael Rensing,Goalkeeper,GK,23,"Germany, Serbia",51,18,0,1,1,0,0,3,0,2.28,1420,Transfermarkt public season performance page
+2007/08,2007,213,Willy Sagnol,Defender,DF,30,France,19,17,0,2,1,0,0,4,6,2.35,1115,Transfermarkt public season performance page
+2007/08,2007,3114,Jan Schlaudraff,Attack,FW,23,Germany,38,14,0,1,0,0,0,13,1,2.21,249,Transfermarkt public season performance page
+2007/08,2007,39743,Sandro Wagner,Attack,FW,19,Germany,11,8,1,1,1,0,0,7,1,2.75,184,Transfermarkt public season performance page
+2007/08,2007,52947,Breno,Defender,DF,17,Brazil,14,2,0,0,0,0,0,1,0,0.5,107,Transfermarkt public season performance page
+2007/08,2007,28944,Julio dos Santos,Midfield,MF,24,"Paraguay, Spain",1,1,0,0,0,0,0,1,0,3.0,15,Transfermarkt public season performance page
+2008/09,2008,2514,Bastian Schweinsteiger,Midfield,MF,23,Germany,46,44,9,14,3,0,0,2,26,2.11,3328,Transfermarkt public season performance page
+2008/09,2008,77,Lúcio,Defender,DF,30,Brazil,45,44,2,2,4,0,0,0,5,2.14,3842,Transfermarkt public season performance page
+2008/09,2008,89,Zé Roberto,Midfield,MF,33,"Brazil, Germany",42,42,7,12,4,0,0,2,12,2.0,3425,Transfermarkt public season performance page
+2008/09,2008,3515,Mark van Bommel,Midfield,MF,31,Netherlands,45,41,3,1,13,1,0,0,1,1.95,3579,Transfermarkt public season performance page
+2008/09,2008,2963,Martín Demichelis,Defender,DF,27,"Argentina, Italy",42,40,4,1,11,0,0,0,1,2.0,3555,Transfermarkt public season performance page
+2008/09,2008,2219,Philipp Lahm,Defender,DF,24,Germany,40,39,4,2,4,0,0,0,3,2.05,3432,Transfermarkt public season performance page
+2008/09,2008,10,Miroslav Klose,Attack,FW,30,Germany,39,38,20,10,3,0,0,3,12,2.13,2889,Transfermarkt public season performance page
+2008/09,2008,2421,Michael Rensing,Goalkeeper,GK,24,"Germany, Serbia",41,37,0,0,4,0,0,0,0,2.0,3330,Transfermarkt public season performance page
+2008/09,2008,22068,Franck Ribéry,Attack,FW,25,France,36,36,14,20,6,1,0,3,4,1.94,2989,Transfermarkt public season performance page
+2008/09,2008,5980,Luca Toni,Attack,FW,31,Italy,35,35,18,12,5,0,0,0,15,2.0,2884,Transfermarkt public season performance page
+2008/09,2008,692,Tim Borowski,Midfield,MF,28,"Germany, Poland",44,35,7,1,8,0,0,25,4,1.74,1289,Transfermarkt public season performance page
+2008/09,2008,14856,Andreas Ottl,Midfield,MF,23,Germany,48,32,0,1,4,0,0,19,4,2.16,1349,Transfermarkt public season performance page
+2008/09,2008,15185,Lukas Podolski,Attack,FW,23,"Germany, Poland",34,31,9,8,3,0,0,14,10,2.03,1853,Transfermarkt public season performance page
+2008/09,2008,2233,Christian Lell,Defender,DF,23,"Germany, Austria",39,28,0,2,6,0,0,3,9,1.96,2021,Transfermarkt public season performance page
+2008/09,2008,5837,Massimo Oddo,Defender,DF,32,Italy,37,27,0,6,5,0,1,5,5,2.07,2100,Transfermarkt public season performance page
+2008/09,2008,4740,Daniel Van Buyten,Defender,DF,30,Belgium,43,25,4,1,1,0,0,6,2,2.24,1730,Transfermarkt public season performance page
+2008/09,2008,20137,José Sosa,Midfield,MF,23,Argentina,40,21,2,0,2,0,0,11,6,1.9,1017,Transfermarkt public season performance page
+2008/09,2008,1792,Hamit Altıntop,Midfield,MF,25,"Türkiye, Germany",21,18,2,2,0,0,0,10,6,1.72,779,Transfermarkt public season performance page
+2008/09,2008,294,Hans Jörg Butt,Goalkeeper,GK,34,Germany,44,11,0,1,0,0,0,0,0,2.09,990,Transfermarkt public season performance page
+2008/09,2008,52947,Breno,Defender,DF,18,Brazil,28,9,0,0,0,0,0,5,0,1.78,458,Transfermarkt public season performance page
+2008/09,2008,31909,Toni Kroos,Midfield,MF,18,Germany,18,9,1,1,1,0,0,6,1,2.11,387,Transfermarkt public season performance page
+2008/09,2008,68,Landon Donovan,Attack,FW,26,"United States, Canada",8,7,0,0,0,0,0,7,0,1.43,177,Transfermarkt public season performance page
+2008/09,2008,58358,Thomas Müller,Attack,FW,18,Germany,12,5,1,0,0,0,0,5,0,2.6,47,Transfermarkt public season performance page
+2009/10,2009,2219,Philipp Lahm,Defender,DF,25,Germany,53,53,1,12,2,0,0,0,1,2.08,4784,Transfermarkt public season performance page
+2009/10,2009,58358,Thomas Müller,Attack,FW,19,Germany,52,52,19,16,3,1,0,6,14,2.12,4040,Transfermarkt public season performance page
+2009/10,2009,2514,Bastian Schweinsteiger,Midfield,MF,24,Germany,49,49,3,3,10,0,0,0,9,2.0,4326,Transfermarkt public season performance page
+2009/10,2009,54659,Holger Badstuber,Defender,DF,20,Germany,52,49,1,3,6,0,0,0,2,2.0,4396,Transfermarkt public season performance page
+2009/10,2009,4740,Daniel Van Buyten,Defender,DF,31,Belgium,49,48,9,4,2,0,1,0,9,2.08,4057,Transfermarkt public season performance page
+2009/10,2009,294,Hans Jörg Butt,Goalkeeper,GK,35,Germany,52,47,1,0,1,0,0,0,1,2.11,4215,Transfermarkt public season performance page
+2009/10,2009,6288,Mario Gómez,Attack,FW,23,"Germany, Spain",49,45,14,8,1,0,0,17,8,2.09,2673,Transfermarkt public season performance page
+2009/10,2009,7427,Ivica Olic,Attack,FW,29,Croatia,43,41,19,8,3,0,0,8,26,2.2,2634,Transfermarkt public season performance page
+2009/10,2009,3515,Mark van Bommel,Midfield,MF,32,Netherlands,40,40,2,7,16,0,0,0,6,2.13,3537,Transfermarkt public season performance page
+2009/10,2009,10,Miroslav Klose,Attack,FW,31,Germany,44,38,6,2,3,0,0,20,12,1.84,1765,Transfermarkt public season performance page
+2009/10,2009,4360,Arjen Robben,Attack,FW,25,Netherlands,38,37,23,8,3,0,0,8,12,2.16,2763,Transfermarkt public season performance page
+2009/10,2009,2963,Martín Demichelis,Defender,DF,28,"Argentina, Italy",35,34,1,0,7,0,0,6,1,2.29,2653,Transfermarkt public season performance page
+2009/10,2009,14944,Anatoliy Tymoshchuk,Midfield,MF,30,"Ukraine, Russia",52,32,1,2,3,0,0,16,3,2.16,1549,Transfermarkt public season performance page
+2009/10,2009,25617,Danijel Pranjic,Defender,DF,27,Croatia,50,31,1,3,4,0,0,10,12,2.0,1828,Transfermarkt public season performance page
+2009/10,2009,22068,Franck Ribéry,Attack,FW,26,France,30,30,7,12,2,0,1,10,9,2.2,1928,Transfermarkt public season performance page
+2009/10,2009,1792,Hamit Altıntop,Midfield,MF,26,"Türkiye, Germany",46,26,1,3,2,1,0,13,7,1.96,1085,Transfermarkt public season performance page
+2009/10,2009,39717,Diego Contento,Defender,DF,19,"Germany, Italy",23,14,0,2,0,0,0,3,1,2.36,1124,Transfermarkt public season performance page
+2009/10,2009,16731,Edson Braafheid,Defender,DF,26,"Netherlands, Suriname",25,14,0,0,1,0,0,5,2,2.0,864,Transfermarkt public season performance page
+2009/10,2009,14856,Andreas Ottl,Midfield,MF,24,Germany,23,9,0,1,0,0,0,6,0,1.89,382,Transfermarkt public season performance page
+2009/10,2009,5980,Luca Toni,Attack,FW,32,Italy,9,8,1,2,1,0,0,2,4,1.75,512,Transfermarkt public season performance page
+2009/10,2009,2421,Michael Rensing,Goalkeeper,GK,25,"Germany, Serbia",44,7,0,0,0,0,0,1,0,2.0,585,Transfermarkt public season performance page
+2009/10,2009,59016,David Alaba,Defender,DF,17,Austria,13,6,0,1,0,0,0,3,0,1.67,332,Transfermarkt public season performance page
+2009/10,2009,20137,José Sosa,Midfield,MF,24,Argentina,9,6,0,1,0,0,0,3,2,1.83,235,Transfermarkt public season performance page
+2009/10,2009,16474,Alexander Baumjohann,Midfield,MF,22,"Germany, Australia",6,4,0,1,0,0,0,3,1,2.0,119,Transfermarkt public season performance page
+2009/10,2009,52947,Breno,Defender,DF,19,Brazil,20,4,0,0,0,0,0,2,0,2.25,224,Transfermarkt public season performance page
+2009/10,2009,1742,Andreas Görlitz,Defender,DF,27,Germany,22,1,0,0,0,0,0,1,0,3.0,16,Transfermarkt public season performance page
+2009/10,2009,2233,Christian Lell,Defender,DF,24,"Germany, Austria",6,1,0,0,0,0,0,0,1,3.0,59,Transfermarkt public season performance page
+2010/11,2010,2219,Philipp Lahm,Defender,DF,26,Germany,48,48,3,3,4,0,0,0,0,2.04,4320,Transfermarkt public season performance page
+2010/11,2010,58358,Thomas Müller,Attack,FW,20,Germany,48,48,19,19,2,0,0,3,12,2.04,3942,Transfermarkt public season performance page
+2010/11,2010,2514,Bastian Schweinsteiger,Midfield,MF,25,Germany,45,45,8,10,9,0,0,1,8,2.11,3847,Transfermarkt public season performance page
+2010/11,2010,6288,Mario Gómez,Attack,FW,24,"Germany, Spain",46,45,39,7,4,0,0,8,9,1.98,3370,Transfermarkt public season performance page
+2010/11,2010,25617,Danijel Pranjic,Defender,DF,28,Croatia,44,40,0,6,4,0,0,7,6,2.0,2942,Transfermarkt public season performance page
+2010/11,2010,14944,Anatoliy Tymoshchuk,Midfield,MF,31,"Ukraine, Russia",47,37,4,2,5,0,0,5,6,2.11,2807,Transfermarkt public season performance page
+2010/11,2010,31909,Toni Kroos,Midfield,MF,20,Germany,38,37,2,8,5,0,0,10,11,1.89,2411,Transfermarkt public season performance page
+2010/11,2010,22068,Franck Ribéry,Attack,FW,27,France,32,32,11,22,6,0,0,3,4,1.88,2570,Transfermarkt public season performance page
+2010/11,2010,54659,Holger Badstuber,Defender,DF,21,Germany,35,32,0,2,6,0,0,3,3,2.03,2584,Transfermarkt public season performance page
+2010/11,2010,294,Hans Jörg Butt,Goalkeeper,GK,36,Germany,48,30,0,0,0,0,0,1,0,2.2,2655,Transfermarkt public season performance page
+2010/11,2010,4740,Daniel Van Buyten,Defender,DF,32,Belgium,40,29,2,2,1,0,0,6,5,1.83,2087,Transfermarkt public season performance page
+2010/11,2010,10,Miroslav Klose,Attack,FW,32,Germany,36,27,6,3,2,0,0,15,8,2.04,1203,Transfermarkt public season performance page
+2010/11,2010,1792,Hamit Altıntop,Midfield,MF,27,"Türkiye, Germany",41,25,2,6,1,0,0,10,8,2.36,1317,Transfermarkt public season performance page
+2010/11,2010,14856,Andreas Ottl,Midfield,MF,25,Germany,44,22,1,3,2,0,0,7,1,2.23,1491,Transfermarkt public season performance page
+2010/11,2010,39717,Diego Contento,Defender,DF,20,"Germany, Italy",27,19,0,2,1,0,0,3,4,2.11,1456,Transfermarkt public season performance page
+2010/11,2010,39732,Thomas Kraft,Goalkeeper,GK,21,Germany,48,19,0,1,1,0,0,0,1,1.84,1665,Transfermarkt public season performance page
+2010/11,2010,4360,Arjen Robben,Attack,FW,26,Netherlands,18,18,13,12,4,0,1,2,5,2.11,1399,Transfermarkt public season performance page
+2010/11,2010,52947,Breno,Defender,DF,20,Brazil,26,18,0,0,1,0,1,7,1,1.94,1145,Transfermarkt public season performance page
+2010/11,2010,10471,Luiz Gustavo,Midfield,MF,22,"Brazil, Germany",18,18,1,2,3,0,0,1,6,2.0,1425,Transfermarkt public season performance page
+2010/11,2010,3515,Mark van Bommel,Midfield,MF,33,Netherlands,19,18,0,2,2,0,0,1,2,2.0,1503,Transfermarkt public season performance page
+2010/11,2010,7427,Ivica Olic,Attack,FW,30,Croatia,12,10,0,2,1,0,0,5,4,1.7,481,Transfermarkt public season performance page
+2010/11,2010,2963,Martín Demichelis,Defender,DF,29,"Argentina, Italy",24,10,1,0,2,0,0,3,2,2.0,673,Transfermarkt public season performance page
+2010/11,2010,16731,Edson Braafheid,Defender,DF,27,"Netherlands, Suriname",20,5,0,0,0,0,0,3,2,2.4,151,Transfermarkt public season performance page
+2010/11,2010,59016,David Alaba,Defender,DF,18,Austria,11,3,0,0,0,0,0,3,0,2.33,54,Transfermarkt public season performance page
+2010/11,2010,20137,José Sosa,Midfield,MF,25,Argentina,1,1,0,0,0,0,0,1,0,3.0,19,Transfermarkt public season performance page
+2011/12,2011,58358,Thomas Müller,Attack,FW,21,Germany,54,53,11,20,3,0,0,7,22,2.25,3914,Transfermarkt public season performance page
+2011/12,2011,17259,Manuel Neuer,Goalkeeper,GK,25,Germany,54,52,0,0,0,0,0,0,0,2.23,4770,Transfermarkt public season performance page
+2011/12,2011,6288,Mario Gómez,Attack,FW,25,"Germany, Spain",54,52,41,7,3,0,0,5,21,2.23,4039,Transfermarkt public season performance page
+2011/12,2011,31909,Toni Kroos,Midfield,MF,21,Germany,54,51,7,19,7,0,0,4,22,2.22,4095,Transfermarkt public season performance page
+2011/12,2011,22068,Franck Ribéry,Attack,FW,28,France,52,50,17,27,6,1,0,5,22,2.26,3980,Transfermarkt public season performance page
+2011/12,2011,54659,Holger Badstuber,Defender,DF,22,Germany,50,50,0,3,9,1,0,1,1,2.2,4473,Transfermarkt public season performance page
+2011/12,2011,2219,Philipp Lahm,Defender,DF,27,Germany,54,50,0,5,5,0,0,0,2,2.24,4551,Transfermarkt public season performance page
+2011/12,2011,26485,Jérôme Boateng,Defender,DF,22,Germany,51,48,0,2,7,0,1,1,6,2.1,4138,Transfermarkt public season performance page
+2011/12,2011,59016,David Alaba,Defender,DF,19,Austria,54,47,3,3,4,0,0,21,5,2.21,2808,Transfermarkt public season performance page
+2011/12,2011,10471,Luiz Gustavo,Midfield,MF,23,"Brazil, Germany",51,46,1,2,8,0,0,12,4,2.28,3113,Transfermarkt public season performance page
+2011/12,2011,14944,Anatoliy Tymoshchuk,Midfield,MF,32,"Ukraine, Russia",52,39,0,2,3,0,1,13,4,2.49,2513,Transfermarkt public season performance page
+2011/12,2011,4360,Arjen Robben,Attack,FW,27,Netherlands,41,36,19,10,5,0,0,7,8,2.11,2765,Transfermarkt public season performance page
+2011/12,2011,2514,Bastian Schweinsteiger,Midfield,MF,26,Germany,36,36,5,5,7,0,0,6,5,2.28,2764,Transfermarkt public season performance page
+2011/12,2011,33947,Rafinha,Defender,DF,25,"Brazil, Germany",51,35,1,4,8,0,0,7,4,2.2,2639,Transfermarkt public season performance page
+2011/12,2011,7427,Ivica Olic,Attack,FW,31,Croatia,45,29,4,3,1,0,0,22,5,1.97,855,Transfermarkt public season performance page
+2011/12,2011,4740,Daniel Van Buyten,Defender,DF,33,Belgium,29,22,4,3,2,0,0,3,3,2.41,1649,Transfermarkt public season performance page
+2011/12,2011,39717,Diego Contento,Defender,DF,21,"Germany, Italy",42,15,0,1,0,0,0,7,0,2.27,814,Transfermarkt public season performance page
+2011/12,2011,42936,Nils Petersen,Attack,FW,22,Germany,43,15,4,0,0,0,0,11,3,2.0,497,Transfermarkt public season performance page
+2011/12,2011,25617,Danijel Pranjic,Defender,DF,29,Croatia,46,14,0,0,1,0,0,8,4,2.79,517,Transfermarkt public season performance page
+2011/12,2011,111881,Takashi Usami,Attack,FW,19,Japan,18,5,1,0,0,0,0,3,2,2.4,194,Transfermarkt public season performance page
+2011/12,2011,294,Hans Jörg Butt,Goalkeeper,GK,37,Germany,54,3,0,0,0,0,0,0,0,2.0,270,Transfermarkt public season performance page
+2012/13,2012,17259,Manuel Neuer,Goalkeeper,GK,26,Germany,54,50,0,0,2,0,0,0,0,2.62,4500,Transfermarkt public season performance page
+2012/13,2012,2219,Philipp Lahm,Defender,DF,28,Germany,49,47,0,19,2,0,0,1,3,2.64,4109,Transfermarkt public season performance page
+2012/13,2012,58358,Thomas Müller,Attack,FW,22,Germany,50,47,23,17,2,0,0,5,16,2.6,3573,Transfermarkt public season performance page
+2012/13,2012,2514,Bastian Schweinsteiger,Midfield,MF,27,Germany,45,45,9,11,10,0,0,3,10,2.69,3672,Transfermarkt public season performance page
+2012/13,2012,16136,Dante,Defender,DF,28,Brazil,51,45,1,3,8,0,0,1,0,2.62,3996,Transfermarkt public season performance page
+2012/13,2012,22068,Franck Ribéry,Attack,FW,29,France,43,43,11,23,4,0,1,4,20,2.79,3229,Transfermarkt public season performance page
+2012/13,2012,44017,Javi Martínez,Defender,DF,23,Spain,48,43,3,4,8,0,0,9,7,2.67,3072,Transfermarkt public season performance page
+2012/13,2012,26485,Jérôme Boateng,Defender,DF,23,Germany,48,40,2,2,7,0,1,3,1,2.7,3343,Transfermarkt public season performance page
+2012/13,2012,34572,Mario Mandžukić,Attack,FW,26,Croatia,48,40,22,4,9,0,0,6,28,2.58,2856,Transfermarkt public season performance page
+2012/13,2012,86792,Xherdan Shaqiri,Midfield,MF,20,"Switzerland, Kosovo",52,39,8,13,2,0,0,22,7,2.64,1902,Transfermarkt public season performance page
+2012/13,2012,59016,David Alaba,Defender,DF,20,Austria,41,38,5,6,1,0,0,3,1,2.58,3198,Transfermarkt public season performance page
+2012/13,2012,31909,Toni Kroos,Midfield,MF,22,Germany,40,37,9,8,4,0,0,2,19,2.54,2856,Transfermarkt public season performance page
+2012/13,2012,10471,Luiz Gustavo,Midfield,MF,24,"Brazil, Germany",39,36,4,1,9,0,0,15,3,2.69,2040,Transfermarkt public season performance page
+2012/13,2012,6288,Mario Gómez,Attack,FW,26,"Germany, Spain",34,32,19,4,2,0,0,19,9,2.66,1220,Transfermarkt public season performance page
+2012/13,2012,4360,Arjen Robben,Attack,FW,28,Netherlands,35,31,13,13,2,0,0,7,11,2.81,2211,Transfermarkt public season performance page
+2012/13,2012,532,Claudio Pizarro,Attack,FW,33,"Peru, Italy",44,28,13,9,1,0,0,17,5,2.5,1092,Transfermarkt public season performance page
+2012/13,2012,14944,Anatoliy Tymoshchuk,Midfield,MF,33,"Ukraine, Russia",52,24,1,0,4,0,0,16,3,2.71,883,Transfermarkt public season performance page
+2012/13,2012,4740,Daniel Van Buyten,Defender,DF,34,Belgium,41,23,0,1,0,0,0,2,1,2.7,1910,Transfermarkt public season performance page
+2012/13,2012,54659,Holger Badstuber,Defender,DF,23,Germany,19,18,0,2,1,0,0,1,3,2.44,1439,Transfermarkt public season performance page
+2012/13,2012,33947,Rafinha,Defender,DF,26,"Brazil, Germany",39,17,2,1,2,1,0,9,2,2.76,766,Transfermarkt public season performance page
+2012/13,2012,39717,Diego Contento,Defender,DF,22,"Germany, Italy",20,8,0,0,0,0,0,1,0,2.75,647,Transfermarkt public season performance page
+2012/13,2012,119296,Emre Can,Defender,DF,18,"Germany, Türkiye",13,7,1,0,2,0,0,2,2,2.71,464,Transfermarkt public season performance page
+2012/13,2012,80,Tom Starke,Goalkeeper,GK,31,Germany,54,4,0,0,0,0,0,0,0,3.0,360,Transfermarkt public season performance page
+2012/13,2012,167799,Pierre-Emile Højbjerg,Midfield,MF,16,"Denmark, France",3,2,0,0,0,0,0,2,0,2.0,20,Transfermarkt public season performance page
+2012/13,2012,119211,Mitchell Weiser,Defender,DF,18,"Germany, Algeria",7,1,0,0,0,0,0,1,0,3.0,11,Transfermarkt public season performance page
+2013/14,2013,17259,Manuel Neuer,Goalkeeper,GK,27,Germany,53,51,0,0,0,0,0,0,1,2.55,4606,Transfermarkt public season performance page
+2013/14,2013,58358,Thomas Müller,Attack,FW,23,Germany,55,51,26,14,3,0,0,11,16,2.49,3575,Transfermarkt public season performance page
+2013/14,2013,31909,Toni Kroos,Midfield,MF,23,Germany,54,51,4,9,8,0,0,6,20,2.49,3931,Transfermarkt public season performance page
+2013/14,2013,59016,David Alaba,Defender,DF,21,Austria,54,49,4,9,0,0,0,3,3,2.51,4243,Transfermarkt public season performance page
+2013/14,2013,34572,Mario Mandžukić,Attack,FW,27,Croatia,52,48,26,10,8,0,0,12,16,2.42,3313,Transfermarkt public season performance page
+2013/14,2013,2219,Philipp Lahm,Defender,DF,29,Germany,51,48,1,9,2,0,0,3,7,2.48,3993,Transfermarkt public season performance page
+2013/14,2013,16136,Dante,Defender,DF,29,Brazil,52,47,4,5,9,0,0,3,3,2.51,3989,Transfermarkt public season performance page
+2013/14,2013,33947,Rafinha,Defender,DF,27,"Brazil, Germany",53,46,0,9,5,0,1,6,5,2.7,3604,Transfermarkt public season performance page
+2013/14,2013,4360,Arjen Robben,Attack,FW,29,Netherlands,47,45,21,17,1,0,0,8,17,2.56,3125,Transfermarkt public season performance page
+2013/14,2013,74842,Mario Götze,Midfield,MF,21,Germany,47,45,15,13,0,0,0,15,17,2.44,2809,Transfermarkt public season performance page
+2013/14,2013,26485,Jérôme Boateng,Defender,DF,24,Germany,52,43,1,4,10,0,2,1,5,2.63,3693,Transfermarkt public season performance page
+2013/14,2013,22068,Franck Ribéry,Attack,FW,30,France,40,39,16,15,3,0,0,7,12,2.44,2966,Transfermarkt public season performance page
+2013/14,2013,2514,Bastian Schweinsteiger,Midfield,MF,28,Germany,39,36,8,5,4,1,0,4,14,2.31,2671,Transfermarkt public season performance page
+2013/14,2013,44017,Javi Martínez,Defender,DF,24,Spain,38,34,1,0,6,0,0,14,1,2.44,2229,Transfermarkt public season performance page
+2013/14,2013,86792,Xherdan Shaqiri,Midfield,MF,21,"Switzerland, Kosovo",33,27,7,4,1,0,0,13,10,2.44,1223,Transfermarkt public season performance page
+2013/14,2013,532,Claudio Pizarro,Attack,FW,34,"Peru, Italy",44,26,11,4,0,0,0,19,3,2.5,854,Transfermarkt public season performance page
+2013/14,2013,60444,Thiago Alcántara,Midfield,MF,22,"Spain, Brazil",29,25,3,5,2,0,0,6,5,2.6,1749,Transfermarkt public season performance page
+2013/14,2013,4740,Daniel Van Buyten,Defender,DF,35,Belgium,47,19,1,0,4,0,0,3,0,2.47,1482,Transfermarkt public season performance page
+2013/14,2013,39717,Diego Contento,Defender,DF,23,"Germany, Italy",37,13,0,1,1,0,0,4,1,2.69,839,Transfermarkt public season performance page
+2013/14,2013,49734,Jan Kirchhoff,Midfield,MF,22,Germany,22,11,0,0,1,0,0,11,0,3.0,153,Transfermarkt public season performance page
+2013/14,2013,167799,Pierre-Emile Højbjerg,Midfield,MF,17,"Denmark, France",25,9,0,1,1,0,0,6,1,2.67,387,Transfermarkt public season performance page
+2013/14,2013,119211,Mitchell Weiser,Defender,DF,19,"Germany, Algeria",15,4,0,0,1,0,0,2,1,2.25,141,Transfermarkt public season performance page
+2013/14,2013,125172,Lukas Raeder,Goalkeeper,GK,19,Germany,13,3,0,1,0,0,0,1,0,2.0,225,Transfermarkt public season performance page
+2013/14,2013,80,Tom Starke,Goalkeeper,GK,32,Germany,45,3,0,0,0,0,0,0,0,1.33,270,Transfermarkt public season performance page
+2013/14,2013,161204,Julian Green,Midfield,MF,18,"United States, Germany",4,1,0,0,0,0,0,1,0,3.0,2,Transfermarkt public season performance page
+2013/14,2013,159162,Ylli Sallahi,Defender,DF,19,"Austria, Kosovo",3,1,0,0,0,0,0,0,1,0.0,51,Transfermarkt public season performance page
+2014/15,2014,17259,Manuel Neuer,Goalkeeper,GK,28,Germany,51,50,0,0,3,0,0,1,0,2.2,4546,Transfermarkt public season performance page
+2014/15,2014,126719,Juan Bernat,Defender,DF,21,Spain,52,49,1,3,4,0,0,5,2,2.24,4115,Transfermarkt public season performance page
+2014/15,2014,38253,Robert Lewandowski,Attack,FW,25,Poland,50,49,25,13,1,0,0,5,15,2.24,4004,Transfermarkt public season performance page
+2014/15,2014,74842,Mario Götze,Midfield,MF,22,Germany,52,48,15,7,1,0,0,8,19,2.23,3363,Transfermarkt public season performance page
+2014/15,2014,58358,Thomas Müller,Attack,FW,24,Germany,51,48,21,18,2,0,0,5,22,2.29,3580,Transfermarkt public season performance page
+2014/15,2014,26485,Jérôme Boateng,Defender,DF,25,Germany,47,44,3,3,5,0,1,2,6,2.2,3727,Transfermarkt public season performance page
+2014/15,2014,33947,Rafinha,Defender,DF,28,"Brazil, Germany",43,41,0,3,7,0,0,4,7,2.27,3387,Transfermarkt public season performance page
+2014/15,2014,7476,Xabi Alonso,Midfield,MF,32,Spain,45,40,4,5,10,1,0,2,14,2.23,3213,Transfermarkt public season performance page
+2014/15,2014,16136,Dante,Defender,DF,30,Brazil,51,39,0,0,8,0,0,11,1,2.33,2809,Transfermarkt public season performance page
+2014/15,2014,44466,Sebastian Rode,Midfield,MF,23,Germany,47,35,3,5,4,0,0,24,3,2.37,1454,Transfermarkt public season performance page
+2014/15,2014,2219,Philipp Lahm,Defender,DF,30,Germany,34,33,2,3,3,0,0,4,11,2.09,2479,Transfermarkt public season performance page
+2014/15,2014,4360,Arjen Robben,Attack,FW,30,Netherlands,31,30,19,9,0,0,0,4,10,2.47,2204,Transfermarkt public season performance page
+2014/15,2014,59016,David Alaba,Defender,DF,22,Austria,29,29,5,3,0,0,0,0,2,2.34,2557,Transfermarkt public season performance page
+2014/15,2014,2514,Bastian Schweinsteiger,Midfield,MF,29,Germany,30,28,5,8,6,0,0,7,6,2.0,1939,Transfermarkt public season performance page
+2014/15,2014,45124,Medhi Benatia,Defender,DF,27,"Morocco, France",34,24,2,1,8,0,1,2,4,2.21,1860,Transfermarkt public season performance page
+2014/15,2014,22068,Franck Ribéry,Attack,FW,31,France,23,23,9,10,2,0,0,7,6,2.7,1499,Transfermarkt public season performance page
+2014/15,2014,532,Claudio Pizarro,Attack,FW,35,"Peru, Italy",38,17,1,1,0,0,0,15,1,2.24,376,Transfermarkt public season performance page
+2014/15,2014,54659,Holger Badstuber,Defender,DF,25,Germany,22,16,1,1,2,0,0,4,3,2.38,1043,Transfermarkt public season performance page
+2014/15,2014,119211,Mitchell Weiser,Defender,DF,20,"Germany, Algeria",27,16,1,4,2,0,0,7,2,1.94,919,Transfermarkt public season performance page
+2014/15,2014,86792,Xherdan Shaqiri,Midfield,MF,22,"Switzerland, Kosovo",24,15,2,2,1,0,0,10,3,2.2,532,Transfermarkt public season performance page
+2014/15,2014,167799,Pierre-Emile Højbjerg,Midfield,MF,18,"Denmark, France",23,13,0,0,2,0,0,7,2,2.23,546,Transfermarkt public season performance page
+2014/15,2014,60444,Thiago Alcántara,Midfield,MF,23,"Spain, Brazil",14,13,2,1,2,0,0,6,3,1.62,765,Transfermarkt public season performance page
+2014/15,2014,195051,Gianluca Gaudino,Midfield,MF,17,Germany,33,11,0,0,0,0,0,5,4,2.45,548,Transfermarkt public season performance page
+2014/15,2014,44017,Javi Martínez,Defender,DF,25,Spain,8,3,0,0,0,0,0,1,2,1.0,96,Transfermarkt public season performance page
+2014/15,2014,7825,Pepe Reina,Goalkeeper,GK,31,Spain,36,3,0,0,0,0,1,0,0,2.0,193,Transfermarkt public season performance page
+2014/15,2014,179638,Lukas Görtler,Midfield,MF,20,Germany,1,1,0,0,0,0,0,1,0,0.0,18,Transfermarkt public season performance page
+2014/15,2014,94768,Rico Strieder,Midfield,MF,21,Germany,1,1,0,0,0,0,0,0,0,0.0,90,Transfermarkt public season performance page
+2014/15,2014,170530,Sinan Kurt,Attack,FW,17,"Germany, Türkiye",7,1,0,0,0,0,0,1,0,3.0,45,Transfermarkt public season performance page
+2015/16,2015,17259,Manuel Neuer,Goalkeeper,GK,29,Germany,52,51,0,0,1,0,0,0,1,2.47,4611,Transfermarkt public season performance page
+2015/16,2015,38253,Robert Lewandowski,Attack,FW,26,Poland,52,51,42,7,4,0,0,4,7,2.51,4238,Transfermarkt public season performance page
+2015/16,2015,58358,Thomas Müller,Attack,FW,25,Germany,53,49,32,13,6,0,0,8,14,2.45,3821,Transfermarkt public season performance page
+2015/16,2015,37666,Arturo Vidal,Midfield,MF,28,Chile,51,48,7,12,9,0,0,12,14,2.48,3204,Transfermarkt public season performance page
+2015/16,2015,59016,David Alaba,Defender,DF,23,Austria,46,46,2,4,2,0,0,3,1,2.48,3995,Transfermarkt public season performance page
+2015/16,2015,2219,Philipp Lahm,Defender,DF,31,Germany,49,45,1,1,3,0,0,1,8,2.51,3917,Transfermarkt public season performance page
+2015/16,2015,75615,Douglas Costa,Attack,FW,24,Brazil,47,43,7,18,4,0,0,4,15,2.44,3378,Transfermarkt public season performance page
+2015/16,2015,60444,Thiago Alcántara,Midfield,MF,24,"Spain, Brazil",47,42,4,8,3,0,0,14,7,2.48,2797,Transfermarkt public season performance page
+2015/16,2015,7476,Xabi Alonso,Midfield,MF,33,Spain,48,39,2,3,6,1,0,3,12,2.49,3031,Transfermarkt public season performance page
+2015/16,2015,161056,Joshua Kimmich,Midfield,MF,20,Germany,50,36,0,2,6,0,0,11,4,2.64,2435,Transfermarkt public season performance page
+2015/16,2015,243714,Kingsley Coman,Attack,FW,19,"France, Guadeloupe",44,35,6,12,1,0,0,8,12,2.57,2356,Transfermarkt public season performance page
+2015/16,2015,33947,Rafinha,Defender,DF,29,"Brazil, Germany",50,34,0,3,8,0,0,12,4,2.53,2184,Transfermarkt public season performance page
+2015/16,2015,26485,Jérôme Boateng,Defender,DF,26,Germany,31,31,0,4,7,1,0,3,10,2.58,2374,Transfermarkt public season performance page
+2015/16,2015,44017,Javi Martínez,Defender,DF,26,Spain,32,27,1,2,4,0,0,8,1,2.63,1921,Transfermarkt public season performance page
+2015/16,2015,126719,Juan Bernat,Defender,DF,22,Spain,36,27,0,2,5,0,0,6,6,2.37,1858,Transfermarkt public season performance page
+2015/16,2015,4360,Arjen Robben,Attack,FW,31,Netherlands,22,22,7,3,1,0,0,4,9,2.36,1498,Transfermarkt public season performance page
+2015/16,2015,22068,Franck Ribéry,Attack,FW,32,France,23,22,2,6,3,0,0,9,5,2.32,1327,Transfermarkt public season performance page
+2015/16,2015,45124,Medhi Benatia,Defender,DF,28,"Morocco, France",27,22,1,2,3,0,0,8,5,2.18,1276,Transfermarkt public season performance page
+2015/16,2015,74842,Mario Götze,Midfield,MF,23,Germany,31,21,6,4,1,0,0,7,5,2.67,1220,Transfermarkt public season performance page
+2015/16,2015,44466,Sebastian Rode,Midfield,MF,24,Germany,38,17,1,2,1,0,0,13,1,2.59,493,Transfermarkt public season performance page
+2015/16,2015,54659,Holger Badstuber,Defender,DF,26,Germany,13,9,0,0,0,0,1,2,2,2.78,602,Transfermarkt public season performance page
+2015/16,2015,34593,Serdar Taşçı,Defender,DF,28,"Germany, Türkiye",12,3,0,0,1,0,0,0,2,2.33,220,Transfermarkt public season performance page
+2015/16,2015,40680,Sven Ulreich,Goalkeeper,GK,26,Germany,48,3,0,0,0,0,0,1,0,3.0,219,Transfermarkt public season performance page
+2015/16,2015,16136,Dante,Defender,DF,31,Brazil,3,2,0,0,0,0,0,2,0,3.0,33,Transfermarkt public season performance page
+2015/16,2015,49734,Jan Kirchhoff,Midfield,MF,24,Germany,12,1,0,0,0,0,0,1,0,3.0,1,Transfermarkt public season performance page
+2015/16,2015,161204,Julian Green,Midfield,MF,20,"United States, Germany",1,1,0,0,0,0,0,0,1,3.0,62,Transfermarkt public season performance page
+2015/16,2015,232144,Milos Pantovic,Midfield,MF,18,"Serbia, Germany",2,1,0,0,0,0,0,1,0,3.0,1,Transfermarkt public season performance page
+2015/16,2015,167799,Pierre-Emile Højbjerg,Midfield,MF,19,"Denmark, France",2,1,0,0,0,0,0,1,0,3.0,45,Transfermarkt public season performance page
+2016/17,2016,59016,David Alaba,Defender,DF,24,Austria,49,47,5,7,2,0,0,4,5,2.32,3803,Transfermarkt public season performance page
+2016/17,2016,38253,Robert Lewandowski,Attack,FW,27,Poland,48,47,43,9,5,0,0,2,6,2.36,4021,Transfermarkt public season performance page
+2016/17,2016,39728,Mats Hummels,Defender,DF,27,Germany,44,42,3,3,6,0,0,6,7,2.29,3260,Transfermarkt public season performance page
+2016/17,2016,58358,Thomas Müller,Attack,FW,26,Germany,47,42,9,18,0,0,0,9,10,2.24,3005,Transfermarkt public season performance page
+2016/17,2016,37666,Arturo Vidal,Midfield,MF,29,Chile,44,41,9,3,10,1,0,7,12,2.34,2946,Transfermarkt public season performance page
+2016/17,2016,60444,Thiago Alcántara,Midfield,MF,25,"Spain, Brazil",44,41,9,9,5,0,0,1,7,2.32,3528,Transfermarkt public season performance page
+2016/17,2016,161056,Joshua Kimmich,Midfield,MF,21,Germany,49,40,9,2,1,0,0,20,8,2.53,2112,Transfermarkt public season performance page
+2016/17,2016,17259,Manuel Neuer,Goalkeeper,GK,30,Germany,40,40,0,0,0,0,0,0,0,2.4,3630,Transfermarkt public season performance page
+2016/17,2016,2219,Philipp Lahm,Defender,DF,32,Germany,47,38,2,3,4,0,0,2,7,2.32,3200,Transfermarkt public season performance page
+2016/17,2016,7476,Xabi Alonso,Midfield,MF,34,Spain,43,38,3,4,10,0,0,5,12,2.16,2826,Transfermarkt public season performance page
+2016/17,2016,4360,Arjen Robben,Attack,FW,32,Netherlands,42,37,16,14,3,0,0,6,15,2.22,2730,Transfermarkt public season performance page
+2016/17,2016,44017,Javi Martínez,Defender,DF,27,Spain,38,37,2,1,8,1,0,2,5,2.51,2977,Transfermarkt public season performance page
+2016/17,2016,75615,Douglas Costa,Attack,FW,25,Brazil,38,34,7,9,2,0,0,15,11,2.32,1926,Transfermarkt public season performance page
+2016/17,2016,22068,Franck Ribéry,Attack,FW,33,France,36,32,5,17,4,0,0,9,16,2.28,1947,Transfermarkt public season performance page
+2016/17,2016,33947,Rafinha,Defender,DF,30,"Brazil, Germany",48,28,1,3,2,0,0,12,2,2.25,1566,Transfermarkt public season performance page
+2016/17,2016,126719,Juan Bernat,Defender,DF,23,Spain,45,25,4,3,1,0,0,8,2,2.16,1712,Transfermarkt public season performance page
+2016/17,2016,243714,Kingsley Coman,Attack,FW,20,"France, Guadeloupe",35,25,2,1,3,0,0,14,7,2.2,1101,Transfermarkt public season performance page
+2016/17,2016,258027,Renato Sanches,Midfield,MF,18,"Portugal, Sao Tome and Principe",43,25,0,0,3,0,0,16,7,2.48,905,Transfermarkt public season performance page
+2016/17,2016,26485,Jérôme Boateng,Defender,DF,27,Germany,27,21,0,1,3,0,0,4,6,1.95,1469,Transfermarkt public season performance page
+2016/17,2016,40680,Sven Ulreich,Goalkeeper,GK,27,Germany,46,7,0,0,0,0,0,0,0,1.43,630,Transfermarkt public season performance page
+2016/17,2016,54659,Holger Badstuber,Defender,DF,27,Germany,8,3,0,0,0,0,0,2,0,2.0,127,Transfermarkt public season performance page
+2016/17,2016,80,Tom Starke,Goalkeeper,GK,35,Germany,11,3,0,0,0,0,0,0,0,3.0,270,Transfermarkt public season performance page
+2016/17,2016,161204,Julian Green,Midfield,MF,21,"United States, Germany",11,2,1,0,0,0,0,1,1,3.0,113,Transfermarkt public season performance page
+2016/17,2016,337027,Fabian Benko,Attack,FW,18,"Croatia, Germany",2,1,0,0,0,0,0,1,0,3.0,14,Transfermarkt public season performance page
+2017/18,2017,38253,Robert Lewandowski,Attack,FW,28,Poland,51,48,41,5,6,0,0,6,7,2.35,3757,Transfermarkt public season performance page
+2017/18,2017,161056,Joshua Kimmich,Midfield,MF,22,Germany,52,47,6,17,4,0,0,4,5,2.38,3923,Transfermarkt public season performance page
+2017/18,2017,40680,Sven Ulreich,Goalkeeper,GK,28,Germany,51,47,0,1,2,0,0,0,0,2.4,4290,Transfermarkt public season performance page
+2017/18,2017,58358,Thomas Müller,Attack,FW,27,Germany,46,45,15,18,5,0,0,9,16,2.38,3127,Transfermarkt public season performance page
+2017/18,2017,166601,Niklas Süle,Defender,DF,21,Germany,53,42,2,2,1,0,0,12,0,2.38,2958,Transfermarkt public season performance page
+2017/18,2017,39728,Mats Hummels,Defender,DF,28,Germany,49,41,3,4,5,0,0,2,3,2.32,3461,Transfermarkt public season performance page
+2017/18,2017,190393,Corentin Tolisso,Midfield,MF,22,"France, Togo",48,40,10,7,5,0,0,14,11,2.4,2384,Transfermarkt public season performance page
+2017/18,2017,88103,James Rodríguez,Midfield,MF,25,"Colombia, Spain",44,39,8,14,3,0,0,9,15,2.31,2645,Transfermarkt public season performance page
+2017/18,2017,33947,Rafinha,Defender,DF,31,"Brazil, Germany",50,39,1,4,5,0,0,13,3,2.54,2580,Transfermarkt public season performance page
+2017/18,2017,44017,Javi Martínez,Defender,DF,28,Spain,45,37,2,2,1,0,0,7,9,2.3,2745,Transfermarkt public season performance page
+2017/18,2017,59016,David Alaba,Defender,DF,25,Austria,36,36,2,6,1,0,0,7,5,2.58,2647,Transfermarkt public season performance page
+2017/18,2017,37666,Arturo Vidal,Midfield,MF,30,Chile,35,35,6,2,11,0,0,8,13,2.63,2279,Transfermarkt public season performance page
+2017/18,2017,57051,Sebastian Rudy,Midfield,MF,27,Germany,51,35,1,5,5,0,0,14,4,2.51,2104,Transfermarkt public season performance page
+2017/18,2017,4360,Arjen Robben,Attack,FW,33,Netherlands,37,34,7,12,0,0,0,6,15,2.5,2336,Transfermarkt public season performance page
+2017/18,2017,22068,Franck Ribéry,Attack,FW,34,France,40,34,6,6,7,0,0,7,19,2.26,2211,Transfermarkt public season performance page
+2017/18,2017,243714,Kingsley Coman,Attack,FW,21,"France, Guadeloupe",33,33,7,8,1,0,0,16,8,2.45,1885,Transfermarkt public season performance page
+2017/18,2017,60444,Thiago Alcántara,Midfield,MF,26,"Spain, Brazil",33,32,7,4,6,0,0,10,9,2.28,2109,Transfermarkt public season performance page
+2017/18,2017,26485,Jérôme Boateng,Defender,DF,28,Germany,39,31,2,4,8,0,0,1,5,2.71,2622,Transfermarkt public season performance page
+2017/18,2017,39743,Sandro Wagner,Attack,FW,29,Germany,26,18,9,2,2,0,0,10,4,2.17,775,Transfermarkt public season performance page
+2017/18,2017,126719,Juan Bernat,Defender,DF,24,Spain,25,12,0,2,2,0,0,0,5,2.5,938,Transfermarkt public season performance page
+2017/18,2017,17259,Manuel Neuer,Goalkeeper,GK,31,Germany,5,4,0,0,0,0,0,0,0,2.25,360,Transfermarkt public season performance page
+2017/18,2017,336331,Franck Evina,Attack,FW,16,"Cameroon, Germany",2,2,0,0,0,0,0,0,2,3.0,111,Transfermarkt public season performance page
+2017/18,2017,154819,Kwasi Wriedt,Attack,FW,22,"Ghana, Germany",9,2,0,0,0,0,0,2,0,1.5,41,Transfermarkt public season performance page
+2017/18,2017,345780,Lukas Mai,Defender,DF,17,Germany,5,2,0,0,0,0,0,0,0,3.0,180,Transfermarkt public season performance page
+2017/18,2017,156990,Marco Friedl,Defender,DF,19,Austria,15,2,0,0,0,0,0,1,0,1.5,135,Transfermarkt public season performance page
+2017/18,2017,80,Tom Starke,Goalkeeper,GK,36,Germany,42,2,0,0,0,0,0,0,0,3.0,180,Transfermarkt public season performance page
+2017/18,2017,379980,Meritan Shabani,Midfield,MF,18,Germany,2,1,0,0,0,0,0,0,1,3.0,56,Transfermarkt public season performance page
+2017/18,2017,251302,Niklas Dorsch,Midfield,MF,19,Germany,5,1,1,0,0,0,0,0,0,3.0,90,Transfermarkt public season performance page
+2017/18,2017,258027,Renato Sanches,Midfield,MF,19,"Portugal, Sao Tome and Principe",3,1,0,0,0,0,0,1,0,3.0,6,Transfermarkt public season performance page
+2018/19,2018,161056,Joshua Kimmich,Midfield,MF,23,Germany,48,48,2,19,7,0,0,1,0,2.38,4282,Transfermarkt public season performance page
+2018/19,2018,38253,Robert Lewandowski,Attack,FW,29,Poland,49,47,40,13,6,0,0,1,5,2.34,4180,Transfermarkt public season performance page
+2018/19,2018,58358,Thomas Müller,Attack,FW,28,Germany,47,45,9,16,1,0,1,7,21,2.38,3251,Transfermarkt public season performance page
+2018/19,2018,59016,David Alaba,Defender,DF,26,Austria,44,43,3,7,4,0,0,2,6,2.28,3632,Transfermarkt public season performance page
+2018/19,2018,153084,Leon Goretzka,Midfield,MF,23,Germany,43,42,9,7,4,0,0,13,7,2.38,2720,Transfermarkt public season performance page
+2018/19,2018,166601,Niklas Süle,Defender,DF,22,Germany,48,42,2,0,3,0,1,3,0,2.21,3508,Transfermarkt public season performance page
+2018/19,2018,159471,Serge Gnabry,Attack,FW,22,"Germany, Cote d'Ivoire",42,42,13,8,1,0,0,12,25,2.26,2544,Transfermarkt public season performance page
+2018/19,2018,60444,Thiago Alcántara,Midfield,MF,27,"Spain, Brazil",42,42,3,8,6,0,0,5,5,2.45,3428,Transfermarkt public season performance page
+2018/19,2018,22068,Franck Ribéry,Attack,FW,35,France,40,38,7,4,4,0,0,18,16,2.26,1936,Transfermarkt public season performance page
+2018/19,2018,17259,Manuel Neuer,Goalkeeper,GK,32,Germany,38,38,0,0,1,0,0,0,1,2.37,3383,Transfermarkt public season performance page
+2018/19,2018,44017,Javi Martínez,Defender,DF,29,Spain,45,33,4,0,4,0,0,6,10,2.52,2260,Transfermarkt public season performance page
+2018/19,2018,39728,Mats Hummels,Defender,DF,29,Germany,42,33,2,2,4,0,0,1,3,2.21,2850,Transfermarkt public season performance page
+2018/19,2018,243714,Kingsley Coman,Attack,FW,22,"France, Guadeloupe",30,30,10,7,2,0,0,9,16,2.47,1937,Transfermarkt public season performance page
+2018/19,2018,88103,James Rodríguez,Midfield,MF,26,"Colombia, Spain",33,28,7,6,4,0,0,9,17,2.21,1654,Transfermarkt public season performance page
+2018/19,2018,26485,Jérôme Boateng,Defender,DF,29,Germany,43,28,0,2,1,0,0,2,1,2.43,2391,Transfermarkt public season performance page
+2018/19,2018,33947,Rafinha,Defender,DF,32,"Brazil, Germany",42,26,1,2,2,0,0,10,3,2.31,1490,Transfermarkt public season performance page
+2018/19,2018,258027,Renato Sanches,Midfield,MF,20,"Portugal, Sao Tome and Principe",42,24,2,3,3,1,0,18,2,1.96,782,Transfermarkt public season performance page
+2018/19,2018,4360,Arjen Robben,Attack,FW,34,Netherlands,21,19,6,2,2,1,0,6,8,2.16,1008,Transfermarkt public season performance page
+2018/19,2018,39743,Sandro Wagner,Attack,FW,30,Germany,24,12,1,0,2,0,0,10,1,2.33,266,Transfermarkt public season performance page
+2018/19,2018,40680,Sven Ulreich,Goalkeeper,GK,29,Germany,48,12,0,0,0,0,0,1,0,2.25,1057,Transfermarkt public season performance page
+2018/19,2018,424204,Alphonso Davies,Defender,DF,17,"Canada, Liberia",17,6,1,0,1,0,0,6,0,2.17,74,Transfermarkt public season performance page
+2018/19,2018,190393,Corentin Tolisso,Midfield,MF,23,"France, Togo",7,4,1,0,0,0,0,3,1,3.0,82,Transfermarkt public season performance page
+2018/19,2018,379980,Meritan Shabani,Midfield,MF,19,Germany,6,2,0,0,0,0,0,2,0,3.0,2,Transfermarkt public season performance page
+2018/19,2018,297583,Woo-yeong Jeong,Midfield,MF,18,"Korea, South",7,2,0,0,0,0,0,2,0,3.0,13,Transfermarkt public season performance page
+2019/20,2019,161056,Joshua Kimmich,Midfield,MF,24,Germany,51,51,7,17,12,0,0,2,5,2.55,4355,Transfermarkt public season performance page
+2019/20,2019,17259,Manuel Neuer,Goalkeeper,GK,33,Germany,52,51,0,1,1,0,0,0,0,2.55,4590,Transfermarkt public season performance page
+2019/20,2019,58358,Thomas Müller,Attack,FW,29,Germany,51,50,14,26,6,0,0,11,16,2.54,3499,Transfermarkt public season performance page
+2019/20,2019,353366,Benjamin Pavard,Defender,DF,23,France,49,47,4,7,6,0,0,3,1,2.57,3980,Transfermarkt public season performance page
+2019/20,2019,38253,Robert Lewandowski,Attack,FW,30,Poland,48,47,55,10,7,0,0,1,4,2.51,4134,Transfermarkt public season performance page
+2019/20,2019,159471,Serge Gnabry,Attack,FW,23,"Germany, Cote d'Ivoire",49,46,23,14,2,0,0,7,22,2.63,3346,Transfermarkt public season performance page
+2019/20,2019,424204,Alphonso Davies,Defender,DF,18,"Canada, Liberia",51,43,3,8,4,1,0,6,4,2.58,3422,Transfermarkt public season performance page
+2019/20,2019,59016,David Alaba,Defender,DF,27,Austria,45,42,2,2,1,0,0,1,3,2.57,3694,Transfermarkt public season performance page
+2019/20,2019,60444,Thiago Alcántara,Midfield,MF,28,"Spain, Brazil",43,40,3,2,10,0,0,7,10,2.43,2978,Transfermarkt public season performance page
+2019/20,2019,26485,Jérôme Boateng,Defender,DF,30,Germany,47,38,0,2,7,0,1,2,15,2.58,2808,Transfermarkt public season performance page
+2019/20,2019,243714,Kingsley Coman,Attack,FW,23,"France, Guadeloupe",41,38,8,7,2,0,0,9,17,2.39,2436,Transfermarkt public season performance page
+2019/20,2019,153084,Leon Goretzka,Midfield,MF,24,Germany,41,38,8,11,2,0,0,10,13,2.58,2475,Transfermarkt public season performance page
+2019/20,2019,80444,Philippe Coutinho,Midfield,MF,27,"Brazil, Portugal",40,38,11,9,0,0,0,16,12,2.61,2148,Transfermarkt public season performance page
+2019/20,2019,42460,Ivan Perisic,Attack,FW,30,Croatia,38,35,8,10,2,0,0,17,14,2.74,1757,Transfermarkt public season performance page
+2019/20,2019,190393,Corentin Tolisso,Midfield,MF,24,"France, Togo",37,28,4,5,1,0,0,13,7,2.54,1398,Transfermarkt public season performance page
+2019/20,2019,281963,Lucas Hernández,Defender,DF,23,"France, Spain",32,25,0,2,4,0,0,13,5,2.76,1124,Transfermarkt public season performance page
+2019/20,2019,44017,Javi Martínez,Defender,DF,30,Spain,34,24,0,0,3,1,0,14,6,2.54,1021,Transfermarkt public season performance page
+2019/20,2019,166601,Niklas Süle,Defender,DF,23,Germany,17,16,0,1,2,0,0,4,2,2.25,1152,Transfermarkt public season performance page
+2019/20,2019,435648,Joshua Zirkzee,Attack,FW,18,"Netherlands, Nigeria",30,12,4,1,0,0,0,9,2,3.0,312,Transfermarkt public season performance page
+2019/20,2019,344600,Michaël Cuisance,Midfield,MF,19,France,38,10,1,1,1,0,0,7,2,3.0,314,Transfermarkt public season performance page
+2019/20,2019,280730,Álvaro Odriozola,Defender,DF,23,Spain,25,5,0,1,0,0,0,3,2,3.0,179,Transfermarkt public season performance page
+2019/20,2019,258027,Renato Sanches,Midfield,MF,21,"Portugal, Sao Tome and Principe",3,3,0,0,0,0,0,2,1,1.33,88,Transfermarkt public season performance page
+2019/20,2019,483974,Leon Dajaku,Attack,FW,18,"Germany, Kosovo",9,2,0,0,0,0,0,2,0,3.0,11,Transfermarkt public season performance page
+2019/20,2019,350357,Sarpreet Singh,Midfield,MF,20,"New Zealand, India",14,2,0,0,0,0,0,1,1,3.0,72,Transfermarkt public season performance page
+2019/20,2019,578539,Chris Richards,Defender,DF,19,United States,2,1,0,0,0,0,0,1,0,3.0,6,Transfermarkt public season performance page
+2019/20,2019,580195,Jamal Musiala,Midfield,MF,16,"Germany, England",4,1,0,0,0,0,0,1,0,3.0,2,Transfermarkt public season performance page
+2019/20,2019,154819,Kwasi Wriedt,Attack,FW,24,"Ghana, Germany",4,1,0,0,0,0,0,1,0,3.0,13,Transfermarkt public season performance page
+2019/20,2019,406614,Oliver Batista Meier,Midfield,MF,18,"Germany, Brazil",13,1,0,0,0,0,0,1,0,3.0,12,Transfermarkt public season performance page
+2019/20,2019,40680,Sven Ulreich,Goalkeeper,GK,30,Germany,52,1,0,0,1,0,0,0,0,3.0,90,Transfermarkt public season performance page
+2020/21,2020,17259,Manuel Neuer,Goalkeeper,GK,34,Germany,47,46,0,0,2,0,0,0,0,2.39,4200,Transfermarkt public season performance page
+2020/21,2020,58358,Thomas Müller,Attack,FW,30,Germany,46,46,15,24,2,0,0,2,18,2.41,3770,Transfermarkt public season performance page
+2020/21,2020,59016,David Alaba,Defender,DF,28,Austria,46,45,2,7,7,0,0,3,4,2.29,3794,Transfermarkt public season performance page
+2020/21,2020,192565,Leroy Sané,Attack,FW,24,"Germany, France",45,44,10,11,3,0,0,17,21,2.27,2631,Transfermarkt public season performance page
+2020/21,2020,38253,Robert Lewandowski,Attack,FW,31,Poland,40,40,48,9,4,0,0,2,10,2.38,3389,Transfermarkt public season performance page
+2020/21,2020,161056,Joshua Kimmich,Midfield,MF,25,Germany,39,39,6,14,6,0,0,2,6,2.38,3323,Transfermarkt public season performance page
+2020/21,2020,26485,Jérôme Boateng,Defender,DF,31,Germany,47,39,2,1,8,0,0,2,14,2.44,3078,Transfermarkt public season performance page
+2020/21,2020,243714,Kingsley Coman,Attack,FW,24,"France, Guadeloupe",43,39,8,14,2,0,0,6,28,2.31,2518,Transfermarkt public season performance page
+2020/21,2020,159471,Serge Gnabry,Attack,FW,24,"Germany, Cote d'Ivoire",38,38,11,7,5,0,0,11,21,2.5,2388,Transfermarkt public season performance page
+2020/21,2020,580195,Jamal Musiala,Midfield,MF,17,"Germany, England",50,37,7,1,0,0,0,26,10,2.41,1304,Transfermarkt public season performance page
+2020/21,2020,281963,Lucas Hernández,Defender,DF,24,"France, Spain",46,37,1,3,8,0,0,8,7,2.54,2695,Transfermarkt public season performance page
+2020/21,2020,353366,Benjamin Pavard,Defender,DF,24,France,44,36,1,2,4,0,0,3,7,2.36,2925,Transfermarkt public season performance page
+2020/21,2020,424204,Alphonso Davies,Defender,DF,19,"Canada, Liberia",39,35,1,3,2,0,1,5,7,2.31,2590,Transfermarkt public season performance page
+2020/21,2020,166601,Niklas Süle,Defender,DF,24,Germany,40,33,2,0,2,0,0,6,3,2.39,2518,Transfermarkt public season performance page
+2020/21,2020,45660,Eric-Maxim Choupo-Moting,Attack,FW,31,"Cameroon, Germany",42,32,9,1,3,0,0,19,6,2.41,1318,Transfermarkt public season performance page
+2020/21,2020,153084,Leon Goretzka,Midfield,MF,25,Germany,32,32,8,8,3,0,0,6,14,2.34,2244,Transfermarkt public season performance page
+2020/21,2020,44017,Javi Martínez,Defender,DF,31,Spain,38,30,1,2,0,0,0,23,4,2.63,844,Transfermarkt public season performance page
+2020/21,2020,190393,Corentin Tolisso,Midfield,MF,25,"France, Togo",25,24,3,0,1,0,1,12,7,2.5,1328,Transfermarkt public season performance page
+2020/21,2020,75615,Douglas Costa,Attack,FW,29,Brazil,26,20,1,3,0,0,0,14,5,2.4,665,Transfermarkt public season performance page
+2020/21,2020,190685,Bouna Sarr,Defender,DF,28,"Senegal, France",38,15,0,3,2,0,0,6,3,2.27,811,Transfermarkt public season performance page
+2020/21,2020,336869,Marc Roca,Midfield,MF,23,Spain,37,11,0,0,1,1,0,5,3,2.27,521,Transfermarkt public season performance page
+2020/21,2020,578539,Chris Richards,Defender,DF,20,United States,16,7,0,1,0,0,0,5,2,2.43,230,Transfermarkt public season performance page
+2020/21,2020,538996,Tanguy Nianzou,Defender,DF,18,"France, Cote d'Ivoire",11,6,0,0,1,0,1,6,0,2.17,115,Transfermarkt public season performance page
+2020/21,2020,435648,Joshua Zirkzee,Attack,FW,19,"Netherlands, Nigeria",12,5,0,0,0,0,0,4,1,2.0,102,Transfermarkt public season performance page
+2020/21,2020,195778,Alexander Nübel,Goalkeeper,GK,23,Germany,40,4,0,0,0,0,0,0,0,2.0,360,Transfermarkt public season performance page
+2020/21,2020,443710,Angelo Stiller,Midfield,MF,19,Germany,3,3,0,0,0,0,0,3,0,2.33,64,Transfermarkt public season performance page
+2020/21,2020,503162,Christopher Scott,Midfield,MF,18,"Germany, Ghana",4,2,0,0,0,0,0,2,0,2.0,32,Transfermarkt public season performance page
+2020/21,2020,429987,Tiago Dantas,Midfield,MF,19,Portugal,14,2,0,0,0,0,0,1,1,2.0,69,Transfermarkt public season performance page
+2020/21,2020,569033,Armindo Sieb,Attack,FW,17,"Germany, Mozambique",3,1,0,0,0,0,0,1,1,3.0,26,Transfermarkt public season performance page
+2020/21,2020,580193,Bright Arrey-Mbi,Defender,DF,17,"Germany, England",3,1,0,0,0,0,0,0,1,1.0,61,Transfermarkt public season performance page
+2020/21,2020,336324,Daniels Ontuzans,Attack,FW,20,"Latvia, Germany",1,1,0,0,0,0,0,1,0,3.0,3,Transfermarkt public season performance page
+2020/21,2020,343337,Fiete Arp,Midfield,MF,20,Germany,1,1,0,0,0,0,0,1,0,3.0,13,Transfermarkt public season performance page
+2020/21,2020,483046,Josip Stanisic,Defender,DF,20,"Croatia, Germany",4,1,0,0,0,0,0,0,0,1.0,90,Transfermarkt public season performance page
+2020/21,2020,483974,Leon Dajaku,Attack,FW,19,"Germany, Kosovo",1,1,0,0,0,0,0,1,0,3.0,29,Transfermarkt public season performance page
+2020/21,2020,344600,Michaël Cuisance,Midfield,MF,20,France,2,1,0,0,0,0,0,1,0,3.0,17,Transfermarkt public season performance page
+2021/22,2021,38253,Robert Lewandowski,Attack,FW,32,Poland,46,46,50,7,3,0,0,0,9,2.24,4006,Transfermarkt public season performance page
+2021/22,2021,192565,Leroy Sané,Attack,FW,25,"Germany, France",45,45,14,15,4,0,0,12,19,2.33,2978,Transfermarkt public season performance page
+2021/22,2021,159471,Serge Gnabry,Attack,FW,25,"Germany, Cote d'Ivoire",45,45,17,9,0,0,0,13,22,2.22,2748,Transfermarkt public season performance page
+2021/22,2021,58358,Thomas Müller,Attack,FW,31,Germany,45,45,13,25,0,0,0,1,26,2.29,3565,Transfermarkt public season performance page
+2021/22,2021,580195,Jamal Musiala,Midfield,MF,18,"Germany, England",43,40,8,6,2,0,0,22,11,2.38,1983,Transfermarkt public season performance page
+2021/22,2021,161056,Joshua Kimmich,Midfield,MF,26,Germany,39,39,3,12,5,0,0,0,6,2.18,3405,Transfermarkt public season performance page
+2021/22,2021,17259,Manuel Neuer,Goalkeeper,GK,35,Germany,40,39,0,1,0,0,0,0,1,2.44,3501,Transfermarkt public season performance page
+2021/22,2021,344695,Dayot Upamecano,Defender,DF,22,"France, Guinea-Bissau",44,38,1,6,8,0,0,4,3,2.34,3014,Transfermarkt public season performance page
+2021/22,2021,166601,Niklas Süle,Defender,DF,25,Germany,38,38,1,2,3,0,0,11,8,2.26,2518,Transfermarkt public season performance page
+2021/22,2021,353366,Benjamin Pavard,Defender,DF,25,France,39,36,0,2,2,0,1,2,8,2.22,2935,Transfermarkt public season performance page
+2021/22,2021,281963,Lucas Hernández,Defender,DF,25,"France, Spain",36,34,0,2,9,0,0,1,15,2.24,2701,Transfermarkt public season performance page
+2021/22,2021,243714,Kingsley Coman,Attack,FW,25,"France, Guadeloupe",32,32,8,6,2,0,1,7,18,2.34,2086,Transfermarkt public season performance page
+2021/22,2021,424204,Alphonso Davies,Defender,DF,20,"Canada, Liberia",32,31,0,6,3,0,0,3,10,2.26,2366,Transfermarkt public season performance page
+2021/22,2021,106987,Marcel Sabitzer,Midfield,MF,27,Austria,34,30,1,1,1,0,0,21,8,2.23,1029,Transfermarkt public season performance page
+2021/22,2021,153084,Leon Goretzka,Midfield,MF,26,Germany,28,27,3,3,0,0,0,1,14,2.15,2027,Transfermarkt public season performance page
+2021/22,2021,45660,Eric-Maxim Choupo-Moting,Attack,FW,32,"Cameroon, Germany",30,26,9,5,1,0,0,24,1,2.0,502,Transfermarkt public season performance page
+2021/22,2021,190393,Corentin Tolisso,Midfield,MF,26,"France, Togo",27,22,3,3,0,0,0,10,9,2.55,1070,Transfermarkt public season performance page
+2021/22,2021,538996,Tanguy Nianzou,Defender,DF,19,"France, Cote d'Ivoire",43,22,1,1,6,0,0,13,4,2.64,875,Transfermarkt public season performance page
+2021/22,2021,483046,Josip Stanisic,Defender,DF,21,"Croatia, Germany",34,17,1,1,1,0,0,10,5,2.41,776,Transfermarkt public season performance page
+2021/22,2021,424881,Omar Richards,Defender,DF,23,"England, Jamaica",44,17,0,1,2,0,0,11,4,2.59,575,Transfermarkt public season performance page
+2021/22,2021,336869,Marc Roca,Midfield,MF,24,Spain,34,13,0,0,0,0,0,9,4,2.38,456,Transfermarkt public season performance page
+2021/22,2021,190685,Bouna Sarr,Defender,DF,29,"Senegal, France",27,12,1,0,1,0,0,11,0,2.67,276,Transfermarkt public season performance page
+2021/22,2021,40680,Sven Ulreich,Goalkeeper,GK,32,Germany,33,8,0,0,0,0,0,0,0,1.38,720,Transfermarkt public season performance page
+2021/22,2021,467437,Malik Tillman,Midfield,MF,19,"United States, Germany",24,7,1,0,0,0,0,6,1,2.57,165,Transfermarkt public season performance page
+2021/22,2021,900909,Paul Wanner,Midfield,MF,15,"Austria, Germany",13,4,0,0,0,0,0,4,0,2.25,35,Transfermarkt public season performance page
+2021/22,2021,604327,Gabriel Vidovic,Attack,FW,17,"Croatia, Germany",6,3,0,0,0,0,0,3,0,1.33,33,Transfermarkt public season performance page
+2021/22,2021,578539,Chris Richards,Defender,DF,21,United States,5,2,0,0,0,0,0,2,0,3.0,47,Transfermarkt public season performance page
+2021/22,2021,344600,Michaël Cuisance,Midfield,MF,21,France,10,2,1,1,0,0,0,2,0,3.0,57,Transfermarkt public season performance page
+2021/22,2021,336307,Christian Früchtl,Goalkeeper,GK,21,Germany,25,1,0,0,0,0,0,1,0,1.0,9,Transfermarkt public season performance page
+2021/22,2021,636898,Lucas Copado,Attack,FW,17,"Germany, Spain",2,1,0,0,0,0,0,1,0,0.0,15,Transfermarkt public season performance page
+2021/22,2021,513963,Taylor Booth,Attack,FW,20,"United States, Italy",1,1,0,0,0,0,0,1,0,3.0,22,Transfermarkt public season performance page
+2022/23,2022,580195,Jamal Musiala,Midfield,MF,19,"Germany, England",47,47,16,16,2,0,0,11,28,2.17,3026,Transfermarkt public season performance page
+2022/23,2022,161056,Joshua Kimmich,Midfield,MF,27,Germany,47,47,7,11,8,1,0,1,5,2.17,4052,Transfermarkt public season performance page
+2022/23,2022,159471,Serge Gnabry,Attack,FW,26,"Germany, Cote d'Ivoire",48,47,17,12,0,0,0,19,15,2.21,2573,Transfermarkt public season performance page
+2022/23,2022,192565,Leroy Sané,Attack,FW,26,"Germany, France",44,44,14,10,5,0,0,15,16,2.11,2768,Transfermarkt public season performance page
+2022/23,2022,353366,Benjamin Pavard,Defender,DF,26,France,46,43,7,1,9,1,0,5,6,2.33,3372,Transfermarkt public season performance page
+2022/23,2022,344695,Dayot Upamecano,Defender,DF,23,"France, Guinea-Bissau",44,43,1,2,9,0,1,3,7,2.09,3386,Transfermarkt public season performance page
+2022/23,2022,326031,Matthijs de Ligt,Defender,DF,22,Netherlands,45,43,3,1,5,0,0,5,6,2.09,3390,Transfermarkt public season performance page
+2022/23,2022,153084,Leon Goretzka,Midfield,MF,27,Germany,42,40,6,6,6,0,0,9,20,2.13,2554,Transfermarkt public season performance page
+2022/23,2022,58358,Thomas Müller,Attack,FW,32,Germany,40,40,8,12,1,0,0,11,18,2.08,2331,Transfermarkt public season performance page
+2022/23,2022,424204,Alphonso Davies,Defender,DF,21,"Canada, Liberia",40,38,3,8,1,0,0,6,9,2.13,2849,Transfermarkt public season performance page
+2022/23,2022,200512,Sadio Mané,Attack,FW,30,Senegal,39,38,12,6,3,0,0,11,18,2.26,2205,Transfermarkt public season performance page
+2022/23,2022,243714,Kingsley Coman,Attack,FW,26,"France, Guadeloupe",40,35,9,7,0,1,0,10,20,2.2,2173,Transfermarkt public season performance page
+2022/23,2022,478573,Ryan Gravenberch,Midfield,MF,20,"Netherlands, Suriname",47,33,1,1,1,0,0,27,4,2.42,938,Transfermarkt public season performance page
+2022/23,2022,45660,Eric-Maxim Choupo-Moting,Attack,FW,33,"Cameroon, Germany",33,30,17,4,0,0,0,8,18,2.3,1807,Transfermarkt public season performance page
+2022/23,2022,801734,Mathys Tel,Attack,FW,17,"France, Guadeloupe",44,28,6,0,2,0,0,26,2,2.14,600,Transfermarkt public season performance page
+2022/23,2022,340456,Noussair Mazraoui,Defender,DF,24,"Morocco, Netherlands",37,26,1,4,2,0,0,10,8,2.5,1569,Transfermarkt public season performance page
+2022/23,2022,42205,Yann Sommer,Goalkeeper,GK,33,Switzerland,25,25,0,0,1,0,0,0,0,1.88,2250,Transfermarkt public season performance page
+2022/23,2022,106987,Marcel Sabitzer,Midfield,MF,28,Austria,27,24,1,1,5,0,0,13,7,2.54,1011,Transfermarkt public season performance page
+2022/23,2022,483046,Josip Stanisic,Defender,DF,22,"Croatia, Germany",45,23,0,0,3,0,0,15,2,2.26,1009,Transfermarkt public season performance page
+2022/23,2022,182712,João Cancelo,Defender,DF,28,Portugal,22,21,1,6,4,0,0,6,9,1.95,1295,Transfermarkt public season performance page
+2022/23,2022,17259,Manuel Neuer,Goalkeeper,GK,36,Germany,17,16,0,0,1,0,0,0,0,2.31,1440,Transfermarkt public season performance page
+2022/23,2022,281963,Lucas Hernández,Defender,DF,26,"France, Spain",13,11,1,1,2,0,0,1,5,2.82,832,Transfermarkt public season performance page
+2022/23,2022,40680,Sven Ulreich,Goalkeeper,GK,33,Germany,49,8,0,0,2,0,0,0,0,3.0,720,Transfermarkt public season performance page
+2022/23,2022,12282,Daley Blind,Defender,DF,32,Netherlands,25,5,0,0,0,0,0,4,0,2.4,157,Transfermarkt public season performance page
+2022/23,2022,900909,Paul Wanner,Midfield,MF,16,"Austria, Germany",15,4,0,0,1,0,0,4,0,3.0,57,Transfermarkt public season performance page
+2022/23,2022,744728,Arijon Ibrahimovic,Attack,FW,16,"Germany, Kosovo",9,1,0,0,0,0,0,1,0,3.0,13,Transfermarkt public season performance page
+2022/23,2022,190685,Bouna Sarr,Defender,DF,30,"Senegal, France",18,1,0,0,0,0,0,1,0,3.0,2,Transfermarkt public season performance page
+2022/23,2022,604327,Gabriel Vidovic,Attack,FW,18,"Croatia, Germany",1,1,0,1,0,0,0,1,0,3.0,18,Transfermarkt public season performance page
+2023/24,2023,132098,Harry Kane,Attack,FW,29,"England, Ireland",47,45,44,12,3,0,0,1,8,2.07,3935,Transfermarkt public season performance page
+2023/24,2023,161056,Joshua Kimmich,Midfield,MF,28,Germany,43,43,2,10,3,0,1,1,11,1.88,3503,Transfermarkt public season performance page
+2023/24,2023,223967,Konrad Laimer,Defender,DF,26,Austria,44,43,1,4,5,0,0,15,9,2.16,2717,Transfermarkt public season performance page
+2023/24,2023,424204,Alphonso Davies,Defender,DF,22,"Canada, Liberia",44,42,3,6,3,0,0,8,10,2.07,3013,Transfermarkt public season performance page
+2023/24,2023,153084,Leon Goretzka,Midfield,MF,28,Germany,43,42,6,11,5,0,0,7,10,2.0,3106,Transfermarkt public season performance page
+2023/24,2023,192565,Leroy Sané,Attack,FW,27,"Germany, France",42,42,10,13,5,0,0,4,20,2.05,3226,Transfermarkt public season performance page
+2023/24,2023,801734,Mathys Tel,Attack,FW,18,"France, Guadeloupe",49,41,10,6,2,0,0,31,4,2.07,1406,Transfermarkt public season performance page
+2023/24,2023,58358,Thomas Müller,Attack,FW,33,Germany,47,41,7,12,0,0,0,16,19,2.07,2180,Transfermarkt public season performance page
+2023/24,2023,580195,Jamal Musiala,Midfield,MF,20,"Germany, England",39,38,12,8,3,0,0,5,22,1.95,2860,Transfermarkt public season performance page
+2023/24,2023,503482,Min-jae Kim,Defender,DF,26,"Korea, South",41,36,1,2,4,0,0,6,4,2.03,2765,Transfermarkt public season performance page
+2023/24,2023,45660,Eric-Maxim Choupo-Moting,Attack,FW,34,"Cameroon, Germany",45,34,3,3,3,0,0,25,5,1.94,921,Transfermarkt public season performance page
+2023/24,2023,344695,Dayot Upamecano,Defender,DF,24,"France, Guinea-Bissau",39,33,1,0,2,1,1,7,6,1.94,2360,Transfermarkt public season performance page
+2023/24,2023,17259,Manuel Neuer,Goalkeeper,GK,37,Germany,33,33,0,0,1,0,0,0,1,1.94,2954,Transfermarkt public season performance page
+2023/24,2023,326031,Matthijs de Ligt,Defender,DF,23,Netherlands,35,30,2,1,5,0,0,7,6,2.07,1924,Transfermarkt public season performance page
+2023/24,2023,340456,Noussair Mazraoui,Defender,DF,25,"Morocco, Netherlands",33,29,0,4,4,0,0,5,10,2.03,1982,Transfermarkt public season performance page
+2023/24,2023,170986,Raphaël Guerreiro,Defender,DF,29,"Portugal, France",31,28,3,2,1,0,0,11,10,1.89,1617,Transfermarkt public season performance page
+2023/24,2023,243714,Kingsley Coman,Attack,FW,27,"France, Guadeloupe",28,27,5,3,1,0,0,6,18,2.22,1740,Transfermarkt public season performance page
+2023/24,2023,792380,Aleksandar Pavlovic,Midfield,MF,19,"Germany, Serbia",37,22,2,2,6,0,0,6,7,2.27,1435,Transfermarkt public season performance page
+2023/24,2023,175722,Eric Dier,Defender,DF,29,"England, Portugal",24,20,0,0,1,0,0,2,2,1.8,1609,Transfermarkt public season performance page
+2023/24,2023,159471,Serge Gnabry,Attack,FW,27,"Germany, Cote d'Ivoire",23,20,5,2,0,0,0,10,10,1.55,764,Transfermarkt public season performance page
+2023/24,2023,40680,Sven Ulreich,Goalkeeper,GK,34,Germany,44,15,0,0,2,0,0,0,0,2.13,1350,Transfermarkt public season performance page
+2023/24,2023,713644,Bryan Zaragoza,Attack,FW,21,Spain,19,7,0,0,1,0,0,6,1,1.29,171,Transfermarkt public season performance page
+2023/24,2023,604320,Frans Krätzig,Defender,DF,20,Germany,29,7,1,1,0,0,0,6,1,2.29,195,Transfermarkt public season performance page
+2023/24,2023,190685,Bouna Sarr,Defender,DF,31,"Senegal, France",17,5,0,1,0,0,0,3,1,2.4,204,Transfermarkt public season performance page
+2023/24,2023,892973,Lovro Zvonarek,Midfield,MF,18,Croatia,15,5,1,0,0,0,0,4,1,2.4,161,Transfermarkt public season performance page
+2023/24,2023,468539,Daniel Peretz,Goalkeeper,GK,22,"Israel, Germany",27,2,0,0,0,0,0,1,0,3.0,106,Transfermarkt public season performance page
+2023/24,2023,475413,Sacha Boey,Defender,DF,22,"France, Belgium",5,2,0,0,1,0,0,1,1,1.5,109,Transfermarkt public season performance page
+2023/24,2023,353366,Benjamin Pavard,Defender,DF,27,France,2,1,0,0,1,0,0,0,1,0.0,46,Transfermarkt public season performance page
+2023/24,2023,856274,Jonathan Asp Jensen,Midfield,MF,17,Denmark,1,1,0,0,0,0,0,1,0,3.0,1,Transfermarkt public season performance page
+2023/24,2023,920283,Matteo Pérez Vinlöf,Defender,DF,17,"Sweden, Peru",2,1,0,0,0,0,0,1,0,3.0,15,Transfermarkt public season performance page
+2023/24,2023,478573,Ryan Gravenberch,Midfield,MF,21,"Netherlands, Suriname",3,1,0,0,1,0,0,1,0,3.0,9,Transfermarkt public season performance page
+2023/24,2023,868622,Taichi Fukui,Midfield,MF,18,Japan,3,1,0,0,0,0,0,1,0,3.0,27,Transfermarkt public season performance page
+2024/25,2024,161056,Joshua Kimmich,Midfield,MF,29,Germany,55,55,3,14,7,0,0,2,1,2.18,4783,Transfermarkt public season performance page
+2024/25,2024,566723,Michael Olise,Attack,FW,22,"France, England",56,55,20,23,4,0,0,9,25,2.18,3842,Transfermarkt public season performance page
+2024/25,2024,132098,Harry Kane,Attack,FW,30,"England, Ireland",51,51,41,14,7,0,0,5,18,2.27,3962,Transfermarkt public season performance page
+2024/25,2024,58358,Thomas Müller,Attack,FW,34,Germany,56,49,8,8,4,0,0,30,12,2.29,1921,Transfermarkt public season performance page
+2024/25,2024,192565,Leroy Sané,Attack,FW,28,"Germany, France",52,48,13,6,4,0,0,22,16,2.17,2542,Transfermarkt public season performance page
+2024/25,2024,159471,Serge Gnabry,Attack,FW,28,"Germany, Cote d'Ivoire",50,47,7,9,2,0,0,24,16,2.15,2232,Transfermarkt public season performance page
+2024/25,2024,223967,Konrad Laimer,Defender,DF,27,Austria,55,46,3,4,13,0,0,12,15,2.11,2951,Transfermarkt public season performance page
+2024/25,2024,243714,Kingsley Coman,Attack,FW,28,"France, Guadeloupe",48,45,9,6,2,0,0,21,23,2.31,2111,Transfermarkt public season performance page
+2024/25,2024,580195,Jamal Musiala,Midfield,MF,21,"Germany, England",45,44,21,8,5,0,0,10,22,2.3,2988,Transfermarkt public season performance page
+2024/25,2024,153084,Leon Goretzka,Midfield,MF,29,Germany,51,43,6,2,8,0,0,18,10,2.12,2384,Transfermarkt public season performance page
+2024/25,2024,503482,Min-jae Kim,Defender,DF,27,"Korea, South",49,43,3,0,4,0,0,0,16,2.26,3593,Transfermarkt public season performance page
+2024/25,2024,17259,Manuel Neuer,Goalkeeper,GK,38,Germany,41,40,0,0,0,0,1,0,2,2.3,3451,Transfermarkt public season performance page
+2024/25,2024,344695,Dayot Upamecano,Defender,DF,25,"France, Guinea-Bissau",41,38,2,2,8,0,0,2,6,2.21,3217,Transfermarkt public season performance page
+2024/25,2024,170986,Raphaël Guerreiro,Defender,DF,30,"Portugal, France",54,38,5,3,2,0,0,9,22,2.18,2449,Transfermarkt public season performance page
+2024/25,2024,792380,Aleksandar Pavlovic,Midfield,MF,20,"Germany, Serbia",39,33,1,1,2,0,0,8,13,2.09,2168,Transfermarkt public season performance page
+2024/25,2024,424204,Alphonso Davies,Defender,DF,23,"Canada, Liberia",33,31,3,4,0,0,0,4,6,2.29,2416,Transfermarkt public season performance page
+2024/25,2024,175722,Eric Dier,Defender,DF,30,"England, Portugal",50,28,3,1,2,0,0,8,3,2.32,1840,Transfermarkt public season performance page
+2024/25,2024,483046,Josip Stanisic,Defender,DF,24,"Croatia, Germany",30,26,0,2,0,0,0,7,4,2.08,1770,Transfermarkt public season performance page
+2024/25,2024,257455,João Palhinha,Midfield,MF,28,Portugal,40,25,0,0,2,0,1,15,4,2.36,999,Transfermarkt public season performance page
+2024/25,2024,475413,Sacha Boey,Defender,DF,23,"France, Belgium",37,21,1,4,1,0,0,12,8,1.86,921,Transfermarkt public season performance page
+2024/25,2024,801734,Mathys Tel,Attack,FW,19,"France, Guadeloupe",28,14,0,1,0,0,0,10,4,2.07,458,Transfermarkt public season performance page
+2024/25,2024,607720,Jonas Urbig,Goalkeeper,GK,20,Germany,26,12,0,0,0,0,0,1,0,1.83,1022,Transfermarkt public season performance page
+2024/25,2024,353892,Hiroki Ito,Defender,DF,25,Japan,10,8,1,0,1,0,0,5,4,2.13,282,Transfermarkt public season performance page
+2024/25,2024,468539,Daniel Peretz,Goalkeeper,GK,23,"Israel, Germany",31,5,0,0,1,0,0,1,0,1.8,431,Transfermarkt public season performance page
+2024/25,2024,196357,Jonathan Tah,Defender,DF,28,"Germany, Cote d'Ivoire",5,5,0,1,1,0,0,1,0,1.8,394,Transfermarkt public season performance page
+2024/25,2024,938146,Adam Aznou,Defender,DF,18,"Morocco, Spain",22,4,0,0,0,0,0,4,0,3.0,25,Transfermarkt public season performance page
+2024/25,2024,604327,Gabriel Vidovic,Attack,FW,20,"Croatia, Germany",18,4,0,0,0,0,0,4,0,3.0,22,Transfermarkt public season performance page
+2024/25,2024,744728,Arijon Ibrahimovic,Attack,FW,18,"Germany, Kosovo",12,3,0,0,0,0,0,3,0,3.0,16,Transfermarkt public season performance page
+2024/25,2024,40680,Sven Ulreich,Goalkeeper,GK,35,Germany,25,2,0,0,0,0,1,1,0,3.0,135,Transfermarkt public season performance page
+2024/25,2024,1069512,Jonah Kusi-Asare,Attack,FW,16,"Sweden, Ghana",16,1,0,0,0,0,0,1,0,3.0,2,Transfermarkt public season performance page
+2024/25,2024,1075147,Lennart Karl,Midfield,MF,16,Germany,10,1,0,0,0,0,0,1,0,3.0,45,Transfermarkt public season performance page
+2024/25,2024,822959,Tom Bischof,Midfield,MF,19,Germany,5,1,0,0,0,0,0,0,1,0.0,45,Transfermarkt public season performance page
+2025/26,2025,566723,Michael Olise,Attack,FW,23,"France, England",53,52,22,31,12,0,0,10,16,2.6,4015,Transfermarkt public season performance page
+2025/26,2025,132098,Harry Kane,Attack,FW,31,"England, Ireland",53,51,61,7,3,0,0,7,15,2.59,4050,Transfermarkt public season performance page
+2025/26,2025,480692,Luis Díaz,Attack,FW,28,Colombia,51,51,26,23,8,1,1,5,11,2.69,4060,Transfermarkt public season performance page
+2025/26,2025,196357,Jonathan Tah,Defender,DF,29,"Germany, Cote d'Ivoire",54,49,3,2,10,0,0,6,7,2.61,3769,Transfermarkt public season performance page
+2025/26,2025,161056,Joshua Kimmich,Midfield,MF,30,Germany,50,49,2,13,8,0,0,5,7,2.57,4073,Transfermarkt public season performance page
+2025/26,2025,153084,Leon Goretzka,Midfield,MF,30,Germany,55,48,5,5,4,0,0,21,16,2.65,2349,Transfermarkt public season performance page
+2025/26,2025,223967,Konrad Laimer,Defender,DF,28,Austria,48,47,3,13,14,0,0,10,19,2.66,3297,Transfermarkt public season performance page
+2025/26,2025,792380,Aleksandar Pavlovic,Midfield,MF,21,"Germany, Serbia",52,44,4,2,5,0,0,8,19,2.52,3086,Transfermarkt public season performance page
+2025/26,2025,483046,Josip Stanisic,Defender,DF,25,"Croatia, Germany",44,43,3,7,4,0,0,8,13,2.58,3153,Transfermarkt public season performance page
+2025/26,2025,344695,Dayot Upamecano,Defender,DF,26,"France, Guinea-Bissau",51,42,2,3,9,0,0,3,14,2.67,3341,Transfermarkt public season performance page
+2025/26,2025,1075147,Lennart Karl,Midfield,MF,17,Germany,48,39,9,8,1,0,0,15,19,2.59,1918,Transfermarkt public season performance page
+2025/26,2025,822959,Tom Bischof,Midfield,MF,20,Germany,46,38,3,3,3,0,0,21,6,2.68,1655,Transfermarkt public season performance page
+2025/26,2025,17259,Manuel Neuer,Goalkeeper,GK,39,Germany,45,37,0,0,3,0,0,0,3,2.62,3210,Transfermarkt public season performance page
+2025/26,2025,503482,Min-jae Kim,Defender,DF,28,"Korea, South",50,37,1,1,2,1,0,14,8,2.57,2051,Transfermarkt public season performance page
+2025/26,2025,159471,Serge Gnabry,Attack,FW,29,"Germany, Cote d'Ivoire",41,37,10,11,1,0,0,11,25,2.76,2041,Transfermarkt public season performance page
+2025/26,2025,776890,Nicolas Jackson,Attack,FW,24,"Senegal, The Gambia",43,34,11,4,2,0,1,19,7,2.44,1320,Transfermarkt public season performance page
+2025/26,2025,170986,Raphaël Guerreiro,Defender,DF,31,"Portugal, France",47,29,6,3,0,0,0,16,12,2.9,1208,Transfermarkt public season performance page
+2025/26,2025,580195,Jamal Musiala,Midfield,MF,22,"Germany, England",25,24,5,6,2,0,0,12,12,2.5,1175,Transfermarkt public season performance page
+2025/26,2025,424204,Alphonso Davies,Defender,DF,24,"Canada, Liberia",23,23,1,5,1,0,0,15,8,2.39,842,Transfermarkt public season performance page
+2025/26,2025,353892,Hiroki Ito,Defender,DF,26,Japan,34,23,1,2,0,0,0,12,7,2.7,1049,Transfermarkt public season performance page
+2025/26,2025,607720,Jonas Urbig,Goalkeeper,GK,21,Germany,51,20,0,0,0,0,0,3,0,2.75,1650,Transfermarkt public season performance page
+2025/26,2025,475413,Sacha Boey,Defender,DF,24,"France, Belgium",23,15,0,1,1,0,0,9,5,3.0,630,Transfermarkt public season performance page
+2025/26,2025,1084539,Wisdom Mike,Attack,FW,16,"Germany, Nigeria",21,5,0,0,0,0,0,5,0,3.0,36,Transfermarkt public season performance page
+2025/26,2025,1497653,Bara Sapoko Ndiaye,Midfield,MF,17,Senegal,8,4,0,0,0,0,0,2,2,2.5,142,Transfermarkt public season performance page
+2025/26,2025,1118495,David Santos Daiber,Midfield,MF,18,"Portugal, Germany",10,2,0,0,0,0,0,2,0,3.0,27,Transfermarkt public season performance page
+2025/26,2025,1081907,Deniz Ofli,Defender,DF,18,"Türkiye, Germany",8,2,0,0,0,0,0,2,0,3.0,39,Transfermarkt public season performance page
+2025/26,2025,1009441,Felipe Chávez,Midfield,MF,18,"Peru, Germany",6,2,0,0,0,0,0,2,0,1.5,12,Transfermarkt public season performance page
+2025/26,2025,1352339,Maycon Cardozo,Attack,FW,16,"Brazil, Portugal",4,2,0,0,0,0,0,2,0,3.0,33,Transfermarkt public season performance page
+2025/26,2025,1259870,Cassiano Kiala,Defender,DF,16,"Germany, Angola",13,1,0,0,0,0,0,1,0,3.0,1,Transfermarkt public season performance page
+2025/26,2025,1330946,Erblin Osmani,Midfield,MF,16,"Germany, Kosovo",1,1,0,0,0,0,0,1,0,3.0,3,Transfermarkt public season performance page
+2025/26,2025,1401133,Filip Pavić,Defender,DF,15,"Croatia, Germany",5,1,0,0,0,0,0,1,0,3.0,18,Transfermarkt public season performance page
+2025/26,2025,1069512,Jonah Kusi-Asare,Attack,FW,17,"Sweden, Ghana",4,1,0,0,0,0,0,1,0,3.0,4,Transfermarkt public season performance page
+2025/26,2025,40680,Sven Ulreich,Goalkeeper,GK,36,Germany,26,1,0,0,1,0,0,0,0,1.0,90,Transfermarkt public season performance page

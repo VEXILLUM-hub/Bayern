@@ -1,0 +1,283 @@
+player_id,player,position,position_group,nationality,date_of_birth,height,foot,first_season,last_season,first_season_start,last_season_start,seasons,appearances,goals,assists,minutes,yellow_cards,red_cards,has_advanced_data,advanced_first_season,advanced_last_season,current_club_name,player_image_url
+58358,Thomas Müller,Attack,FW,Germany,1989-09-13,185.0,right,2008/09,2024/25,2008,2024,17,756,250,276,53141,40,1,True,2014/15,2024/25,Vancouver Whitecaps FC,https://img.a.transfermarkt.technology/portrait/header/58358-1757576464.jpg
+206,Oliver Kahn,Goalkeeper,GK,Germany,1969-06-15,,,1994/95,2007/08,1994,2007,14,632,0,4,56617,36,1,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/206-1464084738.jpg
+17259,Manuel Neuer,Goalkeeper,GK,Germany,1986-03-27,193.0,right,2011/12,2025/26,2011,2025,15,598,0,2,53752,15,1,True,2014/15,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/17259-1702419450.jpg
+2219,Philipp Lahm,Defender,DF,Germany,1983-11-11,170.0,right,2002/03,2016/17,2002,2016,13,517,16,70,44514,38,0,True,2014/15,2016/17,Retired,https://img.a.transfermarkt.technology/portrait/header/2219-1471439838.JPG
+2514,Bastian Schweinsteiger,Midfield,MF,Germany,1984-08-01,,,2002/03,2014/15,2002,2014,13,500,68,98,36940,84,0,True,2014/15,2014/15,Retired,https://img.a.transfermarkt.technology/portrait/header/2514-1551256967.jpg
+161056,Joshua Kimmich,Midfield,MF,Germany,1995-02-08,177.0,right,2015/16,2025/26,2015,2025,11,494,47,131,40246,67,1,True,2015/16,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/161056-1700039639.jpg
+217,Mehmet Scholl,Midfield,MF,"Germany, Türkiye",1970-10-16,,,1992/93,2006/07,1992,2006,15,469,117,106,30241,55,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/217-1461223850.jpg
+59016,David Alaba,Defender,DF,Austria,1992-06-24,180.0,left,2009/10,2020/21,2009,2020,12,431,33,55,34757,22,0,True,2014/15,2020/21,Real Madrid,https://img.a.transfermarkt.technology/portrait/header/59016-1684921582.jpeg
+22068,Franck Ribéry,Attack,FW,France,1983-04-07,170.0,right,2007/08,2018/19,2007,2018,12,425,124,182,30309,50,2,True,2014/15,2018/19,Retired,https://img.a.transfermarkt.technology/portrait/header/22068-1663667692.jpg
+38253,Robert Lewandowski,Attack,FW,Poland,1988-08-21,185.0,right,2014/15,2021/22,2014,2021,8,375,344,73,31729,36,0,True,2014/15,2021/22,FC Barcelona,https://img.a.transfermarkt.technology/portrait/header/38253-1701118759.jpg
+214,Hasan Salihamidzic,Midfield,MF,"Bosnia-Herzegovina, Germany",1977-01-01,,,1998/99,2006/07,1998,2006,9,365,47,54,25787,59,3,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/214-1493389733.jpg
+26485,Jérôme Boateng,Defender,DF,Germany,1988-09-03,192.0,right,2011/12,2020/21,2011,2020,10,363,10,25,29643,63,6,True,2014/15,2020/21,Without Club,https://img.a.transfermarkt.technology/portrait/header/26485-1754322546.png
+243714,Kingsley Coman,Attack,FW,"France, Guadeloupe",1996-06-13,181.0,right,2015/16,2024/25,2015,2024,10,339,72,71,20343,16,1,True,2015/16,2024/25,Al-Nassr FC,https://img.a.transfermarkt.technology/portrait/header/243714-1700040256.jpg
+532,Claudio Pizarro,Attack,FW,"Peru, Italy",1978-10-03,184.0,right,2000/01,2014/15,2000,2014,10,327,125,53,19979,20,0,True,2014/15,2014/15,Retired,https://img.a.transfermarkt.technology/portrait/header/532-1535124277.jpg
+159471,Serge Gnabry,Attack,FW,"Germany, Cote d'Ivoire",1995-07-14,176.0,right,2018/19,2025/26,2018,2025,8,322,103,72,18636,11,0,True,2018/19,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/159471-1712776387.jpg
+153084,Leon Goretzka,Midfield,MF,Germany,1995-02-06,189.0,right,2018/19,2025/26,2018,2025,8,312,51,53,19859,32,0,True,2018/19,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/153084-1700040179.jpg
+4360,Arjen Robben,Attack,FW,Netherlands,1984-01-23,180.0,left,2009/10,2018/19,2009,2018,10,309,144,100,22039,21,1,True,2014/15,2018/19,Retired,https://img.a.transfermarkt.technology/portrait/header/4360-1719545379.jpg
+227,Alexander Zickler,Attack,FW,Germany,1974-02-28,188.0,right,1993/94,2004/05,1993,2004,11,308,70,29,15894,20,1,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/227-1487671181.jpg
+208,Samuel Kuffour,Defender,DF,"Ghana, Germany",1976-09-03,,,1994/95,2004/05,1994,2004,10,277,10,4,22933,39,6,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/208-1562082179.jpg
+213,Willy Sagnol,Defender,DF,France,1977-03-18,182.0,right,2000/01,2007/08,2000,2007,8,277,8,50,22563,44,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/213-1593003617.jpg
+210,Bixente Lizarazu,Defender,DF,France,1969-12-09,,,1997/98,2005/06,1997,2005,9,273,8,21,21433,46,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/210-1562082523.jpg
+44017,Javi Martínez,Defender,DF,Spain,1988-09-02,189.0,right,2012/13,2020/21,2012,2020,9,268,14,11,17165,34,0,True,2014/15,2020/21,Al-Bidda SC,https://img.a.transfermarkt.technology/portrait/header/44017-1739292075.jpg
+198,Giovane Élber,Attack,FW,Brazil,,,,1997/98,2003/04,1997,2003,7,266,139,56,20012,40,1,False,,,,
+33947,Rafinha,Defender,DF,"Brazil, Germany",1985-09-07,172.0,right,2011/12,2018/19,2011,2018,8,266,6,29,18216,39,1,True,2014/15,2018/19,Retired,https://img.a.transfermarkt.technology/portrait/header/33947-1669394578.jpg
+192,Markus Babbel,Defender,DF,Germany,1972-09-08,,,1991/92,1999/00,1991,1999,7,261,17,13,22170,37,1,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/192-1464084336.jpg
+2963,Martín Demichelis,Defender,DF,"Argentina, Italy",1980-12-20,184.0,right,2003/04,2010/11,2003,2010,8,259,15,11,20221,56,1,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/2963-1461254471.jpg
+1527,Lothar Matthäus,Midfield,MF,Germany,,,,1992/93,1999/00,1992,1999,8,258,31,35,21658,58,0,False,,,,
+424204,Alphonso Davies,Defender,DF,"Canada, Liberia",2000-11-02,183.0,left,2018/19,2025/26,2018,2025,8,249,15,40,17572,15,1,True,2018/19,2024/25,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/424204-1711745534.jpg
+209,Thomas Linke,Defender,DF,Germany,1969-12-26,183.0,right,1998/99,2004/05,1998,2004,7,249,6,6,20653,33,1,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/209-1464084387.jpg
+89,Zé Roberto,Midfield,MF,"Brazil, Germany",1974-07-06,,,2002/03,2008/09,2002,2008,6,248,20,62,19100,24,1,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/89-1419351240.jpg
+204,Jens Jeremies,Midfield,MF,Germany,1974-03-05,,,1998/99,2005/06,1998,2005,8,248,13,12,17274,59,1,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/204-1605192629.jpg
+12405,Thomas Helmer,Defender,DF,Germany,,,,1992/93,1998/99,1992,1998,7,244,31,16,20889,28,1,False,,,,
+4740,Daniel Van Buyten,Defender,DF,Belgium,,,,2006/07,2013/14,2006,2013,8,239,28,12,19268,14,1,False,,,,
+215,Roque Santa Cruz,Attack,FW,"Paraguay, Spain",1981-08-16,193.0,right,1999/00,2006/07,1999,2006,8,238,51,22,12752,6,0,False,,,Club Libertad Asunción,https://img.a.transfermarkt.technology/portrait/header/215-1715774118.JPG
+199,Thorsten Fink,Midfield,MF,Germany,1967-10-29,181.0,right,1997/98,2003/04,1997,2003,7,236,9,11,15964,31,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/199-1549445656.jpg
+60444,Thiago Alcántara,Midfield,MF,"Spain, Brazil",1991-04-11,174.0,right,2013/14,2019/20,2013,2019,7,235,31,37,17354,34,0,True,2014/15,2019/20,Retired,https://img.a.transfermarkt.technology/portrait/header/60444-1694703091.jpg
+197,Stefan Effenberg,Midfield,MF,Germany,,,,1990/91,2001/02,1990,2001,6,234,48,54,20162,69,1,False,,,,
+580195,Jamal Musiala,Midfield,MF,"Germany, England",2003-02-26,184.0,right,2019/20,2025/26,2019,2025,7,231,69,45,13338,14,0,True,2019/20,2024/25,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/580195-1711745441.jpg
+916,Christian Ziege,Midfield,MF,Germany,,,,1990/91,1996/97,1990,1996,7,227,46,41,18446,42,0,False,,,,
+202,Carsten Jancker,Attack,FW,Germany,1974-08-28,193.0,right,1996/97,2001/02,1996,2001,6,225,79,41,13268,35,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/202-1519744157.jpg
+192565,Leroy Sané,Attack,FW,"Germany, France",1996-01-11,183.0,left,2020/21,2024/25,2020,2024,5,223,61,55,14145,21,0,True,2020/21,2024/25,Galatasaray,https://img.a.transfermarkt.technology/portrait/header/192565-1694587968.jpg
+77,Lúcio,Defender,DF,Brazil,1978-05-08,188.0,right,2004/05,2008/09,2004,2008,5,218,12,11,19404,20,3,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/77-1458201664.jpg
+201,Owen Hargreaves,Midfield,MF,"England, Canada",1981-01-20,,,2000/01,2006/07,2000,2006,7,218,10,26,15649,32,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/201-1592225585.jpg
+125,Christian Nerlinger,Midfield,MF,Germany,,,,1993/94,1997/98,1993,1997,5,207,37,17,16852,44,0,False,,,,
+31909,Toni Kroos,Midfield,MF,Germany,1990-01-04,183.0,right,2007/08,2013/14,2007,2013,6,205,24,49,14289,27,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/31909-1700638741.jpg
+222,Michael Tarnat,Defender,DF,Germany,1969-10-27,,,1997/98,2002/03,1997,2002,6,198,17,32,14628,32,1,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/222-1598516192.jpg
+221,Thomas Strunz,Midfield,MF,Germany,,,,1990/91,2000/01,1990,2000,8,195,27,21,14555,44,1,False,,,,
+344695,Dayot Upamecano,Defender,DF,"France, Guinea-Bissau",1998-10-27,186.0,right,2021/22,2025/26,2021,2025,5,194,7,13,15318,36,2,True,2021/22,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/344695-1701245272.jpg
+3515,Mark van Bommel,Midfield,MF,Netherlands,,,,2006/07,2010/11,2006,2010,5,187,16,20,16069,56,0,False,,,,
+1053,Oliver Kreuzer,Defender,DF,Germany,,,,1991/92,1996/97,1991,1996,6,184,10,1,15098,52,3,False,,,,
+3994,Roy Makaay,Attack,FW,Netherlands,1975-03-09,186.0,right,2003/04,2006/07,2003,2006,4,183,103,35,15419,8,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/3994-1461327946.jpg
+54659,Holger Badstuber,Defender,DF,Germany,1989-03-13,,,2009/10,2016/17,2009,2016,7,177,2,11,14664,24,1,True,2014/15,2015/16,Retired,https://img.a.transfermarkt.technology/portrait/header/54659-1532077316.jpg
+6288,Mario Gómez,Attack,FW,"Germany, Spain",1985-07-10,189.0,right,2009/10,2012/13,2009,2012,4,174,113,26,11302,10,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/6288-1683668325.jpg
+166601,Niklas Süle,Defender,DF,Germany,1995-09-03,195.0,right,2017/18,2021/22,2017,2021,5,171,7,5,12654,11,1,True,2017/18,2021/22,Borussia Dortmund,https://img.a.transfermarkt.technology/portrait/header/166601-1709560223.jpg
+353366,Benjamin Pavard,Defender,DF,France,1996-03-28,186.0,right,2019/20,2023/24,2019,2023,5,163,12,12,13258,22,1,True,2019/20,2022/23,Olympique Marseille,https://img.a.transfermarkt.technology/portrait/header/353366-1713819215.jpg
+63,Michael Ballack,Midfield,MF,Germany,1976-09-26,,,2002/03,2005/06,2002,2005,4,157,62,40,13965,46,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/63-1461310873.jpg
+10,Miroslav Klose,Attack,FW,Germany,1978-06-09,184.0,right,2007/08,2010/11,2007,2010,4,150,53,27,9309,10,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/10-1448468291.jpg
+132098,Harry Kane,Attack,FW,"England, Ireland",1993-07-28,188.0,right,2023/24,2025/26,2023,2025,3,147,146,33,11947,13,0,True,2023/24,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/132098-1700211169.jpg
+75,Robert Kovac,Defender,DF,Croatia,1974-04-06,182.0,right,2000/01,2004/05,2000,2004,5,144,0,2,12641,28,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/75-1595515399.jpg
+919,Dietmar Hamann,Midfield,MF,Germany,1973-08-27,,,1993/94,1997/98,1993,1997,5,143,10,12,9006,18,2,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/919-1600084590.jpg
+14856,Andreas Ottl,Midfield,MF,Germany,1985-03-01,,,2005/06,2010/11,2005,2010,6,141,8,10,7971,11,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/s_14856_167_2012_2.jpg
+223967,Konrad Laimer,Defender,DF,Austria,1997-05-27,180.0,right,2023/24,2025/26,2023,2025,3,136,7,21,8965,32,0,True,2023/24,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/223967-1700659266.jpg
+16136,Dante,Defender,DF,Brazil,1983-10-18,188.0,left,2012/13,2015/16,2012,2015,4,133,5,8,10827,25,0,True,2014/15,2014/15,OGC Nice,https://img.a.transfermarkt.technology/portrait/header/16136-1756826930.jpg
+14944,Anatoliy Tymoshchuk,Midfield,MF,"Ukraine, Russia",,,,2009/10,2012/13,2009,2012,4,132,6,6,7752,15,1,False,,,,
+84550,Raimond Aumann,Goalkeeper,GK,Germany,,,,1990/91,1993/94,1990,1993,4,128,0,1,11558,1,1,False,,,,
+218,Paulo Sérgio,Attack,FW,Brazil,,,,1999/00,2001/02,1999,2001,3,125,35,15,7905,9,0,False,,,,
+37666,Arturo Vidal,Midfield,MF,Chile,1987-05-22,180.0,right,2015/16,2017/18,2015,2017,3,124,22,17,8429,30,0,True,2015/16,2017/18,CSD Colo-Colo,https://img.a.transfermarkt.technology/portrait/header/37666-1686843752.jpg
+807,Marcel Witeczek,Attack,FW,"Germany, Poland",,,,1993/94,1996/97,1993,1996,4,123,12,20,7021,4,0,False,,,,
+45660,Eric-Maxim Choupo-Moting,Attack,FW,"Cameroon, Germany",1989-03-23,191.0,right,2020/21,2023/24,2020,2023,4,122,38,13,4548,7,0,True,2020/21,2023/24,New York Red Bulls,https://img.a.transfermarkt.technology/portrait/header/45660-1740943369.jpg
+190393,Corentin Tolisso,Midfield,MF,"France, Togo",1994-08-03,181.0,right,2017/18,2021/22,2017,2021,5,118,21,15,6262,7,1,True,2017/18,2021/22,Olympique Lyon,https://img.a.transfermarkt.technology/portrait/header/190393-1672830594.jpg
+39728,Mats Hummels,Defender,DF,Germany,1988-12-16,191.0,right,2006/07,2018/19,2006,2018,4,118,8,9,9684,15,0,True,2016/17,2018/19,Retired,https://img.a.transfermarkt.technology/portrait/header/39728-1709560545.jpg
+7476,Xabi Alonso,Midfield,MF,Spain,1981-11-25,183.0,right,2014/15,2016/17,2014,2016,3,117,9,12,9070,26,0,True,2014/15,2016/17,Retired,https://img.a.transfermarkt.technology/portrait/header/7476-1471439383.JPG
+503482,Min-jae Kim,Defender,DF,"Korea, South",1996-11-15,190.0,right,2023/24,2025/26,2023,2025,3,116,5,3,8409,10,0,True,2023/24,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/503482-1700208062.jpg
+74842,Mario Götze,Midfield,MF,Germany,1992-06-03,176.0,right,2013/14,2015/16,2013,2015,3,114,36,24,7392,2,0,True,2014/15,2015/16,Eintracht Frankfurt,https://img.a.transfermarkt.technology/portrait/header/74842-1663065102.jpg
+126719,Juan Bernat,Defender,DF,Spain,1993-03-01,170.0,left,2014/15,2017/18,2014,2017,4,113,5,10,8623,12,0,True,2014/15,2017/18,Without Club,https://img.a.transfermarkt.technology/portrait/header/126719-1672304606.jpg
+155,Michael Sternkopf,Midfield,MF,Germany,,,,1990/91,1994/95,1990,1994,5,111,4,9,6475,10,0,False,,,,
+2,Mario Basler,Midfield,MF,Germany,1968-12-18,186.0,right,1996/97,1999/00,1996,1999,4,110,28,29,7823,20,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/2-1461223425.jpg
+17932,Markus Schupp,Midfield,MF,Germany,,,,1992/93,1994/95,1992,1994,3,110,13,10,8823,24,0,False,,,,
+483046,Josip Stanisic,Defender,DF,"Croatia, Germany",2000-04-02,187.0,both,2020/21,2025/26,2020,2025,5,110,4,10,6798,8,0,True,2020/21,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/483046-1716966862.jpg
+1792,Hamit Altıntop,Midfield,MF,"Türkiye, Germany",1982-12-08,,,2007/08,2010/11,2007,2010,4,109,13,16,5941,6,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/1792-1500629323.jpg
+282,Olaf Thon,Midfield,MF,Germany,,,,1990/91,1993/94,1990,1993,4,108,15,16,8564,19,0,False,,,,
+566723,Michael Olise,Attack,FW,"France, England",2001-12-12,184.0,left,2024/25,2025/26,2024,2025,2,107,42,54,7857,16,0,True,2024/25,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/566723-1725873883.jpg
+281963,Lucas Hernández,Defender,DF,"France, Spain",1996-02-14,184.0,left,2019/20,2022/23,2019,2022,4,107,2,8,7352,23,0,True,2019/20,2022/23,Paris Saint-Germain,https://img.a.transfermarkt.technology/portrait/header/281963-1667830435.jpg
+15185,Lukas Podolski,Attack,FW,"Germany, Poland",1985-06-04,182.0,left,2006/07,2008/09,2006,2008,3,106,26,20,5902,10,0,False,,,Górnik Zabrze,https://img.a.transfermarkt.technology/portrait/header/15185-1670769304.png
+40680,Sven Ulreich,Goalkeeper,GK,Germany,1988-08-03,192.0,right,2015/16,2025/26,2015,2025,10,104,0,1,9301,8,1,True,2015/16,2024/25,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/40680-1700659982.jpg
+219,Ciriaco Sforza,Midfield,MF,"Switzerland, Italy",,,,1995/96,2001/02,1995,2001,3,101,3,17,7580,12,0,False,,,,
+10471,Luiz Gustavo,Midfield,MF,"Brazil, Germany",1987-07-23,187.0,left,2010/11,2012/13,2010,2012,3,100,6,5,6578,20,0,False,,,São Paulo Futebol Clube,https://img.a.transfermarkt.technology/portrait/header/10471-1566826643.jpg
+792380,Aleksandar Pavlovic,Midfield,MF,"Germany, Serbia",2004-05-03,188.0,both,2023/24,2025/26,2023,2025,3,99,7,5,6689,13,0,True,2023/24,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/792380-1727098078.jpg
+84555,Roland Wohlfarth,Attack,FW,Germany,,,,1990/91,1992/93,1990,1992,3,98,45,17,7036,6,0,False,,,,
+2233,Christian Lell,Defender,DF,"Germany, Austria",,,,2003/04,2009/10,2003,2009,5,98,2,7,6657,16,0,False,,,,
+75615,Douglas Costa,Attack,FW,Brazil,1990-09-14,172.0,left,2015/16,2020/21,2015,2020,3,97,15,30,5969,6,0,True,2015/16,2020/21,Sydney FC,https://img.a.transfermarkt.technology/portrait/header/75615-1678022249.jpg
+170986,Raphaël Guerreiro,Defender,DF,"Portugal, France",1993-12-22,170.0,left,2023/24,2025/26,2023,2025,3,95,14,8,5274,3,0,True,2023/24,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/170986-1711745629.jpg
+149,Bruno Labbadia,Attack,FW,Germany,1966-02-08,178.0,right,1991/92,1993/94,1991,1993,3,92,35,15,6855,10,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/149-1479732315.jpg
+294,Hans Jörg Butt,Goalkeeper,GK,Germany,1974-05-28,,,2008/09,2011/12,2008,2011,4,91,1,1,8130,1,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/294-1593522785.jpg
+337,Sebastian Deisler,Midfield,MF,Germany,1980-01-05,,,2002/03,2006/07,2002,2006,5,90,13,23,4590,6,1,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/337-1701172656.jpg
+5980,Luca Toni,Attack,FW,Italy,,,,2007/08,2009/10,2007,2009,3,89,58,25,7260,15,0,False,,,,
+34572,Mario Mandžukić,Attack,FW,Croatia,1986-05-21,,,2012/13,2013/14,2012,2013,2,88,48,14,6169,17,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/34572-1669305573.jpg
+25617,Danijel Pranjic,Defender,DF,Croatia,,,,2009/10,2011/12,2009,2011,3,85,1,9,5287,9,0,False,,,,
+16980,Jürgen Klinsmann,Attack,FW,"Germany, United States",,,,1995/96,1996/97,1995,1996,2,84,48,12,7143,6,0,False,,,,
+801734,Mathys Tel,Attack,FW,"France, Guadeloupe",2005-04-27,183.0,right,2022/23,2024/25,2022,2024,3,83,16,7,2464,4,0,True,2022/23,2024/25,Tottenham Hotspur,https://img.a.transfermarkt.technology/portrait/header/801734-1700040486.jpg
+2421,Michael Rensing,Goalkeeper,GK,"Germany, Serbia",1984-05-14,190.0,right,2003/04,2009/10,2003,2009,7,83,0,1,6936,5,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/2421-1531731363.jpg
+86792,Xherdan Shaqiri,Midfield,MF,"Switzerland, Kosovo",1991-10-10,169.0,left,2012/13,2014/15,2012,2014,3,81,17,19,3657,4,0,True,2014/15,2014/15,FC Basel 1893,https://img.a.transfermarkt.technology/portrait/header/86792-1723811199.jpg
+7427,Ivica Olic,Attack,FW,Croatia,,,,2009/10,2011/12,2009,2011,3,80,23,13,3970,5,0,False,,,,
+17166,Jorginho,Defender,DF,Brazil,,,,1992/93,1994/95,1992,1994,3,80,6,17,6979,12,0,False,,,,
+39671,Jan Wouters,Midfield,MF,Netherlands,,,,1991/92,1993/94,1991,1993,3,76,7,5,6797,15,0,False,,,,
+326031,Matthijs de Ligt,Defender,DF,Netherlands,1999-08-12,189.0,right,2022/23,2023/24,2022,2023,2,73,5,2,5314,10,0,True,2022/23,2023/24,Manchester United,https://img.a.transfermarkt.technology/portrait/header/326031-1700659567.jpg
+1005,Manfred Bender,Midfield,MF,Germany,,,,1990/91,1991/92,1990,1991,2,72,11,16,5021,3,2,False,,,,
+191,Patrik Andersson,Defender,DF,Sweden,,,,1999/00,2000/01,1999,2000,2,69,1,3,5415,2,0,False,,,,
+39717,Diego Contento,Defender,DF,"Germany, Italy",1990-05-01,177.0,left,2009/10,2013/14,2009,2013,5,69,0,6,4880,2,0,False,,,FC Aschheim,https://img.a.transfermarkt.technology/portrait/header/39717-1605125782.JPG
+88103,James Rodríguez,Midfield,MF,"Colombia, Spain",1991-07-12,180.0,left,2017/18,2018/19,2017,2018,2,67,15,20,4299,7,0,True,2017/18,2018/19,Club León FC,https://img.a.transfermarkt.technology/portrait/header/88103-1720681352.jpg
+6571,Manfred Schwabl,Midfield,MF,Germany,,,,1990/91,1992/93,1990,1992,3,64,1,2,4540,9,0,False,,,,
+39667,Brian Laudrup,Attack,FW,Denmark,,,,1990/91,1991/92,1990,1991,2,63,11,18,4844,2,0,False,,,,
+527,Dieter Frey,Defender,DF,Germany,1972-10-31,185.0,right,1993/94,1995/96,1993,1995,3,61,3,5,4237,18,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/527-1701436055.jpg
+16965,Ruggiero Rizzitelli,Attack,FW,Italy,,,,1996/97,1997/98,1996,1997,2,58,12,10,3619,4,0,False,,,,
+49131,Mazinho,Attack,FW,Brazil,,,,1991/92,1994/95,1991,1994,4,56,16,2,3655,6,0,False,,,,
+1119,Markus Münch,Defender,DF,Germany,,,,1990/91,1996/97,1990,1996,5,56,1,2,3585,5,0,False,,,,
+24953,Roland Grahammer,Defender,DF,Germany,,,,1990/91,1992/93,1990,1992,3,56,1,4,4449,14,1,False,,,,
+81644,Hans Pflügler,Defender,DF,Germany,,,,1990/91,1994/95,1990,1994,3,56,1,5,4725,8,0,False,,,,
+340456,Noussair Mazraoui,Defender,DF,"Morocco, Netherlands",1997-11-14,183.0,right,2022/23,2023/24,2022,2023,2,55,1,8,3551,6,0,True,2022/23,2023/24,Manchester United,https://img.a.transfermarkt.technology/portrait/header/340456-1700207898.jpg
+196357,Jonathan Tah,Defender,DF,"Germany, Cote d'Ivoire",1996-02-11,195.0,right,2024/25,2025/26,2024,2025,2,54,3,3,4163,11,0,True,2025/26,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/196357-1695367765.jpg
+106987,Marcel Sabitzer,Midfield,MF,Austria,1994-03-17,178.0,right,2021/22,2022/23,2021,2022,2,54,2,2,2040,6,0,True,2022/23,2022/23,Borussia Dortmund,https://img.a.transfermarkt.technology/portrait/header/106987-1711745992.jpg
+20137,José Sosa,Midfield,MF,Argentina,1985-06-19,181.0,right,2007/08,2010/11,2007,2010,4,53,2,4,2453,3,0,False,,,Club Estudiantes de La Plata,https://img.a.transfermarkt.technology/portrait/header/20137-1739827277.jpg
+258027,Renato Sanches,Midfield,MF,"Portugal, Sao Tome and Principe",1997-08-18,176.0,right,2016/17,2019/20,2016,2019,4,53,2,3,1781,6,0,True,2016/17,2019/20,Panathinaikos FC,https://img.a.transfermarkt.technology/portrait/header/258027-1756943455.png
+44466,Sebastian Rode,Midfield,MF,Germany,1990-10-11,179.0,right,2014/15,2015/16,2014,2015,2,52,4,7,1947,5,0,True,2014/15,2015/16,Retired,https://img.a.transfermarkt.technology/portrait/header/44466-1663064900.jpg
+480692,Luis Díaz,Attack,FW,Colombia,1997-01-13,180.0,right,2025/26,2025/26,2025,2025,1,51,26,23,4060,8,1,True,2025/26,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/480692-1697903145.jpg
+315,Niko Kovac,Midfield,MF,Croatia,,,,2000/01,2002/03,2000,2002,3,51,5,2,3088,14,0,False,,,,
+175722,Eric Dier,Defender,DF,"England, Portugal",1994-01-15,191.0,right,2023/24,2024/25,2023,2024,2,48,3,1,3449,3,0,True,2023/24,2024/25,AS Monaco,https://img.a.transfermarkt.technology/portrait/header/175722-1665608595.jpg
+45124,Medhi Benatia,Defender,DF,"Morocco, France",,,,2014/15,2015/16,2014,2015,2,46,3,3,3136,11,1,True,2014/15,2015/16,,
+3574,Valérien Ismaël,Defender,DF,"France, Guadeloupe",,,,2005/06,2006/07,2005,2006,2,46,2,0,4065,8,0,False,,,,
+2989,Paolo Guerrero,Attack,FW,Peru,1984-01-01,185.0,right,2003/04,2005/06,2003,2005,3,45,13,10,2002,5,0,False,,,Club Alianza Lima,https://img.a.transfermarkt.technology/portrait/header/2989-1736796995.jpg
+528,Torsten Frings,Midfield,MF,Germany,1976-11-22,,,2004/05,2004/05,2004,2004,1,45,5,6,3445,7,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/528-1661416145.jpg
+15412,Ali Karimi,Midfield,MF,Iran,,,,2005/06,2006/07,2005,2006,2,42,4,4,2015,1,0,False,,,,
+1075147,Lennart Karl,Midfield,MF,Germany,2008-02-22,168.0,left,2024/25,2025/26,2024,2025,2,40,9,8,1963,1,0,True,2025/26,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/1075147-1726646049.png
+130,Stefan Reuter,Midfield,MF,Germany,,,,1990/91,1990/91,1990,1990,1,40,8,5,3583,2,1,False,,,,
+17168,Jean-Pierre Papin,Attack,FW,France,,,,1994/95,1995/96,1994,1995,2,40,6,3,2355,7,0,False,,,,
+822959,Tom Bischof,Midfield,MF,Germany,2005-06-28,176.0,left,2024/25,2025/26,2024,2025,2,39,3,3,1700,3,0,True,2025/26,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/822959-1723921256.jpg
+200512,Sadio Mané,Attack,FW,Senegal,1992-04-10,174.0,right,2022/23,2022/23,2022,2022,1,38,12,6,2205,3,0,True,2022/23,2022/23,Al-Nassr FC,https://img.a.transfermarkt.technology/portrait/header/200512-1667830279.jpg
+39743,Sandro Wagner,Attack,FW,Germany,1987-11-29,194.0,right,2007/08,2018/19,2007,2018,3,38,11,3,1225,5,0,True,2018/19,2018/19,Retired,https://img.a.transfermarkt.technology/portrait/header/39743-1540568775.jpg
+80444,Philippe Coutinho,Midfield,MF,"Brazil, Portugal",1992-06-12,172.0,right,2019/20,2019/20,2019,2019,1,38,11,9,2148,0,0,True,2019/20,2019/20,Clube de Regatas Vasco da Gama,https://img.a.transfermarkt.technology/portrait/header/80444-1746211175.jpg
+119,Jürgen Kohler,Defender,DF,Germany,,,,1990/91,1990/91,1990,1990,1,38,5,1,3419,5,0,False,,,,
+475413,Sacha Boey,Defender,DF,"France, Belgium",2000-09-13,178.0,right,2023/24,2025/26,2023,2025,3,38,1,5,1660,3,0,True,2023/24,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/475413-1706907003.jpg
+530,Andreas Herzog,Midfield,MF,Austria,,,,1995/96,1995/96,1995,1995,1,37,4,5,2286,2,0,False,,,,
+85968,Klaus Augenthaler,Defender,DF,Germany,,,,1990/91,1990/91,1990,1990,1,36,5,2,3097,5,1,False,,,,
+17167,Emil Kostadinov,Attack,FW,Bulgaria,,,,1994/95,1995/96,1994,1995,2,35,8,6,1688,4,0,False,,,,
+42460,Ivan Perisic,Attack,FW,Croatia,1989-02-02,186.0,both,2019/20,2019/20,2019,2019,1,35,8,10,1757,2,0,True,2019/20,2019/20,PSV Eindhoven,https://img.a.transfermarkt.technology/portrait/header/42460-1667991317.jpg
+692,Tim Borowski,Midfield,MF,"Germany, Poland",,,,2008/09,2008/09,2008,2008,1,35,7,1,1289,8,0,False,,,,
+225,Michael Wiesinger,Midfield,MF,Germany,,,,1999/00,2000/01,1999,2000,2,35,2,5,1520,1,0,False,,,,
+57,Thomas Berthold,Defender,DF,Germany,,,,1991/92,1991/92,1991,1991,1,35,1,1,3000,4,0,False,,,,
+57051,Sebastian Rudy,Midfield,MF,Germany,1990-02-28,180.0,right,2017/18,2017/18,2017,2017,1,35,1,5,2104,5,0,True,2017/18,2017/18,Retired,https://img.a.transfermarkt.technology/portrait/header/57051-1626453533.jpg
+84610,Adolfo Valencia,Attack,FW,Colombia,,,,1993/94,1994/95,1993,1994,2,34,13,3,2389,3,0,False,,,,
+776890,Nicolas Jackson,Attack,FW,"Senegal, The Gambia",2001-06-20,187.0,right,2025/26,2025/26,2025,2025,1,34,11,4,1320,2,1,True,2025/26,2025/26,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/776890-1726227971.jpg
+478573,Ryan Gravenberch,Midfield,MF,"Netherlands, Suriname",2002-05-16,190.0,right,2022/23,2023/24,2022,2023,2,34,1,1,947,2,0,True,2022/23,2023/24,Liverpool FC,https://img.a.transfermarkt.technology/portrait/header/478573-1718097194.jpg
+190685,Bouna Sarr,Defender,DF,"Senegal, France",1992-01-31,178.0,right,2020/21,2023/24,2020,2023,4,33,1,4,1293,3,0,True,2020/21,2023/24,Without Club,https://img.a.transfermarkt.technology/portrait/header/190685-1667830340.jpg
+16624,Marcell Jansen,Defender,DF,Germany,,,,2007/08,2007/08,2007,2007,1,33,0,3,2796,1,0,False,,,,
+52947,Breno,Defender,DF,Brazil,,,,2007/08,2010/11,2007,2010,4,33,0,0,1934,1,1,False,,,,
+335,Ali Daei,Attack,FW,Iran,,,,1998/99,1998/99,1998,1998,1,32,6,1,1589,1,0,False,,,,
+607720,Jonas Urbig,Goalkeeper,GK,Germany,2003-08-08,189.0,both,2024/25,2025/26,2024,2025,2,32,0,0,2672,0,0,True,2024/25,2024/25,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/607720-1737037032.jpg
+353892,Hiroki Ito,Defender,DF,Japan,1999-05-12,188.0,left,2024/25,2025/26,2024,2025,2,31,2,2,1331,1,0,True,2024/25,2024/25,Bayern Munich,https://img.a.transfermarkt.technology/portrait/header/353892-1657181215.jpg
+17169,Alain Sutter,Midfield,MF,Switzerland,,,,1994/95,1995/96,1994,1995,2,31,1,7,1993,2,0,False,,,,
+538996,Tanguy Nianzou,Defender,DF,"France, Cote d'Ivoire",2002-06-07,191.0,right,2020/21,2021/22,2020,2021,2,28,1,1,990,7,1,True,2020/21,2021/22,Sevilla FC,https://img.a.transfermarkt.technology/portrait/header/538996-1681463642.jpg
+612,Pablo Thiam,Midfield,MF,"Guinea, Germany",,,,2000/01,2002/03,2000,2002,3,28,0,2,1872,2,0,False,,,,
+5837,Massimo Oddo,Defender,DF,Italy,,,,2008/09,2008/09,2008,2008,1,27,0,6,2100,5,1,False,,,,
+1742,Andreas Görlitz,Defender,DF,Germany,1982-01-31,,,2004/05,2009/10,2004,2009,3,26,0,0,1197,2,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/s_1742_4795_2012_1.jpg
+42205,Yann Sommer,Goalkeeper,GK,Switzerland,1988-12-17,183.0,right,2022/23,2022/23,2022,2022,1,25,0,0,2250,1,0,False,,,Inter Milan,https://img.a.transfermarkt.technology/portrait/header/42205-1669897427.jpg
+167799,Pierre-Emile Højbjerg,Midfield,MF,"Denmark, France",1995-08-05,185.0,right,2012/13,2015/16,2012,2015,4,25,0,1,998,3,0,False,,,Olympique Marseille,https://img.a.transfermarkt.technology/portrait/header/167799-1629882773.jpg
+257455,João Palhinha,Midfield,MF,Portugal,1995-07-09,190.0,right,2024/25,2024/25,2024,2024,1,25,0,0,999,2,1,True,2024/25,2024/25,Tottenham Hotspur,https://img.a.transfermarkt.technology/portrait/header/257455-1684773447.jpg
+216,Sven Scheuer,Goalkeeper,GK,Germany,1971-01-19,,,1990/91,1998/99,1990,1998,5,24,0,0,1961,1,1,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/216-1701441991.jpg
+336869,Marc Roca,Midfield,MF,Spain,1996-11-26,184.0,left,2020/21,2021/22,2020,2021,2,24,0,0,977,1,0,True,2020/21,2021/22,Real Betis Balompié,https://img.a.transfermarkt.technology/portrait/header/336869-1719579269.jpg
+91297,Gerald Hillringhaus,Goalkeeper,GK,Germany,,,,1991/92,1991/92,1991,1991,1,22,0,0,1942,0,0,False,,,,
+1986,Markus Feulner,Midfield,MF,Germany,1982-02-12,183.0,right,2001/02,2003/04,2001,2003,3,21,1,2,537,1,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/1986-1471449057.jpg
+119211,Mitchell Weiser,Defender,DF,"Germany, Algeria",1994-04-21,177.0,right,2012/13,2014/15,2012,2014,3,21,1,4,1071,3,0,True,2014/15,2014/15,SV Werder Bremen,https://img.a.transfermarkt.technology/portrait/header/119211-1756027949.jpg
+182712,João Cancelo,Defender,DF,Portugal,1994-05-27,182.0,right,2022/23,2022/23,2022,2022,1,21,1,6,1295,4,0,True,2022/23,2022/23,Al-Hilal SFC,https://img.a.transfermarkt.technology/portrait/header/182712-1675080937.jpg
+1261,Tobias Rau,Defender,DF,Germany,1981-12-31,,,2003/04,2004/05,2003,2004,2,19,0,1,1273,4,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/1261-1564992738.jpg
+16731,Edson Braafheid,Defender,DF,"Netherlands, Suriname",1983-04-08,,,2009/10,2010/11,2009,2010,2,19,0,0,1015,1,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/16731-1561124429.jpg
+39732,Thomas Kraft,Goalkeeper,GK,Germany,,,,2010/11,2010/11,2010,2010,1,19,0,1,1665,1,0,False,,,,
+17945,Hans Dorfner,Midfield,MF,Germany,,,,1990/91,1990/91,1990,1990,1,18,1,3,1446,1,0,False,,,,
+223,Stefan Wessels,Goalkeeper,GK,Germany,1979-02-28,190.0,right,1999/00,2002/03,1999,2002,4,18,0,0,1533,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/s_223_123_2013_10_10_1.jpg
+435648,Joshua Zirkzee,Attack,FW,"Netherlands, Nigeria",2001-05-22,193.0,right,2019/20,2020/21,2019,2020,2,17,4,1,414,0,0,True,2019/20,2020/21,Manchester United,https://img.a.transfermarkt.technology/portrait/header/435648-1651087961.jpg
+548,Harald Cerny,Midfield,MF,Austria,,,,1992/93,1993/94,1992,1993,2,17,1,2,731,0,0,False,,,,
+424881,Omar Richards,Defender,DF,"England, Jamaica",1998-02-15,174.0,left,2021/22,2021/22,2021,2021,1,17,0,1,575,2,0,True,2021/22,2021/22,Rio Ave FC,https://img.a.transfermarkt.technology/portrait/header/424881-1737119772.jpg
+42936,Nils Petersen,Attack,FW,Germany,1988-12-06,188.0,right,2011/12,2011/12,2011,2011,1,15,4,0,497,0,0,False,,,Sportfreunde Oberried II,https://img.a.transfermarkt.technology/portrait/header/42936-1658413575.jpg
+305,Vahid Hashemian,Attack,FW,Iran,1976-07-21,182.0,both,2004/05,2004/05,2004,2004,1,15,1,0,470,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/305-1588078967.jpg
+2623,Piotr Trochowski,Midfield,MF,Germany,1984-03-22,,,2002/03,2004/05,2002,2004,3,15,1,0,235,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/2623-1482503517.jpg
+196,Bernd Dreher,Goalkeeper,GK,Germany,1966-11-02,,,1998/99,2006/07,1998,2006,5,15,0,0,1197,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/196-1702409367.jpg
+3114,Jan Schlaudraff,Attack,FW,Germany,1983-07-18,180.0,right,2007/08,2007/08,2007,2007,1,14,0,1,249,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/3114-1406703917.jpg
+84658,Radmilo Mihajlovic,Attack,FW,"Bosnia-Herzegovina, Serbia",,,,1990/91,1990/91,1990,1990,1,13,3,2,648,1,1,False,,,,
+28780,Alan McInally,Attack,FW,Scotland,,,,1990/91,1991/92,1990,1991,2,13,2,0,384,1,0,False,,,,
+344600,Michaël Cuisance,Midfield,MF,France,1999-08-16,181.0,left,2019/20,2021/22,2019,2021,3,13,2,2,388,1,0,True,2019/20,2021/22,Hertha BSC,https://img.a.transfermarkt.technology/portrait/header/344600-1720777671.jpg
+80,Tom Starke,Goalkeeper,GK,Germany,,,,2012/13,2017/18,2012,2017,4,12,0,0,1080,0,0,True,2016/17,2017/18,,
+49734,Jan Kirchhoff,Midfield,MF,Germany,1990-10-01,195.0,right,2013/14,2015/16,2013,2015,2,12,0,0,154,1,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/49734-1437471228.jpg
+39669,Alois Reinhardt,Defender,DF,Germany,,,,1991/92,1993/94,1991,1993,3,11,1,0,710,1,0,False,,,,
+195051,Gianluca Gaudino,Midfield,MF,Germany,1996-11-11,179.0,both,2014/15,2014/15,2014,2014,1,11,0,0,548,0,0,True,2014/15,2014/15,Alemannia Aachen,https://img.a.transfermarkt.technology/portrait/header/195051-1754245727.jpg
+28944,Julio dos Santos,Midfield,MF,"Paraguay, Spain",,,,2005/06,2007/08,2005,2007,3,10,0,1,257,1,0,False,,,,
+578539,Chris Richards,Defender,DF,United States,2000-03-28,188.0,right,2019/20,2021/22,2019,2021,3,10,0,1,283,0,0,True,2019/20,2019/20,Crystal Palace,https://img.a.transfermarkt.technology/portrait/header/578539-1754244701.jpg
+6,Uwe Gospodarek,Goalkeeper,GK,Germany,1973-08-06,,,1991/92,1994/95,1991,1994,4,9,0,0,789,1,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/6-1465832541.jpg
+431,Frank Gerster,Midfield,MF,Germany,,,,1996/97,1997/98,1996,1997,2,9,0,0,88,0,0,False,,,,
+195,Antonio Di Salvo,Attack,FW,"Germany, Italy",1979-06-05,184.0,right,1999/00,2001/02,1999,2001,3,8,0,0,158,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/l_m_s_195_72_2009_1.jpg
+39670,Toni Schumacher,Goalkeeper,GK,Germany,,,,1991/92,1991/92,1991,1991,1,8,0,0,720,0,0,False,,,,
+604327,Gabriel Vidovic,Attack,FW,"Croatia, Germany",2003-12-01,180.0,right,2021/22,2024/25,2021,2024,3,8,0,1,73,0,0,True,2021/22,2022/23,GNK Dinamo Zagreb,https://img.a.transfermarkt.technology/portrait/header/604327-1693303272.jpg
+900909,Paul Wanner,Midfield,MF,"Austria, Germany",2005-12-23,185.0,left,2021/22,2022/23,2021,2022,2,8,0,0,92,1,0,True,2021/22,2022/23,PSV Eindhoven,https://img.a.transfermarkt.technology/portrait/header/900909-1736762820.jpg
+226,Slawomir Wojciechowski,Midfield,MF,Poland,,,,1999/00,2000/01,1999,2000,2,7,1,0,262,0,0,False,,,,
+119296,Emre Can,Defender,DF,"Germany, Türkiye",1994-01-12,186.0,right,2012/13,2012/13,2012,2012,1,7,1,0,464,2,0,False,,,Borussia Dortmund,https://img.a.transfermarkt.technology/portrait/header/119296-1709561046.jpg
+467437,Malik Tillman,Midfield,MF,"United States, Germany",2002-05-28,187.0,right,2021/22,2021/22,2021,2021,1,7,1,0,165,0,0,True,2021/22,2021/22,Bayer 04 Leverkusen,https://img.a.transfermarkt.technology/portrait/header/467437-1726846425.jpg
+604320,Frans Krätzig,Defender,DF,Germany,2003-01-14,177.0,left,2023/24,2023/24,2023,2023,1,7,1,1,195,0,0,True,2023/24,2023/24,Red Bull Salzburg,https://img.a.transfermarkt.technology/portrait/header/604320-1754993796.png
+68,Landon Donovan,Attack,FW,"United States, Canada",1982-03-04,173.0,right,2008/09,2008/09,2008,2008,1,7,0,0,177,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/68-1476299967.jpg
+468539,Daniel Peretz,Goalkeeper,GK,"Israel, Germany",2000-07-10,190.0,right,2023/24,2024/25,2023,2024,2,7,0,0,537,1,0,True,2023/24,2024/25,Hamburger SV,https://img.a.transfermarkt.technology/portrait/header/468539-1700659786.jpg
+713644,Bryan Zaragoza,Attack,FW,Spain,2001-09-09,164.0,right,2023/24,2023/24,2023,2023,1,7,0,0,171,1,0,True,2023/24,2023/24,Celta de Vigo,https://img.a.transfermarkt.technology/portrait/header/713644-1714503809.jpg
+111881,Takashi Usami,Attack,FW,Japan,1992-05-06,178.0,right,2011/12,2011/12,2011,2011,1,5,1,0,194,0,0,False,,,Gamba Osaka,https://img.a.transfermarkt.technology/portrait/header/111881-1501157940.jpg
+892973,Lovro Zvonarek,Midfield,MF,Croatia,2005-05-08,180.0,right,2023/24,2023/24,2023,2023,1,5,1,0,161,0,0,True,2023/24,2023/24,Grasshopper Club Zurich,https://img.a.transfermarkt.technology/portrait/header/892973-1736777537.jpg
+12282,Daley Blind,Defender,DF,Netherlands,1990-03-09,180.0,left,2022/23,2022/23,2022,2022,1,5,0,0,157,0,0,True,2022/23,2022/23,Girona FC,https://img.a.transfermarkt.technology/portrait/header/12282-1718096647.jpg
+84632,Bernardo,Midfield,MF,Brazil,,,,1991/92,1991/92,1991,1991,1,5,0,0,262,1,0,False,,,,
+280730,Álvaro Odriozola,Defender,DF,Spain,1995-12-14,176.0,right,2019/20,2019/20,2019,2019,1,5,0,1,179,0,0,True,2019/20,2019/20,Real Sociedad,https://img.a.transfermarkt.technology/portrait/header/280730-1579598607.jpg
+1084539,Wisdom Mike,Attack,FW,"Germany, Nigeria",2008-09-24,175.0,both,2025/26,2025/26,2025,2025,1,5,0,0,36,0,0,False,,,FC Bayern Munich U19,https://img.a.transfermarkt.technology/portrait/header/1084539-1726644985.png
+161204,Julian Green,Midfield,MF,"United States, Germany",1995-06-06,173.0,right,2013/14,2016/17,2013,2016,3,4,1,0,177,0,0,False,,,SpVgg Greuther Fürth,https://img.a.transfermarkt.technology/portrait/header/161204-1720428924.jpg
+2309,Zvjezdan Misimovic,Midfield,MF,"Bosnia-Herzegovina, Germany",,,,2002/03,2003/04,2002,2003,2,4,0,0,24,0,0,False,,,,
+16474,Alexander Baumjohann,Midfield,MF,"Germany, Australia",1987-01-23,178.0,right,2009/10,2009/10,2009,2009,1,4,0,1,119,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/16474-1673556881.jpg
+195778,Alexander Nübel,Goalkeeper,GK,Germany,1996-09-30,193.0,right,2020/21,2020/21,2020,2020,1,4,0,0,360,0,0,True,2020/21,2020/21,VfB Stuttgart,https://img.a.transfermarkt.technology/portrait/header/195778-1691998861.jpg
+744728,Arijon Ibrahimovic,Attack,FW,"Germany, Kosovo",2005-12-11,178.0,right,2022/23,2024/25,2022,2024,2,4,0,0,29,0,0,True,2022/23,2024/25,1.FC Heidenheim 1846,https://img.a.transfermarkt.technology/portrait/header/744728-1755088466.jpg
+938146,Adam Aznou,Defender,DF,"Morocco, Spain",2006-06-02,178.0,left,2024/25,2024/25,2024,2024,1,4,0,0,25,0,0,True,2024/25,2024/25,Everton FC,https://img.a.transfermarkt.technology/portrait/header/938146-1739807816.jpg
+1497653,Bara Sapoko Ndiaye,Midfield,MF,Senegal,,,,2025/26,2025/26,2025,2025,1,4,0,0,142,0,0,False,,,,
+200,Berkant Göktan,Attack,FW,"Türkiye, Germany",,,,1998/99,2000/01,1998,2000,2,3,0,0,47,0,0,False,,,,
+205,Nils-Eric Johansson,Defender,DF,Sweden,1980-01-13,,,1998/99,1999/00,1998,1999,2,3,0,0,30,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/205-1666871848.jpg
+362,Alexander Bugera,Defender,DF,Germany,1978-08-08,180.0,left,1997/98,1998/99,1997,1998,2,3,0,0,16,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/362-1668938591.jpg
+773,David Jarolím,Midfield,MF,Czech Republic,1979-05-17,,,1998/99,1999/00,1998,1999,2,3,0,0,34,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/s_773_41_2010_2.jpg
+7825,Pepe Reina,Goalkeeper,GK,Spain,1982-08-31,188.0,right,2014/15,2014/15,2014,2014,1,3,0,0,193,0,1,True,2014/15,2014/15,Retired,https://img.a.transfermarkt.technology/portrait/header/7825-1724826388.jpg
+34593,Serdar Taşçı,Defender,DF,"Germany, Türkiye",1987-04-24,186.0,right,2015/16,2015/16,2015,2015,1,3,0,0,220,1,0,True,2015/16,2015/16,Retired,https://img.a.transfermarkt.technology/portrait/header/34593-1454346201.jpg
+125172,Lukas Raeder,Goalkeeper,GK,Germany,1993-12-30,194.0,right,2013/14,2013/14,2013,2013,1,3,0,1,225,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/125172-1515181862.jpg
+154819,Kwasi Wriedt,Attack,FW,"Ghana, Germany",1994-07-10,188.0,left,2017/18,2019/20,2017,2019,2,3,0,0,54,0,0,True,2017/18,2019/20,Alemannia Aachen,https://img.a.transfermarkt.technology/portrait/header/154819-1754244427.jpg
+379980,Meritan Shabani,Midfield,MF,Germany,1999-03-15,185.0,right,2017/18,2018/19,2017,2018,2,3,0,0,58,0,0,True,2017/18,2018/19,AC Bellinzona,https://img.a.transfermarkt.technology/portrait/header/379980-1753972215.jpg
+443710,Angelo Stiller,Midfield,MF,Germany,2001-04-04,183.0,left,2020/21,2020/21,2020,2020,1,3,0,0,64,0,0,False,,,VfB Stuttgart,https://img.a.transfermarkt.technology/portrait/header/443710-1753308094.jpg
+483974,Leon Dajaku,Attack,FW,"Germany, Kosovo",2001-04-12,180.0,right,2019/20,2020/21,2019,2020,2,3,0,0,40,0,0,True,2019/20,2019/20,SSV Ulm 1846,https://img.a.transfermarkt.technology/portrait/header/483974-1563260548.jpg
+684,Andrew Sinkala,Midfield,MF,Zambia,,175.0,right,1999/00,1999/00,1999,1999,1,2,0,0,17,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/s_684_167_2010_2.jpg
+1299,Marco Grimm,Defender,DF,Germany,1972-06-16,186.0,right,1994/95,1994/95,1994,1994,1,2,0,0,67,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/1299-1669108926.jpg
+32660,Stefan Maierhofer,Attack,FW,Austria,1982-08-16,202.0,right,2006/07,2006/07,2006,2006,1,2,0,0,11,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/32660-1617109604.jpg
+109372,Michael Probst,Goalkeeper,GK,Germany,,,,1995/96,1995/96,1995,1995,1,2,0,0,135,0,0,False,,,,
+116431,Kurt Kremm,Defender,DF,Germany,,,,1991/92,1991/92,1991,1991,1,2,0,0,35,0,0,False,,,,
+156990,Marco Friedl,Defender,DF,Austria,1998-03-16,187.0,left,2017/18,2017/18,2017,2017,1,2,0,0,135,0,0,False,,,SV Werder Bremen,https://img.a.transfermarkt.technology/portrait/header/156990-1756027279.jpg
+297583,Woo-yeong Jeong,Midfield,MF,"Korea, South",1999-09-20,179.0,right,2018/19,2018/19,2018,2018,1,2,0,0,13,0,0,True,2018/19,2018/19,1.FC Union Berlin,https://img.a.transfermarkt.technology/portrait/header/297583-1723707463.jpg
+336331,Franck Evina,Attack,FW,"Cameroon, Germany",2000-07-05,180.0,right,2017/18,2017/18,2017,2017,1,2,0,0,111,0,0,True,2017/18,2017/18,FC Emmen,https://img.a.transfermarkt.technology/portrait/header/336331-1691615539.jpg
+345780,Lukas Mai,Defender,DF,Germany,2000-03-31,188.0,right,2017/18,2017/18,2017,2017,1,2,0,0,180,0,0,True,2017/18,2017/18,FC Lugano,https://img.a.transfermarkt.technology/portrait/header/345780-1755185133.jpg
+350357,Sarpreet Singh,Midfield,MF,"New Zealand, India",1999-02-20,177.0,left,2019/20,2019/20,2019,2019,1,2,0,0,72,0,0,True,2019/20,2019/20,FK TSC Backa Topola,https://img.a.transfermarkt.technology/portrait/header/350357-1689944061.jpg
+429987,Tiago Dantas,Midfield,MF,Portugal,2000-12-24,170.0,right,2020/21,2020/21,2020,2020,1,2,0,0,69,0,0,True,2020/21,2020/21,HNK Rijeka,https://img.a.transfermarkt.technology/portrait/header/429987-1690965535.jpg
+503162,Christopher Scott,Midfield,MF,"Germany, Ghana",2002-06-07,178.0,right,2020/21,2020/21,2020,2020,1,2,0,0,32,0,0,True,2020/21,2020/21,Royal Antwerp FC,https://img.a.transfermarkt.technology/portrait/header/503162-1659086962.jpg
+1009441,Felipe Chávez,Midfield,MF,"Peru, Germany",2007-04-10,177.0,both,2025/26,2025/26,2025,2025,1,2,0,0,12,0,0,False,,,FC Bayern Munich II,https://img.a.transfermarkt.technology/portrait/header/1009441-1726492747.png
+1069512,Jonah Kusi-Asare,Attack,FW,"Sweden, Ghana",2007-07-04,196.0,right,2024/25,2025/26,2024,2025,2,2,0,0,6,0,0,True,2024/25,2025/26,Fulham FC,https://img.a.transfermarkt.technology/portrait/header/1069512-1739808814.jpg
+1081907,Deniz Ofli,Defender,DF,"Türkiye, Germany",,,,2025/26,2025/26,2025,2025,1,2,0,0,39,0,0,False,,,,
+1118495,David Santos Daiber,Midfield,MF,"Portugal, Germany",,,,2025/26,2025/26,2025,2025,1,2,0,0,27,0,0,False,,,,
+1352339,Maycon Cardozo,Attack,FW,"Brazil, Portugal",,,,2025/26,2025/26,2025,2025,1,2,0,0,33,0,0,False,,,,
+251302,Niklas Dorsch,Midfield,MF,Germany,1998-01-15,178.0,right,2017/18,2017/18,2017,2017,1,1,1,0,90,0,0,True,2017/18,2017/18,1.FC Heidenheim 1846,https://img.a.transfermarkt.technology/portrait/header/251302-1755087869.jpg
+468,Dennis Grassow,Defender,DF,Germany,1971-10-10,,,1997/98,1997/98,1997,1997,1,1,0,0,45,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/468-1607077744.jpg
+474,Ludwig Kögl,Midfield,MF,Germany,,,,1990/91,1990/91,1990,1990,1,1,0,0,33,0,0,False,,,,
+785,Max Eberl,Defender,DF,Germany,,,,1991/92,1991/92,1991,1991,1,1,0,0,45,0,0,False,,,,
+2220,Carsten Lakies,Attack,FW,Germany,,,,1996/97,1996/97,1996,1996,1,1,0,0,10,0,0,False,,,,
+2925,Steffen Hofmann,Midfield,MF,Germany,1980-09-09,173.0,right,2001/02,2001/02,2001,2001,1,1,0,0,1,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/2925-1501066336.jpg
+31829,Allan Nielsen,Midfield,MF,Denmark,,,,1990/91,1990/91,1990,1990,1,1,0,0,6,0,0,False,,,,
+32065,Louis Ngwat-Mahop,Attack,FW,Cameroon,,,,2006/07,2006/07,2006,2006,1,1,0,0,2,0,0,False,,,,
+35493,Stephan Fürstner,Midfield,MF,Germany,,,,2006/07,2006/07,2006,2006,1,1,0,0,3,0,0,False,,,,
+40495,Ulf Kliche,Defender,DF,Germany,,,,1990/91,1990/91,1990,1990,1,1,0,0,1,0,0,False,,,,
+84618,Rainer Aigner,Defender,DF,Germany,,,,1990/91,1990/91,1990,1990,1,1,0,0,90,0,0,False,,,,
+94768,Rico Strieder,Midfield,MF,Germany,1992-07-06,174.0,right,2014/15,2014/15,2014,2014,1,1,0,0,90,0,0,False,,,Without Club,https://img.a.transfermarkt.technology/portrait/header/94768-1464877006.jpg
+118130,Roman Grill,Defender,DF,Germany,,,,1995/96,1995/96,1995,1995,1,1,0,0,3,0,0,False,,,,
+127917,Thorsten Ott,Attack,FW,Germany,,,,1991/92,1991/92,1991,1991,1,1,0,0,15,0,0,False,,,,
+159162,Ylli Sallahi,Defender,DF,"Austria, Kosovo",1994-04-06,,,2013/14,2013/14,2013,2013,1,1,0,0,51,0,0,False,,,Retired,https://img.a.transfermarkt.technology/portrait/header/159162-1470301310.jpg
+170530,Sinan Kurt,Attack,FW,"Germany, Türkiye",,,,2014/15,2014/15,2014,2014,1,1,0,0,45,0,0,True,2014/15,2014/15,,
+179638,Lukas Görtler,Midfield,MF,Germany,1994-06-15,186.0,right,2014/15,2014/15,2014,2014,1,1,0,0,18,0,0,True,2014/15,2014/15,FC St. Gallen 1879,https://img.a.transfermarkt.technology/portrait/header/179638-1755009203.png
+201130,Oliver Stegmayer,Attack,FW,Germany,,,,1993/94,1993/94,1993,1993,1,1,0,0,16,0,0,False,,,,
+232144,Milos Pantovic,Midfield,MF,"Serbia, Germany",1996-07-07,186.0,right,2015/16,2015/16,2015,2015,1,1,0,0,1,0,0,True,2015/16,2015/16,OFK Beograd,https://img.a.transfermarkt.technology/portrait/header/232144-1692707869.jpg
+336307,Christian Früchtl,Goalkeeper,GK,Germany,2000-01-28,193.0,left,2021/22,2021/22,2021,2021,1,1,0,0,9,0,0,True,2021/22,2021/22,US Lecce,https://img.a.transfermarkt.technology/portrait/header/336307-1695655759.jpg
+336324,Daniels Ontuzans,Attack,FW,"Latvia, Germany",2000-03-07,183.0,right,2020/21,2020/21,2020,2020,1,1,0,0,3,0,0,False,,,FC Auggen,https://img.a.transfermarkt.technology/portrait/header/336324-1733032345.jpg
+337027,Fabian Benko,Attack,FW,"Croatia, Germany",1998-06-05,180.0,left,2016/17,2016/17,2016,2016,1,1,0,0,14,0,0,False,,,FC Pipinsried,https://img.a.transfermarkt.technology/portrait/header/337027-1635953363.jpg
+343337,Fiete Arp,Midfield,MF,Germany,2000-01-06,186.0,right,2020/21,2020/21,2020,2020,1,1,0,0,13,0,0,False,,,Odense Boldklub,https://img.a.transfermarkt.technology/portrait/header/343337-1756889674.jpg
+406614,Oliver Batista Meier,Midfield,MF,"Germany, Brazil",2001-02-16,180.0,right,2019/20,2019/20,2019,2019,1,1,0,0,12,0,0,True,2019/20,2019/20,Preußen Münster,https://img.a.transfermarkt.technology/portrait/header/406614-1752219373.jpg
+513963,Taylor Booth,Attack,FW,"United States, Italy",2001-05-31,174.0,right,2021/22,2021/22,2021,2021,1,1,0,0,22,0,0,False,,,Twente Enschede FC,https://img.a.transfermarkt.technology/portrait/header/513963-1678278831.jpg
+569033,Armindo Sieb,Attack,FW,"Germany, Mozambique",2003-02-17,175.0,both,2020/21,2020/21,2020,2020,1,1,0,0,26,0,0,False,,,1.FSV Mainz 05,https://img.a.transfermarkt.technology/portrait/header/569033-1722886149.jpg
+580193,Bright Arrey-Mbi,Defender,DF,"Germany, England",2003-03-26,187.0,left,2020/21,2020/21,2020,2020,1,1,0,0,61,0,0,False,,,SC Braga,https://img.a.transfermarkt.technology/portrait/header/580193-1708164169.jpg
+636898,Lucas Copado,Attack,FW,"Germany, Spain",2004-01-10,181.0,right,2021/22,2021/22,2021,2021,1,1,0,0,15,0,0,True,2021/22,2021/22,SC Paderborn 07,https://img.a.transfermarkt.technology/portrait/header/636898-1722520597.jpg
+856274,Jonathan Asp Jensen,Midfield,MF,Denmark,2006-01-14,182.0,right,2023/24,2023/24,2023,2023,1,1,0,0,1,0,0,True,2023/24,2023/24,Grasshopper Club Zurich,https://img.a.transfermarkt.technology/portrait/header/856274-1739807845.jpg
+868622,Taichi Fukui,Midfield,MF,Japan,2004-07-15,177.0,right,2023/24,2023/24,2023,2023,1,1,0,0,27,0,0,False,,,FC Arouca,https://img.a.transfermarkt.technology/portrait/header/868622-1692803071.png
+920283,Matteo Pérez Vinlöf,Defender,DF,"Sweden, Peru",2005-12-18,178.0,left,2023/24,2023/24,2023,2023,1,1,0,0,15,0,0,True,2023/24,2023/24,GNK Dinamo Zagreb,https://img.a.transfermarkt.technology/portrait/header/920283-1692859388.png
+1259870,Cassiano Kiala,Defender,DF,"Germany, Angola",,,,2025/26,2025/26,2025,2025,1,1,0,0,1,0,0,False,,,,
+1330946,Erblin Osmani,Midfield,MF,"Germany, Kosovo",,,,2025/26,2025/26,2025,2025,1,1,0,0,3,0,0,False,,,,
+1401133,Filip Pavić,Defender,DF,"Croatia, Germany",,,,2025/26,2025/26,2025,2025,1,1,0,0,18,0,0,False,,,,

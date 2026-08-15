@@ -1,0 +1,11 @@
+﻿coverage,source,url
+League results 1990/91-1992/93,AllBundesligaGamesEver (Kicker-derived),https://github.com/thomascamminady/AllBundesligaGamesEver
+League results and match statistics 1993/94-2025/26,Football-Data.co.uk via Datahub,https://github.com/datasets/football-datasets
+Player xG/xA/shots/key passes 2014/15-2025/26,Understat aggregated dataset,https://github.com/vibedatascience/understat_players_aggregated
+Shot events and match xG 2014/15-2021/22,Understat shots dataset,https://github.com/douglasbc/scraping-understat-dataset
+Full player passing 2023/24,FBref snapshot via Kaggle,https://www.kaggle.com/datasets/marcodiomedi/teams-and-players-stats-from-fbref
+Full player passing 2024/25,FBref snapshot via Kaggle,https://www.kaggle.com/datasets/hubertsidorowicz/football-players-stats-2024-2025
+Current player basics 2025/26,FBref snapshot + Understat,https://www.kaggle.com/datasets/hubertsidorowicz/football-players-stats-2025-2026
+First-team player seasons and all-competition appearances 1990/91-2025/26,Transfermarkt public season performance pages,https://www.transfermarkt.us/bayern-munich/leistungsdaten/verein/27
+Opponent club crests,OpenLigaDB team metadata,https://openligadb.de/
+Official club history and imagery,FC Bayern official history pages,https://fcbayern.com/en/club/history/mile-stones/milestones-in-bayern-s-history
